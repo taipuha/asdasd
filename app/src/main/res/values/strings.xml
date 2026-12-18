@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Расписание ОАК</string>
+    <string name="widget_name">Расписание ОАК</string>
+    <string name="widget_desc">Текущая пара и расписание на неделю</string>
+</resources>
