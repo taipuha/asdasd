@@ -72,11 +72,11 @@ class MainActivity : ComponentActivity() {
                         viewModel.clearMessage()
                     }
                 }
-                var showOnboarding by remember { mutableStateOf(state.group.isBlank() && state.lessons.isEmpty()) }
-                if (showOnboarding) {
+                var onboardingDismissed by remember { mutableStateOf(false) }
+                if (state.group.isBlank() && !onboardingDismissed) {
                     OnboardingScreen(onStart = { group ->
                         if (group.isNotBlank()) viewModel.saveGroup(group)
-                        showOnboarding = false
+                        onboardingDismissed = true
                     })
                 } else {
                     MainScaffold(

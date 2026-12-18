@@ -145,34 +145,35 @@ private fun dayName(dow: Int): String = when (dow) {
     1 -> "Понедельник"; 2 -> "Вторник"; 3 -> "Среда"; 4 -> "Четверг"; 5 -> "Пятница"; 6 -> "Суббота"; else -> "Воскресенье"
 }
 
+private data class NowInfo(val title: String, val subtitle: String, val progress: Float, val remainingText: String)
+
 @Composable
 private fun NowCard(status: LessonStatus) {
     val (title, subtitle, progress, remainingText) = when (status) {
-        is LessonStatus.InLesson -> Triple(
+        is LessonStatus.InLesson -> NowInfo(
             "🔥 Идёт пара",
             "${status.lesson.subject} • ${status.lesson.startTime}–${status.lesson.endTime}" + (if (status.lesson.room.isNotBlank()) " • каб. ${status.lesson.room}" else ""),
             status.progress,
             "осталось ${status.remainingMin} мин"
         )
-        is LessonStatus.OnBreak -> Triple(
+        is LessonStatus.OnBreak -> NowInfo(
             "☕ Перемена",
             (status.next?.let { "Следующая: ${it.subject} ${it.startTime}–${it.endTime}" } ?: ""),
             status.progress,
             "до пары ${status.untilMin} мин"
         )
-        is LessonStatus.BeforeLesson -> Triple(
+        is LessonStatus.BeforeLesson -> NowInfo(
             "⏳ До пары ${status.inMin} мин",
             "${status.next.subject} • ${status.next.startTime}–${status.next.endTime}",
             0f,
             "начало через ${status.inMin} мин"
         )
-        LessonStatus.NoLessons -> Triple("🎉 Пар нет", "Отдыхайте!", 0f, "")
+        LessonStatus.NoLessons -> NowInfo("🎉 Пар нет", "Отдыхайте!", 0f, "")
     }
     val pulse = rememberInfiniteTransition()
     val scale by pulse.animateFloat(
         initialValue = 1f, targetValue = 1.06f,
         animationSpec = infiniteRepeatable(tween(900, easing = FastOutSlowInEasing), RepeatMode.Reverse),
-        
     )
     GlassCard(Modifier.fillMaxWidth()) {
         Row(verticalAlignment = Alignment.CenterVertically) {
