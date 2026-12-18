@@ -5,8 +5,8 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.stringPreferencesKey
+import androidx.compose.runtime.Composable
 import androidx.datastore.preferences.core.mutablePreferencesOf
-import androidx.glance.layout.defaultWeight
 import androidx.glance.Button
 import androidx.glance.GlanceId
 import androidx.glance.GlanceModifier
@@ -35,7 +35,7 @@ import androidx.glance.state.PreferencesGlanceStateDefinition
 import androidx.glance.text.FontWeight
 import androidx.glance.text.Text
 import androidx.glance.text.TextStyle
-import androidx.glance.unit.ColorProvider
+import androidx.glance.color.ColorProvider
 import com.oak.schedule.data.db.AppDatabase
 import com.oak.schedule.data.db.LessonEntity
 import com.oak.schedule.data.model.LessonStatus
@@ -81,7 +81,7 @@ class ScheduleWidget : GlanceAppWidget() {
                     Column(modifier = GlanceModifier.fillMaxSize()) {
                         Row(modifier = GlanceModifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                             Text(text = if (group.isBlank()) "Ввести группу" else "Группа $group", style = TextStyle(fontWeight = FontWeight.Bold, color = WidgetText))
-                            Spacer(modifier = GlanceModifier.defaultWeight())
+                            Spacer(modifier = GlanceModifier.width(4.dp))
                             Text(text = nowText, style = TextStyle(color = WidgetGray))
                             Spacer(modifier = GlanceModifier.width(8.dp))
                             Button(text = "⟳", onClick = actionRunCallback<RefreshAction>())
@@ -96,7 +96,7 @@ class ScheduleWidget : GlanceAppWidget() {
                         } else {
                             WeekPage(allLessons = allLessons, todayDow = today.dayOfWeek.value)
                         }
-                        Spacer(modifier = GlanceModifier.defaultWeight())
+                        Spacer(modifier = GlanceModifier.width(4.dp))
                         Row(modifier = GlanceModifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                             Button(text = "‹", onClick = actionRunCallback<PrevPageAction>())
                             Spacer(modifier = GlanceModifier.width(8.dp))
@@ -110,7 +110,7 @@ class ScheduleWidget : GlanceAppWidget() {
         }
     }
 
-    @androidx.glance.GlanceComposable
+    @Composable
     private fun NowPage(status: LessonStatus, todayLessonsCount: Int) {
         when (status) {
             is LessonStatus.InLesson -> {
@@ -163,7 +163,7 @@ class ScheduleWidget : GlanceAppWidget() {
         Text(text = nextText, style = TextStyle(color = WidgetGray))
     }
 
-    @androidx.glance.GlanceComposable
+    @Composable
     private fun WeekPage(allLessons: List<LessonEntity>, todayDow: Int) {
         val names = mapOf(1 to "Пн", 2 to "Вт", 3 to "Ср", 4 to "Чт", 5 to "Пт", 6 to "Сб", 7 to "Вс")
         Column(modifier = GlanceModifier.fillMaxWidth()) {
