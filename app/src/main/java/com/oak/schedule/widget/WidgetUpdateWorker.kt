@@ -1,6 +1,7 @@
 package com.oak.schedule.widget
 
 import android.content.Context
+import androidx.glance.appwidget.GlanceAppWidgetManager
 import androidx.work.CoroutineWorker
 import androidx.work.ExistingPeriodicWorkPolicy
 import androidx.work.PeriodicWorkRequestBuilder
@@ -10,7 +11,10 @@ import java.util.concurrent.TimeUnit
 
 class WidgetUpdateWorker(context: Context, params: WorkerParameters) : CoroutineWorker(context, params) {
     override suspend fun doWork(): Result {
-        ScheduleWidget().updateAll(applicationContext)
+        val widget = ScheduleWidget()
+        GlanceAppWidgetManager(applicationContext)
+            .getGlanceIds(ScheduleWidget::class.java)
+            .forEach { widget.update(applicationContext, it) }
         return Result.success()
     }
 

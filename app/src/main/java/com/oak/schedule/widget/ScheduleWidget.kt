@@ -128,7 +128,7 @@ class ScheduleWidget : GlanceAppWidget() {
                 }
                 Spacer(modifier = GlanceModifier.height(8.dp))
                 Box(modifier = GlanceModifier.fillMaxWidth().height(8.dp).background(WidgetBarBg)) {
-                    Box(modifier = GlanceModifier.fillMaxWidth().height(8.dp).background(WidgetGreen))
+                    Box(modifier = GlanceModifier.fillMaxWidth().height(8.dp).background(WidgetGreen)) {}
                 }
                 Text(text = "${(status.progress * 100).toInt()}% • осталось ${status.remainingMin} мин", style = TextStyle(color = WidgetGray))
             }
@@ -137,7 +137,7 @@ class ScheduleWidget : GlanceAppWidget() {
                 Text(text = "до пары ${status.untilMin} мин", style = TextStyle(color = WidgetGray))
                 Spacer(modifier = GlanceModifier.height(8.dp))
                 Box(modifier = GlanceModifier.fillMaxWidth().height(8.dp).background(WidgetBarBg)) {
-                    Box(modifier = GlanceModifier.fillMaxWidth().height(8.dp).background(WidgetYellow))
+                    Box(modifier = GlanceModifier.fillMaxWidth().height(8.dp).background(WidgetYellow)) {}
                 }
                 Text(text = "Перемена • до пары ${status.untilMin} мин", style = TextStyle(color = WidgetGray))
             }
@@ -146,7 +146,7 @@ class ScheduleWidget : GlanceAppWidget() {
                 Text(text = status.next.subject, style = TextStyle(fontWeight = FontWeight.Bold, color = WidgetText))
                 Text(text = "${status.next.startTime}–${status.next.endTime}", style = TextStyle(color = WidgetGray))
                 Spacer(modifier = GlanceModifier.height(8.dp))
-                Box(modifier = GlanceModifier.fillMaxWidth().height(8.dp).background(WidgetBarBg))
+                Box(modifier = GlanceModifier.fillMaxWidth().height(8.dp).background(WidgetBarBg)) {}
                 Text(text = "До пары ${status.inMin} мин", style = TextStyle(color = WidgetGray))
             }
             LessonStatus.NoLessons -> {
