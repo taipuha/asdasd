@@ -45,7 +45,7 @@ object BellSchedule {
     }
 
     fun minutesBetween(a: LocalTime, b: LocalTime): Long =
-        (b.hour * 60 + b.minute) - (a.hour * 60 + a.minute)
+        ((b.hour * 60 + b.minute) - (a.hour * 60 + a.minute)).toLong()
 }
 
 sealed interface LessonStatus {

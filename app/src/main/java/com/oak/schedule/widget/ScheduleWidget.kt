@@ -5,7 +5,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.stringPreferencesKey
-import androidx.datastore.preferences.core.toMutablePreferences
+import androidx.datastore.preferences.core.mutablePreferencesOf
 import androidx.glance.layout.defaultWeight
 import androidx.glance.Button
 import androidx.glance.GlanceId
@@ -188,8 +188,8 @@ class ScheduleWidget : GlanceAppWidget() {
 
 class NextPageAction : ActionCallback {
     override suspend fun onAction(context: Context, glanceId: GlanceId, parameters: ActionParameters) {
-        updateAppWidgetState(context, PreferencesGlanceStateDefinition, glanceId) { prefs ->
-            prefs.toMutablePreferences().apply { this[WidgetPageKey] = "1" }
+        updateAppWidgetState(context, PreferencesGlanceStateDefinition, glanceId) {
+            mutablePreferencesOf(WidgetPageKey to "1")
         }
         ScheduleWidget().update(context, glanceId)
     }
@@ -197,8 +197,8 @@ class NextPageAction : ActionCallback {
 
 class PrevPageAction : ActionCallback {
     override suspend fun onAction(context: Context, glanceId: GlanceId, parameters: ActionParameters) {
-        updateAppWidgetState(context, PreferencesGlanceStateDefinition, glanceId) { prefs ->
-            prefs.toMutablePreferences().apply { this[WidgetPageKey] = "0" }
+        updateAppWidgetState(context, PreferencesGlanceStateDefinition, glanceId) {
+            mutablePreferencesOf(WidgetPageKey to "0")
         }
         ScheduleWidget().update(context, glanceId)
     }

@@ -98,8 +98,9 @@ class MainActivity : ComponentActivity() {
     private fun launchCamera() {
         val file = File(cacheDir, "camera").apply { mkdirs() }
         val img = File(file, "photo_${System.currentTimeMillis()}.jpg")
-        cameraUri = FileProvider.getUriForFile(this, "$packageName.fileprovider", img)
-        takePicture.launch(cameraUri)
+        val uri = FileProvider.getUriForFile(this, "$packageName.fileprovider", img)
+        cameraUri = uri
+        takePicture.launch(uri)
     }
 }
 

@@ -41,8 +41,9 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     private val _loading = MutableStateFlow(false)
 
     val state: StateFlow<UiState> = combine(
-        repo.prefs.group, repo.prefs.darkTheme, repo.observeLessons(), repo.observeNotes(), _message, _loading
-    ) { group, dark, lessons, notes, msg, loading ->
+        repo.prefs.group, repo.prefs.darkTheme, repo.observeLessons(), repo.observeNotes(),
+        combine(_message, _loading) { m, l -> m to l }
+    ) { group, dark, lessons, notes, (msg, loading) ->
         UiState(group = group, darkTheme = dark, lessons = lessons, notes = notes, message = msg, loading = loading)
     }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), UiState())
 
