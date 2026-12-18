@@ -5,6 +5,8 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.stringPreferencesKey
+import androidx.datastore.preferences.core.toMutablePreferences
+import androidx.glance.layout.defaultWeight
 import androidx.glance.Button
 import androidx.glance.GlanceId
 import androidx.glance.GlanceModifier
@@ -108,7 +110,7 @@ class ScheduleWidget : GlanceAppWidget() {
         }
     }
 
-    @androidx.glance.Composable
+    @androidx.glance.GlanceComposable
     private fun NowPage(status: LessonStatus, todayLessonsCount: Int) {
         when (status) {
             is LessonStatus.InLesson -> {
@@ -161,7 +163,7 @@ class ScheduleWidget : GlanceAppWidget() {
         Text(text = nextText, style = TextStyle(color = WidgetGray))
     }
 
-    @androidx.glance.Composable
+    @androidx.glance.GlanceComposable
     private fun WeekPage(allLessons: List<LessonEntity>, todayDow: Int) {
         val names = mapOf(1 to "Пн", 2 to "Вт", 3 to "Ср", 4 to "Чт", 5 to "Пт", 6 to "Сб", 7 to "Вс")
         Column(modifier = GlanceModifier.fillMaxWidth()) {
