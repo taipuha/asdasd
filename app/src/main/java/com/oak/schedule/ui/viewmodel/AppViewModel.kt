@@ -73,7 +73,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
                 if (!result.foundGroup) {
                     _message.value = "Группа $group не найдена в тексте. Проверьте группу или измените её."
                 } else if (result.lessons.isEmpty()) {
-                    _message.value = "Не удалось распознать пары. Попробуйте другое фото."
+                    _message.value = "Группа $group найдена, но дни недели и пары не распознаны. Для таблицы загрузите .xlsx или сфотографируйте таблицу целиком, включая колонку дней."
                 } else {
                     repo.replaceLessons(result.lessons)
                     _message.value = "Загружено пар: ${result.lessons.size}"
