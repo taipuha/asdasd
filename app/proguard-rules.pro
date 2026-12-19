@@ -1,0 +1,2 @@
+-keep class com.oak.schedule.data.db.** { *; }
+-dontwarn org.apache.poi.**
