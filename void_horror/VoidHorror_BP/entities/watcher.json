@@ -1,0 +1,42 @@
+{
+  "format_version": "1.26.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "voidhorror:watcher",
+      "is_spawnable": false,
+      "is_summonable": true
+    },
+    "components": {
+      "minecraft:behavior.look_at_player": {
+        "look_time": {
+          "min": 4,
+          "max": 7
+        },
+        "look_distance": 64,
+        "priority": 1
+      },
+      "minecraft:collision_box": {
+        "height": 2.5,
+        "width": 0.6
+      },
+      "minecraft:despawn": {
+        "despawn_from_distance": {}
+      },
+      "minecraft:health": {
+        "value": 60,
+        "max": 60
+      },
+      "minecraft:nameable": {},
+      "minecraft:physics": {},
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:type_family": {
+        "family": [
+          "vh_watcher"
+        ]
+      }
+    }
+  }
+}

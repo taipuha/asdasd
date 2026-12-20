@@ -1,0 +1,33 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "voidhorror:stalker",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/vh/stalker"
+      },
+      "geometry": {
+        "default": "geometry.voidhorror.stalker"
+      },
+      "animations": {
+        "look": "animation.vh.look",
+        "idle": "animation.vh.stalker_idle",
+        "walk": "animation.vh.stalker_walk",
+        "move": "controller.vh.stalker_move"
+      },
+      "scripts": {
+        "animate": [
+          "look",
+          "move"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.vh_body",
+        "controller.render.vh_glow_head"
+      ]
+    }
+  }
+}

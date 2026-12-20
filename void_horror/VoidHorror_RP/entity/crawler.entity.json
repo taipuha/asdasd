@@ -1,0 +1,32 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "voidhorror:crawler",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/vh/crawler"
+      },
+      "geometry": {
+        "default": "geometry.voidhorror.crawler"
+      },
+      "animations": {
+        "look": "animation.vh.look",
+        "idle": "animation.vh.crawler_idle",
+        "walk": "animation.vh.crawler_walk",
+        "move": "controller.vh.crawler_move"
+      },
+      "scripts": {
+        "animate": [
+          "look",
+          "move"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.vh_body"
+      ]
+    }
+  }
+}

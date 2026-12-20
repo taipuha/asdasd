@@ -1,0 +1,40 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "ПУСТОТА — самый страшный хоррор-мод для Minecraft Bedrock 26.70. Шёпот, скримеры, туман, фигуры в темноте.",
+    "name": "ПУСТОТА [Behavior]",
+    "uuid": "20308242-eef2-42bf-a53e-6f97384dec8b",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      70
+    ]
+  },
+  "modules": [
+    {
+      "description": "ПУСТОТА behavior",
+      "type": "data",
+      "uuid": "a3c37d2a-e6f6-43e1-b55a-e06968610181",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "9ba1f5b1-bfb9-4660-ba8f-8b0ba0e7280f",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

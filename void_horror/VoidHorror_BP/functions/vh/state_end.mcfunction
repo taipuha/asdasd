@@ -1,0 +1,15 @@
+execute if score @s vh_state matches 1 run function vh/ends/e1
+execute if score @s vh_state matches 2 run function vh/ends/e2
+execute if score @s vh_state matches 3 run function vh/ends/e3
+execute if score @s vh_state matches 4 run function vh/ends/e4
+execute if score @s vh_state matches 5 run function vh/ends/e5
+execute if score @s vh_state matches 6 run function vh/ends/e6
+execute if score @s vh_state matches 7 run function vh/ends/e7
+execute if score @s vh_state matches 8 run function vh/ends/e8
+execute if score @s vh_state matches 9 run function vh/ends/e9
+execute if score @s vh_state matches 10 run function vh/ends/e10
+execute if score @s vh_state matches 11 run function vh/ends/e11
+execute if score @s vh_state matches 12 run function vh/ends/e12
+execute if score @s vh_state matches 13 run function vh/ends/e13
+execute if score @s vh_state matches 14 run function vh/ends/e14
+execute if score @s vh_state matches 15 run function vh/ends/e15

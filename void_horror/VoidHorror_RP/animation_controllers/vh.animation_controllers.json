@@ -1,0 +1,55 @@
+{
+  "format_version": "1.16.0",
+  "animation_controllers": {
+    "controller.vh.stalker_move": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "animations": [
+            "idle"
+          ],
+          "transitions": [
+            {
+              "moving": "query.modified_move_speed > 0.01"
+            }
+          ]
+        },
+        "moving": {
+          "animations": [
+            "walk"
+          ],
+          "transitions": [
+            {
+              "default": "query.modified_move_speed <= 0.01"
+            }
+          ]
+        }
+      }
+    },
+    "controller.vh.crawler_move": {
+      "initial_state": "default",
+      "states": {
+        "default": {
+          "animations": [
+            "idle"
+          ],
+          "transitions": [
+            {
+              "moving": "query.modified_move_speed > 0.01"
+            }
+          ]
+        },
+        "moving": {
+          "animations": [
+            "walk"
+          ],
+          "transitions": [
+            {
+              "default": "query.modified_move_speed <= 0.01"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

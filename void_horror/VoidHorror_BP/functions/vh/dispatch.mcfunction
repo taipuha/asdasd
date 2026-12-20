@@ -1,0 +1,15 @@
+execute if score @s vh_pick matches 1 run function vh/events/e1
+execute if score @s vh_pick matches 2 run function vh/events/e2
+execute if score @s vh_pick matches 3 run function vh/events/e3
+execute if score @s vh_pick matches 4 run function vh/events/e4
+execute if score @s vh_pick matches 5 run function vh/events/e5
+execute if score @s vh_pick matches 6 run function vh/events/e6
+execute if score @s vh_pick matches 7 run function vh/events/e7
+execute if score @s vh_pick matches 8 run function vh/events/e8
+execute if score @s vh_pick matches 9 run function vh/events/e9
+execute if score @s vh_pick matches 10 run function vh/events/e10
+execute if score @s vh_pick matches 11 run function vh/events/e11
+execute if score @s vh_pick matches 12 run function vh/events/e12
+execute if score @s vh_pick matches 13 run function vh/events/e13
+execute if score @s vh_pick matches 14 run function vh/events/e14
+execute if score @s vh_pick matches 15 run function vh/events/e15

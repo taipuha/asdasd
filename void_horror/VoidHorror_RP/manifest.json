@@ -1,0 +1,30 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "ПУСТОТА — ресурсы хоррор-мода: модели, скримеры, туман, звуки, частицы.",
+    "name": "ПУСТОТА [Resource]",
+    "uuid": "9ba1f5b1-bfb9-4660-ba8f-8b0ba0e7280f",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      70
+    ]
+  },
+  "modules": [
+    {
+      "description": "ПУСТОТА resources",
+      "type": "resources",
+      "uuid": "862d0e90-720b-44c4-bb28-70e2921fb18a",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

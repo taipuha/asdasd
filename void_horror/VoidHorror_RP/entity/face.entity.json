@@ -1,0 +1,30 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "voidhorror:face",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/vh/face"
+      },
+      "geometry": {
+        "default": "geometry.voidhorror.face"
+      },
+      "animations": {
+        "look": "animation.vh.look",
+        "scream": "animation.vh.face_scream"
+      },
+      "scripts": {
+        "animate": [
+          "look",
+          "scream"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.vh_full_glow"
+      ]
+    }
+  }
+}

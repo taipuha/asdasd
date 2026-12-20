@@ -1,0 +1,158 @@
+{
+  "format_version": "1.26.70",
+  "sound_definitions": {
+    "voidhorror.scream1": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/vh/scream1",
+          "volume": 1.0
+        }
+      ]
+    },
+    "voidhorror.scream2": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/vh/scream2",
+          "volume": 1.0
+        }
+      ]
+    },
+    "voidhorror.whisper1": {
+      "category": "ambient",
+      "sounds": [
+        {
+          "name": "sounds/vh/whisper1",
+          "volume": 0.9
+        }
+      ]
+    },
+    "voidhorror.whisper2": {
+      "category": "ambient",
+      "sounds": [
+        {
+          "name": "sounds/vh/whisper2",
+          "volume": 0.9
+        }
+      ]
+    },
+    "voidhorror.whisper3": {
+      "category": "ambient",
+      "sounds": [
+        {
+          "name": "sounds/vh/whisper3",
+          "volume": 0.9
+        }
+      ]
+    },
+    "voidhorror.breath": {
+      "category": "ambient",
+      "sounds": [
+        {
+          "name": "sounds/vh/breath",
+          "volume": 1.0
+        }
+      ]
+    },
+    "voidhorror.heartbeat": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/vh/heartbeat",
+          "volume": 1.0
+        }
+      ]
+    },
+    "voidhorror.static": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/vh/static",
+          "volume": 0.9
+        }
+      ]
+    },
+    "voidhorror.roar": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/vh/roar",
+          "volume": 1.0
+        }
+      ]
+    },
+    "voidhorror.laugh1": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/vh/laugh1",
+          "volume": 0.9
+        }
+      ]
+    },
+    "voidhorror.laugh2": {
+      "category": "hostile",
+      "sounds": [
+        {
+          "name": "sounds/vh/laugh2",
+          "volume": 0.9
+        }
+      ]
+    },
+    "voidhorror.vanish": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/vh/vanish",
+          "volume": 1.0
+        }
+      ]
+    },
+    "voidhorror.appear": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/vh/appear",
+          "volume": 1.0
+        }
+      ]
+    },
+    "voidhorror.drone": {
+      "category": "ambient",
+      "sounds": [
+        {
+          "name": "sounds/vh/drone",
+          "volume": 1.0
+        }
+      ]
+    },
+    "voidhorror.cold": {
+      "category": "ambient",
+      "sounds": [
+        {
+          "name": "sounds/vh/cold",
+          "volume": 1.0
+        }
+      ]
+    },
+    "voidhorror.creak": {
+      "category": "ambient",
+      "sounds": [
+        {
+          "name": "sounds/vh/creak",
+          "volume": 0.9
+        }
+      ]
+    },
+    "voidhorror.footstep": {
+      "category": "neutral",
+      "sounds": [
+        {
+          "name": "sounds/vh/footstep",
+          "volume": 1.0
+        }
+      ]
+    }
+  }
+}

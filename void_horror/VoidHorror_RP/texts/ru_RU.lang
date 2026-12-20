@@ -1,0 +1,10 @@
+entity.voidhorror:stalker.name=Странник
+entity.voidhorror:crawler.name=Ползун
+entity.voidhorror:hollow.name=Полый
+entity.voidhorror:face.name=Лицо
+entity.voidhorror:watcher.name=Смотритель
+entity.stalker.name=Странник
+entity.crawler.name=Ползун
+entity.hollow.name=Полый
+entity.face.name=Лицо
+entity.watcher.name=Смотритель

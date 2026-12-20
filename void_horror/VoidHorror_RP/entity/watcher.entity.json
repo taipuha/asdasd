@@ -1,0 +1,31 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "voidhorror:watcher",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/vh/watcher"
+      },
+      "geometry": {
+        "default": "geometry.voidhorror.stalker"
+      },
+      "animations": {
+        "look": "animation.vh.look",
+        "idle": "animation.vh.watcher_idle"
+      },
+      "scripts": {
+        "animate": [
+          "look",
+          "idle"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.vh_body",
+        "controller.render.vh_glow_head"
+      ]
+    }
+  }
+}

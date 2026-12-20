@@ -1,0 +1,30 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "voidhorror:hollow",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/vh/hollow"
+      },
+      "geometry": {
+        "default": "geometry.voidhorror.hollow"
+      },
+      "animations": {
+        "look": "animation.vh.look",
+        "idle": "animation.vh.hollow_idle"
+      },
+      "scripts": {
+        "animate": [
+          "look",
+          "idle"
+        ]
+      },
+      "render_controllers": [
+        "controller.render.vh_full_glow"
+      ]
+    }
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "format_version": "1.12.0",
+  "geometry.voidhorror.crawler": {
+    "visible_bounds_width": 2,
+    "visible_bounds_height": 1,
+    "visible_bounds_offset": [
+      0,
+      0.5,
+      0
+    ],
+    "texturewidth": 64,
+    "textureheight": 64,
+    "bones": [
+      {
+        "name": "root",
+        "pivot": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "body",
+        "parent": "root",
+        "pivot": [
+          0,
+          6,
+          0
+        ],
+        "cubes": [
+          {
+            "origin": [
+              -4,
+              4,
+              -7
+            ],
+            "size": [
+              8,
+              5,
+              14
+            ],
+            "uv": [
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "head",
+        "parent": "body",
+        "pivot": [
+          0,
+          6,
+          -7
+        ],
+        "cubes": [
+          {
+            "origin": [
+              -3,
+              4.5,
+              -11
+            ],
+            "size": [
+              6,
+              5,
+              4
+            ],
+            "uv": [
+              40,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "legFL",
+        "parent": "body",
+        "pivot": [
+          -4,
+          5.5,
+          -4
+        ],
+        "cubes": [
+          {
+            "origin": [
+              -10,
+              0.5,
+              -5
+            ],
+            "size": [
+              6,
+              4,
+              2
+            ],
+            "uv": [
+              0,
+              24
+            ]
+          }
+        ]
+      },
+      {
+        "name": "legFR",
+        "parent": "body",
+        "pivot": [
+          4,
+          5.5,
+          -4
+        ],
+        "cubes": [
+          {
+            "origin": [
+              4,
+              0.5,
+              -5
+            ],
+            "size": [
+              6,
+              4,
+              2
+            ],
+            "uv": [
+              16,
+              24
+            ]
+          }
+        ]
+      },
+      {
+        "name": "legBL",
+        "parent": "body",
+        "pivot": [
+          -4,
+          5.5,
+          4
+        ],
+        "cubes": [
+          {
+            "origin": [
+              -10,
+              0.5,
+              3
+            ],
+            "size": [
+              6,
+              4,
+              2
+            ],
+            "uv": [
+              32,
+              24
+            ]
+          }
+        ]
+      },
+      {
+        "name": "legBR",
+        "parent": "body",
+        "pivot": [
+          4,
+          5.5,
+          4
+        ],
+        "cubes": [
+          {
+            "origin": [
+              4,
+              0.5,
+              3
+            ],
+            "size": [
+              6,
+              4,
+              2
+            ],
+            "uv": [
+              48,
+              24
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

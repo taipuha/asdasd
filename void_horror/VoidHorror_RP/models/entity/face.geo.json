@@ -1,0 +1,78 @@
+{
+  "format_version": "1.12.0",
+  "geometry.voidhorror.face": {
+    "visible_bounds_width": 2,
+    "visible_bounds_height": 1.5,
+    "visible_bounds_offset": [
+      0,
+      1,
+      0
+    ],
+    "texturewidth": 64,
+    "textureheight": 64,
+    "bones": [
+      {
+        "name": "root",
+        "pivot": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "head",
+        "parent": "root",
+        "pivot": [
+          0,
+          10,
+          0
+        ],
+        "cubes": [
+          {
+            "origin": [
+              -12,
+              6,
+              -4
+            ],
+            "size": [
+              24,
+              14,
+              8
+            ],
+            "uv": [
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "jaw",
+        "parent": "head",
+        "pivot": [
+          0,
+          6,
+          0
+        ],
+        "cubes": [
+          {
+            "origin": [
+              -10,
+              0,
+              -3.5
+            ],
+            "size": [
+              20,
+              6,
+              7
+            ],
+            "uv": [
+              0,
+              24
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
