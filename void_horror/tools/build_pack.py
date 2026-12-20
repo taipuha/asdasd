@@ -17,8 +17,11 @@ def wj(path, obj):
     w(path, json.dumps(obj, ensure_ascii=False, indent=2) + "\n")
 
 # ============================================================ MANIFESTS
-bp_header = str(uuid.uuid4()); bp_module = str(uuid.uuid4())
-rp_header = str(uuid.uuid4()); rp_module = str(uuid.uuid4())
+# СТАБИЛЬНЫЕ UUID паков — НЕ менять (каждая смена = «новый» пак, повторный импорт ломает миры)
+bp_header = "20308242-eef2-42bf-a53e-6f97384dec8b"
+bp_module = "a3c37d2a-e6f6-43e1-b55a-e06968610181"
+rp_header = "9ba1f5b1-bfb9-4660-ba8f-8b0ba0e7280f"
+rp_module = "862d0e90-720b-44c4-bb28-70e2921fb18a"
 
 wj("VoidHorror_BP/manifest.json", {
     "format_version": 2,
@@ -620,7 +623,7 @@ wj("VoidHorror_BP/entities/stalker.json", {
                 "priority": 1,
                 "within_radius": 40,
                 "entity_types": [{
-                    "filters": {"test": "is_family", "subject": "other", "value": "player"},
+                    "filters": {"any_of": [{"test": "is_family", "subject": "other", "value": "player"}]},
                     "max_dist": 40
                 }]
             },
@@ -654,7 +657,7 @@ wj("VoidHorror_BP/entities/crawler.json", {
                 "priority": 1,
                 "within_radius": 26,
                 "entity_types": [{
-                    "filters": {"test": "is_family", "subject": "other", "value": "player"},
+                    "filters": {"any_of": [{"test": "is_family", "subject": "other", "value": "player"}]},
                     "max_dist": 26
                 }]
             },
