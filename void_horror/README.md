@@ -4,8 +4,10 @@
 
 ## Скачать
 
-- **[VoidHorror_26.70.mcaddon](https://github.com/taipuha/asdasd/releases/download/v1.0.0/VoidHorror_26.70.mcaddon)** — полный аддон (оба пака, один файл)
-- Все файлы релиза: **[releases/tag/v1.0.0](https://github.com/taipuha/asdasd/releases/tag/v1.0.0)** (там же отдельно `.mcpack` на каждый пак)
+- **[VoidHorror_26.70.mcaddon](https://github.com/taipuha/asdasd/raw/refs/heads/arena/0b526001-asdasd/void_horror/VoidHorror_26.70.mcaddon)** — полный аддон (оба пака, один файл), скачивается сразу
+- Страница релиза: **[v1.0.0](https://github.com/taipuha/asdasd/releases/tag/v1.0.0)**
+- Отдельные паки: [VoidHorror_BP.mcpack](https://github.com/taipuha/asdasd/raw/refs/heads/arena/0b526001-asdasd/void_horror/VoidHorror_BP.mcpack) и [VoidHorror_RP.mcpack](https://github.com/taipuha/asdasd/raw/refs/heads/arena/0b526001-asdasd/void_horror/VoidHorror_RP.mcpack)
+- Исходники и генераторы: папка [`void_horror/`](https://github.com/taipuha/asdasd/tree/arena/0b526001-asdasd/void_horror)
 
 ## Что внутри
 
