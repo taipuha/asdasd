@@ -1,0 +1,1428 @@
+{
+ "map": "rp_zarechye_v1",
+ "targets": [
+  {
+   "name": "apt_01_a",
+   "pos": [
+    -2662.0,
+    1376.0,
+    16
+   ]
+  },
+  {
+   "name": "apt_01_b",
+   "pos": [
+    -2346.0,
+    1376.0,
+    16
+   ]
+  },
+  {
+   "name": "apt_02_a",
+   "pos": [
+    -1750.0,
+    1376.0,
+    16
+   ]
+  },
+  {
+   "name": "apt_02_b",
+   "pos": [
+    -1434.0,
+    1376.0,
+    16
+   ]
+  },
+  {
+   "name": "apt_03_a",
+   "pos": [
+    -2662.0,
+    1728.0,
+    16
+   ]
+  },
+  {
+   "name": "apt_03_b",
+   "pos": [
+    -2346.0,
+    1728.0,
+    16
+   ]
+  },
+  {
+   "name": "apt_04_a",
+   "pos": [
+    -1750.0,
+    1728.0,
+    16
+   ]
+  },
+  {
+   "name": "apt_04_b",
+   "pos": [
+    -1434.0,
+    1728.0,
+    16
+   ]
+  },
+  {
+   "name": "apt_05_a",
+   "pos": [
+    -2662.0,
+    1376.0,
+    160
+   ]
+  },
+  {
+   "name": "apt_05_b",
+   "pos": [
+    -2346.0,
+    1376.0,
+    160
+   ]
+  },
+  {
+   "name": "apt_06_a",
+   "pos": [
+    -1750.0,
+    1376.0,
+    160
+   ]
+  },
+  {
+   "name": "apt_06_b",
+   "pos": [
+    -1434.0,
+    1376.0,
+    160
+   ]
+  },
+  {
+   "name": "apt_07_a",
+   "pos": [
+    -2662.0,
+    1728.0,
+    160
+   ]
+  },
+  {
+   "name": "apt_07_b",
+   "pos": [
+    -2346.0,
+    1728.0,
+    160
+   ]
+  },
+  {
+   "name": "apt_08_a",
+   "pos": [
+    -1750.0,
+    1728.0,
+    160
+   ]
+  },
+  {
+   "name": "apt_08_b",
+   "pos": [
+    -1434.0,
+    1728.0,
+    160
+   ]
+  },
+  {
+   "name": "apt_09_a",
+   "pos": [
+    -2662.0,
+    1376.0,
+    304
+   ]
+  },
+  {
+   "name": "apt_09_b",
+   "pos": [
+    -2346.0,
+    1376.0,
+    304
+   ]
+  },
+  {
+   "name": "apt_10_a",
+   "pos": [
+    -1750.0,
+    1376.0,
+    304
+   ]
+  },
+  {
+   "name": "apt_10_b",
+   "pos": [
+    -1434.0,
+    1376.0,
+    304
+   ]
+  },
+  {
+   "name": "apt_11_a",
+   "pos": [
+    -2662.0,
+    1728.0,
+    304
+   ]
+  },
+  {
+   "name": "apt_11_b",
+   "pos": [
+    -2346.0,
+    1728.0,
+    304
+   ]
+  },
+  {
+   "name": "apt_12_a",
+   "pos": [
+    -1750.0,
+    1728.0,
+    304
+   ]
+  },
+  {
+   "name": "apt_12_b",
+   "pos": [
+    -1434.0,
+    1728.0,
+    304
+   ]
+  },
+  {
+   "name": "apt_13_a",
+   "pos": [
+    -2662.0,
+    1376.0,
+    448
+   ]
+  },
+  {
+   "name": "apt_13_b",
+   "pos": [
+    -2346.0,
+    1376.0,
+    448
+   ]
+  },
+  {
+   "name": "apt_14_a",
+   "pos": [
+    -1750.0,
+    1376.0,
+    448
+   ]
+  },
+  {
+   "name": "apt_14_b",
+   "pos": [
+    -1434.0,
+    1376.0,
+    448
+   ]
+  },
+  {
+   "name": "apt_15_a",
+   "pos": [
+    -2662.0,
+    1728.0,
+    448
+   ]
+  },
+  {
+   "name": "apt_15_b",
+   "pos": [
+    -2346.0,
+    1728.0,
+    448
+   ]
+  },
+  {
+   "name": "apt_16_a",
+   "pos": [
+    -1750.0,
+    1728.0,
+    448
+   ]
+  },
+  {
+   "name": "apt_16_b",
+   "pos": [
+    -1434.0,
+    1728.0,
+    448
+   ]
+  },
+  {
+   "name": "apt_17_a",
+   "pos": [
+    -2662.0,
+    1376.0,
+    592
+   ]
+  },
+  {
+   "name": "apt_17_b",
+   "pos": [
+    -2346.0,
+    1376.0,
+    592
+   ]
+  },
+  {
+   "name": "apt_18_a",
+   "pos": [
+    -1750.0,
+    1376.0,
+    592
+   ]
+  },
+  {
+   "name": "apt_18_b",
+   "pos": [
+    -1434.0,
+    1376.0,
+    592
+   ]
+  },
+  {
+   "name": "apt_19_a",
+   "pos": [
+    -2662.0,
+    1728.0,
+    592
+   ]
+  },
+  {
+   "name": "apt_19_b",
+   "pos": [
+    -2346.0,
+    1728.0,
+    592
+   ]
+  },
+  {
+   "name": "apt_20_a",
+   "pos": [
+    -1750.0,
+    1728.0,
+    592
+   ]
+  },
+  {
+   "name": "apt_20_b",
+   "pos": [
+    -1434.0,
+    1728.0,
+    592
+   ]
+  },
+  {
+   "name": "apt_lobby",
+   "pos": [
+    -2048,
+    1380,
+    16
+   ]
+  },
+  {
+   "name": "apt_floor5",
+   "pos": [
+    -2048,
+    1400,
+    592
+   ]
+  },
+  {
+   "name": "mayor_lobby",
+   "pos": [
+    -2808,
+    128,
+    32
+   ]
+  },
+  {
+   "name": "mayor_office",
+   "pos": [
+    -3064,
+    0,
+    208
+   ]
+  },
+  {
+   "name": "cell_1584",
+   "pos": [
+    -3164,
+    -1504,
+    16
+   ]
+  },
+  {
+   "name": "cell_1424",
+   "pos": [
+    -3164,
+    -1336,
+    16
+   ]
+  },
+  {
+   "name": "police_lobby",
+   "pos": [
+    -2714,
+    -1344,
+    16
+   ]
+  },
+  {
+   "name": "police_upper",
+   "pos": [
+    -2944,
+    -1400,
+    176
+   ]
+  },
+  {
+   "name": "shop",
+   "pos": [
+    -2080,
+    -960,
+    16
+   ]
+  },
+  {
+   "name": "shop_back",
+   "pos": [
+    -2080,
+    -1124,
+    16
+   ]
+  },
+  {
+   "name": "cafe",
+   "pos": [
+    -1728,
+    -960,
+    16
+   ]
+  },
+  {
+   "name": "cafe_back",
+   "pos": [
+    -1728,
+    -1124,
+    16
+   ]
+  },
+  {
+   "name": "pharmacy",
+   "pos": [
+    -1376,
+    -960,
+    16
+   ]
+  },
+  {
+   "name": "pharmacy_back",
+   "pos": [
+    -1376,
+    -1124,
+    16
+   ]
+  },
+  {
+   "name": "post",
+   "pos": [
+    -1024,
+    -960,
+    16
+   ]
+  },
+  {
+   "name": "post_back",
+   "pos": [
+    -1024,
+    -1124,
+    16
+   ]
+  },
+  {
+   "name": "house_1_a",
+   "pos": [
+    997,
+    456,
+    24
+   ]
+  },
+  {
+   "name": "house_1_b",
+   "pos": [
+    1173,
+    456,
+    24
+   ]
+  },
+  {
+   "name": "house_2_a",
+   "pos": [
+    1562,
+    480,
+    24
+   ]
+  },
+  {
+   "name": "house_2_b",
+   "pos": [
+    1770,
+    480,
+    24
+   ]
+  },
+  {
+   "name": "house_3_a",
+   "pos": [
+    2149,
+    456,
+    24
+   ]
+  },
+  {
+   "name": "house_3_b",
+   "pos": [
+    2325,
+    456,
+    24
+   ]
+  },
+  {
+   "name": "house_4_a",
+   "pos": [
+    2725,
+    456,
+    24
+   ]
+  },
+  {
+   "name": "house_4_b",
+   "pos": [
+    2901,
+    456,
+    24
+   ]
+  },
+  {
+   "name": "house_5_a",
+   "pos": [
+    986,
+    -480,
+    24
+   ]
+  },
+  {
+   "name": "house_5_b",
+   "pos": [
+    1194,
+    -480,
+    24
+   ]
+  },
+  {
+   "name": "house_6_a",
+   "pos": [
+    1573,
+    -456,
+    24
+   ]
+  },
+  {
+   "name": "house_6_b",
+   "pos": [
+    1749,
+    -456,
+    24
+   ]
+  },
+  {
+   "name": "house_7_a",
+   "pos": [
+    2149,
+    -456,
+    24
+   ]
+  },
+  {
+   "name": "house_7_b",
+   "pos": [
+    2325,
+    -456,
+    24
+   ]
+  },
+  {
+   "name": "house_8_a",
+   "pos": [
+    2714,
+    -480,
+    24
+   ]
+  },
+  {
+   "name": "house_8_b",
+   "pos": [
+    2922,
+    -480,
+    24
+   ]
+  },
+  {
+   "name": "bridge_mid",
+   "pos": [
+    0,
+    0,
+    8
+   ]
+  },
+  {
+   "name": "village_gate",
+   "pos": [
+    700,
+    0,
+    8
+   ]
+  },
+  {
+   "name": "village_end",
+   "pos": [
+    3090,
+    0,
+    8
+   ]
+  },
+  {
+   "name": "forest_north",
+   "pos": [
+    2000,
+    1500,
+    90
+   ]
+  },
+  {
+   "name": "quay_north",
+   "pos": [
+    -700,
+    1900,
+    8
+   ]
+  },
+  {
+   "name": "yard_police",
+   "pos": [
+    -2950,
+    -1850,
+    8
+   ]
+  }
+ ],
+ "doors": [
+  {
+   "name": "apt_01",
+   "kind": "apartment",
+   "pos": [
+    -2232.5,
+    1492.0,
+    62.5
+   ],
+   "label": "Квартира 1"
+  },
+  {
+   "name": "apt_02",
+   "kind": "apartment",
+   "pos": [
+    -1863.5,
+    1492.0,
+    62.5
+   ],
+   "label": "Квартира 2"
+  },
+  {
+   "name": "apt_03",
+   "kind": "apartment",
+   "pos": [
+    -2232.5,
+    1612.0,
+    62.5
+   ],
+   "label": "Квартира 3"
+  },
+  {
+   "name": "apt_04",
+   "kind": "apartment",
+   "pos": [
+    -1863.5,
+    1612.0,
+    62.5
+   ],
+   "label": "Квартира 4"
+  },
+  {
+   "name": "apt_05",
+   "kind": "apartment",
+   "pos": [
+    -2232.5,
+    1492.0,
+    206.5
+   ],
+   "label": "Квартира 5"
+  },
+  {
+   "name": "apt_06",
+   "kind": "apartment",
+   "pos": [
+    -1863.5,
+    1492.0,
+    206.5
+   ],
+   "label": "Квартира 6"
+  },
+  {
+   "name": "apt_07",
+   "kind": "apartment",
+   "pos": [
+    -2232.5,
+    1612.0,
+    206.5
+   ],
+   "label": "Квартира 7"
+  },
+  {
+   "name": "apt_08",
+   "kind": "apartment",
+   "pos": [
+    -1863.5,
+    1612.0,
+    206.5
+   ],
+   "label": "Квартира 8"
+  },
+  {
+   "name": "apt_09",
+   "kind": "apartment",
+   "pos": [
+    -2232.5,
+    1492.0,
+    350.5
+   ],
+   "label": "Квартира 9"
+  },
+  {
+   "name": "apt_10",
+   "kind": "apartment",
+   "pos": [
+    -1863.5,
+    1492.0,
+    350.5
+   ],
+   "label": "Квартира 10"
+  },
+  {
+   "name": "apt_11",
+   "kind": "apartment",
+   "pos": [
+    -2232.5,
+    1612.0,
+    350.5
+   ],
+   "label": "Квартира 11"
+  },
+  {
+   "name": "apt_12",
+   "kind": "apartment",
+   "pos": [
+    -1863.5,
+    1612.0,
+    350.5
+   ],
+   "label": "Квартира 12"
+  },
+  {
+   "name": "apt_13",
+   "kind": "apartment",
+   "pos": [
+    -2232.5,
+    1492.0,
+    494.5
+   ],
+   "label": "Квартира 13"
+  },
+  {
+   "name": "apt_14",
+   "kind": "apartment",
+   "pos": [
+    -1863.5,
+    1492.0,
+    494.5
+   ],
+   "label": "Квартира 14"
+  },
+  {
+   "name": "apt_15",
+   "kind": "apartment",
+   "pos": [
+    -2232.5,
+    1612.0,
+    494.5
+   ],
+   "label": "Квартира 15"
+  },
+  {
+   "name": "apt_16",
+   "kind": "apartment",
+   "pos": [
+    -1863.5,
+    1612.0,
+    494.5
+   ],
+   "label": "Квартира 16"
+  },
+  {
+   "name": "apt_17",
+   "kind": "apartment",
+   "pos": [
+    -2232.5,
+    1492.0,
+    638.5
+   ],
+   "label": "Квартира 17"
+  },
+  {
+   "name": "apt_18",
+   "kind": "apartment",
+   "pos": [
+    -1863.5,
+    1492.0,
+    638.5
+   ],
+   "label": "Квартира 18"
+  },
+  {
+   "name": "apt_19",
+   "kind": "apartment",
+   "pos": [
+    -2232.5,
+    1612.0,
+    638.5
+   ],
+   "label": "Квартира 19"
+  },
+  {
+   "name": "apt_20",
+   "kind": "apartment",
+   "pos": [
+    -1863.5,
+    1612.0,
+    638.5
+   ],
+   "label": "Квартира 20"
+  },
+  {
+   "name": "apt_entrance",
+   "kind": "public",
+   "pos": [
+    -2095.5,
+    1256.0,
+    62.5
+   ],
+   "label": "apt_entrance"
+  },
+  {
+   "name": "apt_entrance2",
+   "kind": "public",
+   "pos": [
+    -2000.5,
+    1256.0,
+    62.5
+   ],
+   "label": "apt_entrance2"
+  },
+  {
+   "name": "mayor_office",
+   "kind": "government",
+   "pos": [
+    -2940.0,
+    40.5,
+    254.5
+   ],
+   "label": "mayor_office"
+  },
+  {
+   "name": "mayor_main1",
+   "kind": "public",
+   "pos": [
+    -2696.0,
+    80.5,
+    78.5
+   ],
+   "label": "mayor_main1"
+  },
+  {
+   "name": "mayor_main2",
+   "kind": "public",
+   "pos": [
+    -2696.0,
+    175.5,
+    78.5
+   ],
+   "label": "mayor_main2"
+  },
+  {
+   "name": "police_main1",
+   "kind": "government",
+   "pos": [
+    -2632.0,
+    -1391.5,
+    62.5
+   ],
+   "label": "police_main1"
+  },
+  {
+   "name": "police_main2",
+   "kind": "government",
+   "pos": [
+    -2632.0,
+    -1296.5,
+    62.5
+   ],
+   "label": "police_main2"
+  },
+  {
+   "name": "shop",
+   "kind": "commercial",
+   "pos": [
+    -2199.5,
+    -870.0,
+    62.5
+   ],
+   "label": "Магазин"
+  },
+  {
+   "name": "cafe",
+   "kind": "commercial",
+   "pos": [
+    -1847.5,
+    -870.0,
+    62.5
+   ],
+   "label": "Кафе"
+  },
+  {
+   "name": "pharmacy",
+   "kind": "commercial",
+   "pos": [
+    -1495.5,
+    -870.0,
+    62.5
+   ],
+   "label": "Аптека"
+  },
+  {
+   "name": "post",
+   "kind": "commercial",
+   "pos": [
+    -1143.5,
+    -870.0,
+    62.5
+   ],
+   "label": "Почта"
+  },
+  {
+   "name": "house_1",
+   "kind": "house",
+   "pos": [
+    1032.5,
+    326.0,
+    70.5
+   ],
+   "label": "Дом 1"
+  },
+  {
+   "name": "house_2",
+   "kind": "house",
+   "pos": [
+    1608.5,
+    326.0,
+    70.5
+   ],
+   "label": "Дом 2"
+  },
+  {
+   "name": "house_3",
+   "kind": "house",
+   "pos": [
+    2184.5,
+    326.0,
+    70.5
+   ],
+   "label": "Дом 3"
+  },
+  {
+   "name": "house_4",
+   "kind": "house",
+   "pos": [
+    2760.5,
+    326.0,
+    70.5
+   ],
+   "label": "Дом 4"
+  },
+  {
+   "name": "house_5",
+   "kind": "house",
+   "pos": [
+    1032.5,
+    -326.0,
+    70.5
+   ],
+   "label": "Дом 5"
+  },
+  {
+   "name": "house_6",
+   "kind": "house",
+   "pos": [
+    1608.5,
+    -326.0,
+    70.5
+   ],
+   "label": "Дом 6"
+  },
+  {
+   "name": "house_7",
+   "kind": "house",
+   "pos": [
+    2184.5,
+    -326.0,
+    70.5
+   ],
+   "label": "Дом 7"
+  },
+  {
+   "name": "house_8",
+   "kind": "house",
+   "pos": [
+    2760.5,
+    -326.0,
+    70.5
+   ],
+   "label": "Дом 8"
+  }
+ ],
+ "admin": [
+  {
+   "name": "ban_room",
+   "pos": [
+    -2000,
+    3400,
+    264
+   ],
+   "mins": [
+    -2384,
+    3016,
+    256
+   ],
+   "maxs": [
+    -1616,
+    3784,
+    464
+   ]
+  },
+  {
+   "name": "admin_room_1",
+   "pos": [
+    -900,
+    3100,
+    264
+   ],
+   "mins": [
+    -1092,
+    2908,
+    256
+   ],
+   "maxs": [
+    -708,
+    3292,
+    416
+   ]
+  },
+  {
+   "name": "admin_room_2",
+   "pos": [
+    -420,
+    3100,
+    264
+   ],
+   "mins": [
+    -612,
+    2908,
+    256
+   ],
+   "maxs": [
+    -228,
+    3292,
+    416
+   ]
+  },
+  {
+   "name": "admin_room_3",
+   "pos": [
+    60,
+    3100,
+    264
+   ],
+   "mins": [
+    -132,
+    2908,
+    256
+   ],
+   "maxs": [
+    252,
+    3292,
+    416
+   ]
+  },
+  {
+   "name": "admin_room_4",
+   "pos": [
+    540,
+    3100,
+    264
+   ],
+   "mins": [
+    348,
+    2908,
+    256
+   ],
+   "maxs": [
+    732,
+    3292,
+    416
+   ]
+  },
+  {
+   "name": "admin_room_5",
+   "pos": [
+    1020,
+    3100,
+    264
+   ],
+   "mins": [
+    828,
+    2908,
+    256
+   ],
+   "maxs": [
+    1212,
+    3292,
+    416
+   ]
+  },
+  {
+   "name": "admin_room_6",
+   "pos": [
+    -900,
+    3580,
+    264
+   ],
+   "mins": [
+    -1092,
+    3388,
+    256
+   ],
+   "maxs": [
+    -708,
+    3772,
+    416
+   ]
+  },
+  {
+   "name": "admin_room_7",
+   "pos": [
+    -420,
+    3580,
+    264
+   ],
+   "mins": [
+    -612,
+    3388,
+    256
+   ],
+   "maxs": [
+    -228,
+    3772,
+    416
+   ]
+  },
+  {
+   "name": "admin_room_8",
+   "pos": [
+    60,
+    3580,
+    264
+   ],
+   "mins": [
+    -132,
+    3388,
+    256
+   ],
+   "maxs": [
+    252,
+    3772,
+    416
+   ]
+  },
+  {
+   "name": "admin_room_9",
+   "pos": [
+    540,
+    3580,
+    264
+   ],
+   "mins": [
+    348,
+    3388,
+    256
+   ],
+   "maxs": [
+    732,
+    3772,
+    416
+   ]
+  },
+  {
+   "name": "admin_room_10",
+   "pos": [
+    1020,
+    3580,
+    264
+   ],
+   "mins": [
+    828,
+    3388,
+    256
+   ],
+   "maxs": [
+    1212,
+    3772,
+    416
+   ]
+  }
+ ],
+ "spawns": [
+  [
+   -2080,
+   -64,
+   8
+  ],
+  [
+   -2080,
+   32,
+   8
+  ],
+  [
+   -2080,
+   128,
+   8
+  ],
+  [
+   -1984,
+   -64,
+   8
+  ],
+  [
+   -1984,
+   32,
+   8
+  ],
+  [
+   -1984,
+   128,
+   8
+  ],
+  [
+   -1888,
+   -64,
+   8
+  ],
+  [
+   -1888,
+   32,
+   8
+  ],
+  [
+   -1888,
+   128,
+   8
+  ],
+  [
+   -1192,
+   -64,
+   8
+  ],
+  [
+   -1192,
+   32,
+   8
+  ],
+  [
+   -1192,
+   128,
+   8
+  ],
+  [
+   -1096,
+   -64,
+   8
+  ],
+  [
+   -1096,
+   32,
+   8
+  ],
+  [
+   -1096,
+   128,
+   8
+  ]
+ ],
+ "materials": [
+  "brick/brickwall001a",
+  "brick/brickwall031a",
+  "brick/brickwall052c",
+  "building_template/roof_template001a",
+  "concrete/concretefloor011a",
+  "concrete/concretefloor014a",
+  "concrete/concretefloor023a",
+  "concrete/concretetrim001a",
+  "concrete/concretewall001a",
+  "concrete/concretewall015a",
+  "concrete/concretewall041b",
+  "concrete/concretewall075h",
+  "concrete/concretewall076a",
+  "concrete/concretewall076f",
+  "cs_italy/ceiling01",
+  "cs_italy/cobble04",
+  "cs_italy/cobble06",
+  "cs_italy/ivy05",
+  "cs_italy/marketwall02",
+  "cs_italy/plasterwall02",
+  "cs_italy/plasterwall02a",
+  "cs_italy/ptilefloor1",
+  "cs_italy/tileroof01",
+  "de_tides/tides_roof_1",
+  "glass/reflectiveglass002",
+  "lights/white002",
+  "metal/metalroof002a",
+  "nature/blendgrassdirt01",
+  "nature/dirtfloor012a",
+  "nature/grassfloor002a",
+  "nature/gravelfloor002a",
+  "nature/water_canals_water2",
+  "plaster/plasterwall007a",
+  "rp_zarechye/admin_room_1",
+  "rp_zarechye/admin_room_10",
+  "rp_zarechye/admin_room_2",
+  "rp_zarechye/admin_room_3",
+  "rp_zarechye/admin_room_4",
+  "rp_zarechye/admin_room_5",
+  "rp_zarechye/admin_room_6",
+  "rp_zarechye/admin_room_7",
+  "rp_zarechye/admin_room_8",
+  "rp_zarechye/admin_room_9",
+  "rp_zarechye/adres",
+  "rp_zarechye/apt1",
+  "rp_zarechye/apt10",
+  "rp_zarechye/apt11",
+  "rp_zarechye/apt12",
+  "rp_zarechye/apt13",
+  "rp_zarechye/apt14",
+  "rp_zarechye/apt15",
+  "rp_zarechye/apt16",
+  "rp_zarechye/apt17",
+  "rp_zarechye/apt18",
+  "rp_zarechye/apt19",
+  "rp_zarechye/apt2",
+  "rp_zarechye/apt20",
+  "rp_zarechye/apt3",
+  "rp_zarechye/apt4",
+  "rp_zarechye/apt5",
+  "rp_zarechye/apt6",
+  "rp_zarechye/apt7",
+  "rp_zarechye/apt8",
+  "rp_zarechye/apt9",
+  "rp_zarechye/ban_room",
+  "rp_zarechye/board",
+  "rp_zarechye/cafe",
+  "rp_zarechye/house1",
+  "rp_zarechye/house2",
+  "rp_zarechye/house3",
+  "rp_zarechye/house4",
+  "rp_zarechye/house5",
+  "rp_zarechye/house6",
+  "rp_zarechye/house7",
+  "rp_zarechye/house8",
+  "rp_zarechye/meria",
+  "rp_zarechye/pharmacy",
+  "rp_zarechye/police",
+  "rp_zarechye/post",
+  "rp_zarechye/shop",
+  "rp_zarechye/village",
+  "stone/stonefloor008a",
+  "stone/stonewall006a",
+  "stone/stonewall006c",
+  "tools/toolsnodraw",
+  "tools/toolsplayerclip",
+  "tools/toolsskybox",
+  "wood/woodfloor001a",
+  "wood/woodfloor005a",
+  "wood/woodwall002a",
+  "wood/woodwall005a",
+  "wood/woodwall014a",
+  "wood/woodwall023a",
+  "wood/woodwall032a",
+  "wood/woodwall037a",
+  "wood/woodwall039a",
+  "wood/woodwall040a",
+  "wood/woodwall045a",
+  "wood/woodwall047f"
+ ],
+ "models": [
+  "models/props/cs_militia/mailbox01.mdl",
+  "models/props/cs_office/chair_office.mdl",
+  "models/props/cs_office/file_cabinet1.mdl",
+  "models/props/cs_office/file_cabinet1_group.mdl",
+  "models/props/cs_office/vending_machine.mdl",
+  "models/props/de_inferno/bench_wood.mdl",
+  "models/props/de_inferno/de_inferno_well.mdl",
+  "models/props/de_inferno/light_streetlight.mdl",
+  "models/props_c17/door01_left.mdl",
+  "models/props_c17/fountain_01.mdl",
+  "models/props_c17/utilitypole01a.mdl",
+  "models/props_canal/rock_riverbed02a.mdl",
+  "models/props_combine/breendesk.mdl",
+  "models/props_foliage/bush2.mdl",
+  "models/props_foliage/ferns02.mdl",
+  "models/props_foliage/forestrock_cluster01.mdl",
+  "models/props_foliage/shrub_01a.mdl",
+  "models/props_foliage/shrub_small.mdl",
+  "models/props_foliage/tree_deciduous_01a.mdl",
+  "models/props_foliage/tree_deciduous_03a.mdl",
+  "models/props_foliage/tree_deciduous_03b.mdl",
+  "models/props_foliage/tree_pine04.mdl",
+  "models/props_foliage/tree_pine06.mdl",
+  "models/props_foliage/tree_pine_01.mdl",
+  "models/props_foliage/tree_pine_02.mdl",
+  "models/props_foliage/tree_pine_large.mdl",
+  "models/props_junk/trashbin01a.mdl"
+ ]
+}
