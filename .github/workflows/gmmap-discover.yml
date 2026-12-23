@@ -2,7 +2,7 @@ name: gmmap-discover
 on:
   push:
     branches: ['arena/5066a108-asdasd']
-    paths: ['.github/workflows/gmmap-discover.yml']
+    paths: ['.github/workflows/gmmap-discover.yml', 'gmod_map/ci/discover.py']
 permissions:
   contents: write
 jobs:
