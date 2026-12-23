@@ -1,0 +1,21 @@
+static props 457
+rendered 01_overview
+rendered 02_city_square
+rendered 03_apartment_building
+rendered 04_apartment_interior
+rendered 05_stairwell
+rendered 06_city_hall
+rendered 07_city_hall_inside
+rendered 08_police
+rendered 09_shops
+rendered 10_bridge
+rendered 11_river
+rendered 12_village_lane
+rendered 13_village_yard
+rendered 14_house_inside
+rendered 15_village_above
+rendered 16_forest
+rendered 17_ban_room
+rendered 18_admin_room
+MISSING ['__missing__', 'rp_zarechye/admin_room_1', 'rp_zarechye/admin_room_10', 'rp_zarechye/admin_room_2', 'rp_zarechye/admin_room_3', 'rp_zarechye/admin_room_4', 'rp_zarechye/admin_room_5', 'rp_zarechye/admin_room_6', 'rp_zarechye/admin_room_7', 'rp_zarechye/admin_room_8', 'rp_zarechye/admin_room_9', 'rp_zarechye/adres', 'rp_zarechye/apt1', 'rp_zarechye/apt10', 'rp_zarechye/apt11', 'rp_zarechye/apt12', 'rp_zarechye/apt13', 'rp_zarechye/apt14', 'rp_zarechye/apt15', 'rp_zarechye/apt16', 'rp_zarechye/apt17', 'rp_zarechye/apt18', 'rp_zarechye/apt19', 'rp_zarechye/apt2', 'rp_zarechye/apt20', 'rp_zarechye/apt3', 'rp_zarechye/apt4', 'rp_zarechye/apt5', 'rp_zarechye/apt6', 'rp_zarechye/apt7', 'rp_zarechye/apt8', 'rp_zarechye/apt9', 'rp_zarechye/ban_room', 'rp_zarechye/board', 'rp_zarechye/cafe', 'rp_zarechye/house1', 'rp_zarechye/house2', 'rp_zarechye/house3', 'rp_zarechye/house4', 'rp_zarechye/house5', 'rp_zarechye/house6', 'rp_zarechye/house7', 'rp_zarechye/house8', 'rp_zarechye/meria', 'rp_zarechye/pharmacy', 'rp_zarechye/police', 'rp_zarechye/post', 'rp_zarechye/shop', 'rp_zarechye/village']
+lightmap mean 0.612724781036377 faces 22498
