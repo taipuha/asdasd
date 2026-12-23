@@ -6,7 +6,7 @@ Valve Software - vrad.exe SSE (Dec 23 2026)
 [51 texlights parsed from 'lights.rad']
 
 Loading c:\gm\maps\rp_zarechye_v1.bsp
-Setting up ray-trace acceleration structure... Done (1.34 seconds)
+Setting up ray-trace acceleration structure... Done (0.90 seconds)
 22404 faces
 3 degenerate faces
 1150767 square feet [165710448.00 square inches]
@@ -16,46 +16,46 @@ Setting up ray-trace acceleration structure... Done (1.34 seconds)
 123651 patches after subdivision
 sun extent from map=0.052336
 948 direct lights
-BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (125)
-BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (69)
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (76)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (47)
 transfers 29433734, max 4977
 transfer lists: 224.6 megs
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
-	Bounce #1 added RGB(1980190, 2321474, 2091670)
+	Bounce #1 added RGB(1902432, 2254033, 2036399)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
-	Bounce #2 added RGB(860857, 947444, 751799)
+	Bounce #2 added RGB(823720, 917750, 729611)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
-	Bounce #3 added RGB(404770, 408268, 282740)
+	Bounce #3 added RGB(386765, 394975, 273716)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
-	Bounce #4 added RGB(199663, 184548, 112225)
+	Bounce #4 added RGB(190977, 178611, 108554)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
-	Bounce #5 added RGB(98733, 83718, 44783)
+	Bounce #5 added RGB(94533, 81060, 43288)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
-	Bounce #6 added RGB(49328, 38553, 18240)
+	Bounce #6 added RGB(47298, 37363, 17631)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
-	Bounce #7 added RGB(24700, 17861, 7492)
+	Bounce #7 added RGB(23718, 17328, 7244)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
-	Bounce #8 added RGB(12430, 8358, 3119)
+	Bounce #8 added RGB(11955, 8119, 3018)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
-	Bounce #9 added RGB(6273, 3941, 1311)
+	Bounce #9 added RGB(6043, 3834, 1269)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
-	Bounce #10 added RGB(3178, 1876, 557)
-GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
-	Bounce #11 added RGB(1615, 900, 239)
+	Bounce #10 added RGB(3066, 1828, 540)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
-	Bounce #12 added RGB(824, 436, 103)
+	Bounce #11 added RGB(1561, 878, 232)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
-	Bounce #13 added RGB(421, 213, 45)
+	Bounce #12 added RGB(797, 426, 101)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
-	Bounce #14 added RGB(216, 105, 20)
+	Bounce #13 added RGB(409, 208, 44)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
-	Bounce #15 added RGB(111, 52, 9)
+	Bounce #14 added RGB(210, 103, 19)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
-	Bounce #16 added RGB(58, 26, 4)
+	Bounce #15 added RGB(108, 51, 9)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
-	Bounce #17 added RGB(30, 13, 2)
+	Bounce #16 added RGB(56, 26, 4)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
-	Bounce #18 added RGB(16, 7, 1)
+	Bounce #17 added RGB(29, 13, 2)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+	Bounce #18 added RGB(15, 7, 1)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
 	Bounce #19 added RGB(8, 3, 0)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
@@ -66,14 +66,14 @@ GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
 	Bounce #22 added RGB(1, 0, 0)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
 	Bounce #23 added RGB(1, 0, 0)
-Build Patch/Sample Hash Table(s).....Done<0.0441 sec>
-FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (6)
+Build Patch/Sample Hash Table(s).....Done<0.0233 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (3)
 FinalLightFace Done
 Computing detail prop lighting : 0...1...2...3...4...5...6...7...8...9...10
 0 of 745 (0% of) surface lights went in leaf ambient cubes.
-ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (9)
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (5)
 Writing leaf ambient...done
-Computing static prop lighting : 0ThreadComputeStaticPropLighting: 0...1...2...3...4...5...6...7...8...9...10 (100)
+Computing static prop lighting : 0ThreadComputeStaticPropLighting: 0...1...2...3...4...5...6...7...8...9...10 (61)
 
 Ready to Finish
 
@@ -111,10 +111,10 @@ overlays                 0/8192            0/2883584  ( 0.0%)
 LDR lightdata         [variable]     3740920/0        ( 0.0%) 
 HDR lightdata         [variable]           0/0        ( 0.0%) 
 visdata               [variable]       58232/16777216 ( 0.3%) 
-entdata               [variable]      102232/393216   (26.0%) 
+entdata               [variable]      102192/393216   (26.0%) 
 LDR ambient table     2770/65536       11080/262144   ( 4.2%) 
 HDR ambient table     2770/65536       11080/262144   ( 4.2%) 
-LDR leaf ambient     12027/65536      336756/1835008  (18.4%) 
+LDR leaf ambient     12061/65536      337708/1835008  (18.4%) 
 HDR leaf ambient      2770/65536       77560/1835008  ( 4.2%) 
 occluders                0/0               0/0        ( 0.0%) 
 occluder polygons        0/0               0/0        ( 0.0%) 
@@ -131,7 +131,7 @@ Level flags = 1
 
 Total triangle count: 63781
 Writing c:\gm\maps\rp_zarechye_v1.bsp
-5 minutes, 16 seconds elapsed
+3 minutes, 18 seconds elapsed
 Valve Software - vrad.exe SSE (Dec 23 2026)
 
       Valve Radiosity Simulator     
@@ -140,7 +140,7 @@ Valve Software - vrad.exe SSE (Dec 23 2026)
 [51 texlights parsed from 'lights.rad']
 
 Loading c:\gm\maps\rp_zarechye_v1.bsp
-Setting up ray-trace acceleration structure... Done (1.33 seconds)
+Setting up ray-trace acceleration structure... Done (0.89 seconds)
 22404 faces
 3 degenerate faces
 1150767 square feet [165710448.00 square inches]
@@ -150,42 +150,42 @@ Setting up ray-trace acceleration structure... Done (1.33 seconds)
 123651 patches after subdivision
 sun extent from map=0.052336
 948 direct lights
-BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (123)
-BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (69)
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (74)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (44)
 transfers 29433734, max 4977
 transfer lists: 224.6 megs
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+	Bounce #1 added RGB(1341408, 1453352, 1252132)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
-	Bounce #1 added RGB(1420776, 1522255, 1308442)
+	Bounce #2 added RGB(539478, 551700, 420978)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
-	Bounce #2 added RGB(577037, 581742, 443326)
+	Bounce #3 added RGB(248077, 232614, 154872)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
-	Bounce #3 added RGB(266252, 246027, 163918)
+	Bounce #4 added RGB(121619, 104421, 60956)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
-	Bounce #4 added RGB(130385, 110405, 64623)
+	Bounce #5 added RGB(60082, 47265, 24227)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
-	Bounce #5 added RGB(64321, 49942, 25717)
+	Bounce #6 added RGB(30033, 21755, 9847)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
-	Bounce #6 added RGB(32083, 22953, 10453)
+	Bounce #7 added RGB(15059, 10083, 4041)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
-	Bounce #7 added RGB(16051, 10619, 4288)
+	Bounce #8 added RGB(7591, 4723, 1682)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
-	Bounce #8 added RGB(8071, 4963, 1783)
+	Bounce #9 added RGB(3838, 2230, 707)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
-	Bounce #9 added RGB(4070, 2338, 748)
+	Bounce #10 added RGB(1948, 1063, 301)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
-	Bounce #10 added RGB(2061, 1111, 318)
+	Bounce #11 added RGB(992, 511, 129)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
-	Bounce #11 added RGB(1046, 533, 136)
+	Bounce #12 added RGB(507, 248, 56)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
-	Bounce #12 added RGB(533, 258, 59)
-GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
-	Bounce #13 added RGB(273, 126, 26)
+	Bounce #13 added RGB(260, 121, 25)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
-	Bounce #14 added RGB(140, 62, 11)
+	Bounce #14 added RGB(134, 60, 11)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
-	Bounce #15 added RGB(72, 31, 5)
+	Bounce #15 added RGB(69, 30, 5)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
-	Bounce #16 added RGB(37, 15, 2)
+	Bounce #16 added RGB(36, 15, 2)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
 	Bounce #17 added RGB(19, 8, 1)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
@@ -194,18 +194,18 @@ GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
 	Bounce #19 added RGB(5, 2, 0)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
 	Bounce #20 added RGB(3, 1, 0)
-GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
 	Bounce #21 added RGB(1, 1, 0)
 GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
 	Bounce #22 added RGB(1, 0, 0)
-Build Patch/Sample Hash Table(s).....Done<0.0281 sec>
-FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (6)
+Build Patch/Sample Hash Table(s).....Done<0.0202 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (3)
 FinalLightFace Done
 Computing detail prop lighting : 0...1...2...3...4...5...6...7...8...9...10
 10 of 745 (1% of) surface lights went in leaf ambient cubes.
-ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (10)
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (5)
 Writing leaf ambient...done
-Computing static prop lighting : 0ThreadComputeStaticPropLighting: 0...1...2...3...4...5...6...7...8...9...10 (100)
+Computing static prop lighting : 0ThreadComputeStaticPropLighting: 0...1...2...3...4...5...6...7...8...9...10 (60)
 
 Ready to Finish
 
@@ -243,11 +243,11 @@ overlays                 0/8192            0/2883584  ( 0.0%)
 LDR lightdata         [variable]     3740920/0        ( 0.0%) 
 HDR lightdata         [variable]     3740920/0        ( 0.0%) 
 visdata               [variable]       58232/16777216 ( 0.3%) 
-entdata               [variable]      102232/393216   (26.0%) 
+entdata               [variable]      102192/393216   (26.0%) 
 LDR ambient table     2770/65536       11080/262144   ( 4.2%) 
 HDR ambient table     2770/65536       11080/262144   ( 4.2%) 
-LDR leaf ambient     12027/65536      336756/1835008  (18.4%) 
-HDR leaf ambient     12120/65536      339360/1835008  (18.5%) 
+LDR leaf ambient     12061/65536      337708/1835008  (18.4%) 
+HDR leaf ambient     12121/65536      339388/1835008  (18.5%) 
 occluders                0/0               0/0        ( 0.0%) 
 occluder polygons        0/0               0/0        ( 0.0%) 
 occluder vert ind        0/0               0/0        ( 0.0%) 
@@ -263,4 +263,4 @@ Level flags = 3
 
 Total triangle count: 63781
 Writing c:\gm\maps\rp_zarechye_v1.bsp
-5 minutes, 15 seconds elapsed
+3 minutes, 11 seconds elapsed

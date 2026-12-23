@@ -5,7 +5,7 @@
 		"nick": "Bot01",
 		"superadmin": false,
 		"command": true,
-		"pos": "-1724.263550 3276.338623 256.031250"
+		"pos": "-1666.247437 3520.464111 256.031250"
 	},
 	"bots_bad": 0,
 	"prop_doors": 39,
@@ -18,7 +18,7 @@
 	"bots_spawned": 8,
 	"physics_drops": 8,
 	"ground_holes": 0,
-	"banroom_command_ok": false,
+	"banroom_command_ok": true,
 	"admin_rooms_sealed": {
 		"admin_room_6": true,
 		"admin_room_3": true,
@@ -33,7 +33,7 @@
 		"admin_room_9": true
 	},
 	"spawns_stuck": 0,
-	"walk_seconds": 49,
+	"walk_seconds": 43,
 	"admin_reachable_from_city": [],
 	"doors_unreachable_sides": [],
 	"spawn_entities": 15,

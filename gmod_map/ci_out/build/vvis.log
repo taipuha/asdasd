@@ -5,12 +5,12 @@ reading c:\gm\maps\rp_zarechye_v1.prt
  477 portalclusters
 1358 numportals
 BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
-PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (13)
-Optimized: 373 visible clusters (0.23%)
-Total clusters visible: 163804
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (8)
+Optimized: 375 visible clusters (0.23%)
+Total clusters visible: 163806
 Average clusters visible: 343
 Building PAS...
 Average clusters audible: 411
 visdatasize:58232  compressed from 61056
 writing c:\gm\maps\rp_zarechye_v1.bsp
-13 seconds elapsed
+8 seconds elapsed
