@@ -1,0 +1,35 @@
+name: gmmap-tools
+on:
+  push:
+    branches: ['arena/5066a108-asdasd']
+    paths: ['.github/workflows/gmmap-tools.yml']
+jobs:
+  tools:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/cache@v4
+        id: cache
+        with:
+          path: C:\srctools
+          key: srctools-x64-v1
+      - uses: actions/setup-python@v5
+        if: steps.cache.outputs.cache-hit != 'true'
+        with: {python-version: '3.13'}
+      - uses: microsoft/setup-msbuild@v2
+        if: steps.cache.outputs.cache-hit != 'true'
+      - name: Build VBSP/VVIS/VRAD from Valve source-sdk-2013
+        if: steps.cache.outputs.cache-hit != 'true'
+        shell: pwsh
+        run: |
+          git clone -q --depth 1 https://github.com/ValveSoftware/source-sdk-2013 C:\sdk
+          cd C:\sdk\src
+          cmd /c "createallprojects.bat < NUL"
+          $names = Select-String -Path everything.sln -Pattern '^Project\(.*?\) = "([^"]+)"' | % { $_.Matches[0].Groups[1].Value }
+          $names
+          $t = $names | ? { $_ -match '^(vbsp|vrad|vvis)' }
+          msbuild everything.sln /m /v:m "/t:$($t -join ';')" /p:Configuration=Release /p:Platform=x64
+          New-Item -ItemType Directory -Force C:\srctools | Out-Null
+          Get-ChildItem C:\sdk -Recurse -Include vbsp*.exe,vvis*.exe,vrad*.exe,vvis_dll*.dll,vrad_dll*.dll | % { $_.FullName; Copy-Item $_.FullName C:\srctools -Force }
+      - name: List
+        shell: pwsh
+        run: Get-ChildItem C:\srctools; if (-not (Test-Path C:\srctools\vbsp*.exe)) { exit 1 }
