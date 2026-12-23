@@ -5,7 +5,7 @@
 		"nick": "Bot01",
 		"superadmin": false,
 		"command": true,
-		"pos": "-1666.247437 3520.464111 256.031250"
+		"pos": "-2000.000000 3400.000000 264.000000"
 	},
 	"bots_bad": 0,
 	"prop_doors": 39,
@@ -33,7 +33,7 @@
 		"admin_room_9": true
 	},
 	"spawns_stuck": 0,
-	"walk_seconds": 43,
+	"walk_seconds": 50,
 	"admin_reachable_from_city": [],
 	"doors_unreachable_sides": [],
 	"spawn_entities": 15,
