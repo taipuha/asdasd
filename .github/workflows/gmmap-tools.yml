@@ -35,7 +35,7 @@ jobs:
           $names = Select-String -Path everything.sln -Pattern '^Project\(.*?\) = "([^"]+)"' | % { $_.Matches[0].Groups[1].Value }
           $t = $names | ? { $_ -match '^(vbsp|vrad|vvis)' }
           Write-Host "::notice::targets $($t -join ' ') from $($names -join ' ')"
-          msbuild everything.sln /m /v:m "/t:$($t -join ';')" /p:Configuration=Release /p:Platform=x64 *>&1 | Tee-Object C:\build.log
+          msbuild everything.sln /m /v:m "/t:$($t -join ';')" /p:Configuration=Release *>&1 | Tee-Object C:\build.log
           if ($LASTEXITCODE -ne 0) { Report 'msbuild'; }
           New-Item -ItemType Directory -Force C:\srctools | Out-Null
           Get-ChildItem C:\sdk -Recurse -Include vbsp*.exe,vvis*.exe,vrad*.exe,vvis*.dll,vrad*.dll | % { Write-Host $_.FullName; Copy-Item $_.FullName C:\srctools -Force }
