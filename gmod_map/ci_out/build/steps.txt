@@ -1,0 +1,3 @@
+vbsp exit=0 seconds=5
+vvis exit=0 seconds=12
+vrad exit=0 seconds=397
