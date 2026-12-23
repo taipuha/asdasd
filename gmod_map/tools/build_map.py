@@ -550,7 +550,7 @@ def roof_gable(x0, y0, x1, y1, z, h, mat, wallmat, ridge='x', over=24, th=8):
 
 def ceiling_lamp(x, y, z, bright=100):
     D(x - 12, y - 12, z - 4, x + 12, y + 12, z, 'lights/white002')
-    light(x, y, z - 24, bright)
+    light(x, y, z - 24, int(bright * 0.65))
 
 
 # ================================================================ МЭРИЯ
@@ -1125,7 +1125,7 @@ def sealed_room(cx, cy, z, w, d, h, floor, walls, title, key, color):
     for lx in (cx - w // 4, cx + w // 4):
         for ly in (cy - d // 4, cy + d // 4):
             D(lx - 16, ly - 16, z + h - 4, lx + 16, ly + 16, z + h, 'lights/white002')
-            light(lx, ly, z + h - 28, 60 if d < 500 else 130, (255, 244, 230), 140, 600)
+            light(lx, ly, z + h - 28, 25 if d < 500 else 110, (255, 244, 230), 140, 600)
     sign(key, title, '-y', cx, y1, z + h - 48, min(256, w - 64), 40, color, thick=2)
     v.ent('info_teleport_destination', (cx, cy, z + 8), targetname=key, angles='0 90 0')
     admin_points.append(dict(name=key, pos=[cx, cy, z + 8], mins=[x0, y0, z], maxs=[x1, y1, z + h]))
@@ -1133,7 +1133,7 @@ def sealed_room(cx, cy, z, w, d, h, floor, walls, title, key, color):
 
 sealed_room(-2000, 3400, 256, 768, 768, 208, M['conc_dark'], AMAT, 'BAN ROOM', 'ban_room', (150, 20, 20))
 for i in range(10):
-    sealed_room(-900 + (i % 5) * 480, 3100 + (i // 5) * 480, 256, 384, 384, 160, M['int_floor2'], M['int_wall'],
+    sealed_room(-900 + (i % 5) * 480, 3100 + (i // 5) * 480, 256, 384, 384, 160, M['int_floor2'], M['int_wall2'],
                 'ADMIN ROOM %d' % (i + 1), 'admin_room_%d' % (i + 1), (30, 60, 120))
 
 # ================================================================ спавны, свет, атмосфера

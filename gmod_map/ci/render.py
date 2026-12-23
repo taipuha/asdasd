@@ -207,7 +207,7 @@ def face_geom(fi, offset=np.zeros(3)):
     lightofs, mins, size = f[12], (f[14], f[15]), (f[16], f[17])
     info = texinfo[ti]
     flags, td = info[16], info[17]
-    if flags & (0x2 | 0x4 | 0x80 | 0x200 | 0x400):     # sky2d, sky, nodraw, hint, skip
+    if flags & (0x2 | 0x4 | 0x80 | 0x100 | 0x200):     # sky2d, sky, nodraw, hint, skip
         return
     name = texname(td)
     if material(name)['skip']:
