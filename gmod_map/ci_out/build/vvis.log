@@ -2,15 +2,15 @@ Valve Software - vvis.exe (Dec 23 2026)
 4 threads
 reading c:\gm\maps\rp_zarechye_v1.bsp
 reading c:\gm\maps\rp_zarechye_v1.prt
- 462 portalclusters
-1292 numportals
+ 477 portalclusters
+1358 numportals
 BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
 PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (11)
-Optimized: 378 visible clusters (0.25%)
-Total clusters visible: 152748
-Average clusters visible: 330
+Optimized: 375 visible clusters (0.23%)
+Total clusters visible: 163806
+Average clusters visible: 343
 Building PAS...
-Average clusters audible: 396
-visdatasize:54678  compressed from 59136
+Average clusters audible: 411
+visdatasize:58232  compressed from 61056
 writing c:\gm\maps\rp_zarechye_v1.bsp
 11 seconds elapsed

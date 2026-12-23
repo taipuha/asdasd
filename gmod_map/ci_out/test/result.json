@@ -1,25 +1,18 @@
 {
-	"bots_bad": 6,
+	"bots_bad": 0,
 	"prop_doors": 39,
 	"vehicle_entities": 0,
 	"targets_missed": [
-		"police_upper"
+		"mayor_office"
 	],
-	"fail": [
-		"bot -2073.419434 -60.446060 0.031250 alive=false solid=false",
-		"bot -2073.419434 -60.446060 0.031250 alive=false solid=false",
-		"bot -2073.419434 -60.446060 0.031250 alive=false solid=false",
-		"bot -2073.419434 -60.446060 0.031250 alive=false solid=false",
-		"bot -2073.419434 -60.446060 0.031250 alive=false solid=false",
-		"bot -2073.419434 -60.446060 0.031250 alive=false solid=false"
-	],
+	"fail": [],
 	"targets_total": 78,
 	"models_checked": 27,
 	"physics_fell": 0,
 	"bots_spawned": 8,
 	"physics_drops": 8,
 	"ground_holes": 0,
-	"banroom_command_ok": true,
+	"banroom_command_ok": false,
 	"admin_rooms_sealed": {
 		"admin_room_6": true,
 		"admin_room_3": true,
@@ -34,13 +27,16 @@
 		"admin_room_9": true
 	},
 	"spawns_stuck": 0,
-	"walk_seconds": 44,
+	"walk_seconds": 41,
 	"admin_reachable_from_city": [],
-	"doors_unreachable_sides": [],
+	"doors_unreachable_sides": [
+		"mayor_office-",
+		"mayor_office+"
+	],
 	"spawn_entities": 15,
 	"lua_entities": 296,
 	"models_invalid": [],
-	"walk_nodes": 200906,
+	"walk_nodes": 201693,
 	"edicts": 296,
 	"map": "rp_zarechye_v1"
 }

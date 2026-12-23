@@ -17,12 +17,12 @@ Processing areas...done (0)
 Building Faces...done (0)
 Chop Details...done (0)
 Find Visible Detail Sides...
-Merged 3848 detail faces...done (1)
+Merged 3912 detail faces...done (1)
 Merging details...done (0)
 FixTjuncs...
 PruneNodes...
 WriteBSP...
-done (2)
+done (1)
 writing C:\gm\maps\rp_zarechye_v1.prt...Building visibility clusters...
 done (0)
 Creating default LDR cubemaps for env_cubemap using skybox materials:
@@ -35,7 +35,7 @@ Finding displacement neighbors...
 Finding lightmap sample positions...
 Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
 Building Physics collision data...
-done (1) (1697572 bytes)
+done (0) (1695260 bytes)
 Error! prop_static using model "models/props/cs_office/chair_office.mdl", which must be used on a dynamic entity (i.e. prop_physics). Deleted.
 Error loading studio model "models/props/cs_office/chair_office.mdl"!
 Error! prop_static using model "models/props/cs_office/file_cabinet1_group.mdl", which must be used on a dynamic entity (i.e. prop_physics). Deleted.
@@ -46,9 +46,9 @@ Error! prop_static using model "models/props_junk/trashbin01a.mdl", which must b
 Error loading studio model "models/props_junk/trashbin01a.mdl"!
 Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
 Compacting texture/material tables...
-Reduced 356 texinfos to 280
-Reduced 117 texdatas to 109 (2954 bytes to 2728)
+Reduced 341 texinfos to 280
+Reduced 115 texdatas to 109 (2909 bytes to 2722)
 Writing C:\gm\maps\rp_zarechye_v1.bsp
-Wrote ZIP buffer, estimated size 961061, actual size 956425
-5 seconds elapsed
+Wrote ZIP buffer, estimated size 960148, actual size 955780
+3 seconds elapsed
 CMaterialDict::Shutdown m_MissingList count: 5
