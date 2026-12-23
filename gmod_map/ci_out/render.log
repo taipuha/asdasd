@@ -1,4 +1,4 @@
-static props 459
+static props 458
 rendered 01_overview
 rendered 02_city_square
 rendered 03_apartment_building
@@ -23,4 +23,4 @@ rendered 21_shop_inside
 rendered 22_park
 rendered 23_police_stairs
 MISSING []
-lightmap mean 0.6013447046279907 faces 22407
+lightmap mean 0.6013638973236084 faces 22404

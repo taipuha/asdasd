@@ -1,10 +1,10 @@
 {
  "materials_in_bsp": 109,
- "packed_files": 1083,
+ "packed_files": 1081,
  "added": 132,
  "missing": [
   "cs_italy/ivy05 -> cs_italy/ivy05_normal",
   "nature/gravelfloor002a -> nature/gravelfloor002a_normal"
  ],
- "bsp_bytes": 44148380
+ "bsp_bytes": 44103804
 }

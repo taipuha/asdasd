@@ -1,13 +1,19 @@
 {
+	"banroom_debug": {
+		"alive": true,
+		"dest": "-2000.000000 3400.000000 264.000000",
+		"nick": "Bot01",
+		"superadmin": false,
+		"command": true,
+		"pos": "-1724.263550 3276.338623 256.031250"
+	},
 	"bots_bad": 0,
 	"prop_doors": 39,
 	"vehicle_entities": 0,
-	"targets_missed": [
-		"mayor_office"
-	],
+	"targets_missed": [],
 	"fail": [],
 	"targets_total": 78,
-	"models_checked": 27,
+	"models_checked": 26,
 	"physics_fell": 0,
 	"bots_spawned": 8,
 	"physics_drops": 8,
@@ -27,16 +33,13 @@
 		"admin_room_9": true
 	},
 	"spawns_stuck": 0,
-	"walk_seconds": 41,
+	"walk_seconds": 49,
 	"admin_reachable_from_city": [],
-	"doors_unreachable_sides": [
-		"mayor_office-",
-		"mayor_office+"
-	],
+	"doors_unreachable_sides": [],
 	"spawn_entities": 15,
-	"lua_entities": 296,
+	"lua_entities": 315,
 	"models_invalid": [],
-	"walk_nodes": 201693,
-	"edicts": 296,
+	"walk_nodes": 202193,
+	"edicts": 315,
 	"map": "rp_zarechye_v1"
 }
