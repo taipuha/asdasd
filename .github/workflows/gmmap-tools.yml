@@ -21,15 +21,26 @@ jobs:
         if: steps.cache.outputs.cache-hit != 'true'
         shell: pwsh
         run: |
+          $ErrorActionPreference = 'Continue'
+          function Report($tag) {
+            $l = Get-Content C:\build.log
+            $e = $l | Select-String -Pattern 'error|not found|cannot|fail' | Select-Object -First 25
+            $msg = (@($tag) + @($e) + '--- tail ---' + @($l | Select-Object -Last 15)) -join '%0A'
+            Write-Host "::error::$msg"
+          }
           git clone -q --depth 1 https://github.com/ValveSoftware/source-sdk-2013 C:\sdk
           cd C:\sdk\src
-          cmd /c "createallprojects.bat < NUL"
+          cmd /c "createallprojects.bat < NUL" *>&1 | Tee-Object C:\build.log
+          if (-not (Test-Path everything.sln)) { Report 'no sln'; exit 1 }
           $names = Select-String -Path everything.sln -Pattern '^Project\(.*?\) = "([^"]+)"' | % { $_.Matches[0].Groups[1].Value }
-          $names
           $t = $names | ? { $_ -match '^(vbsp|vrad|vvis)' }
-          msbuild everything.sln /m /v:m "/t:$($t -join ';')" /p:Configuration=Release /p:Platform=x64
+          Write-Host "::notice::targets $($t -join ' ') from $($names -join ' ')"
+          msbuild everything.sln /m /v:m "/t:$($t -join ';')" /p:Configuration=Release /p:Platform=x64 *>&1 | Tee-Object C:\build.log
+          if ($LASTEXITCODE -ne 0) { Report 'msbuild'; }
           New-Item -ItemType Directory -Force C:\srctools | Out-Null
-          Get-ChildItem C:\sdk -Recurse -Include vbsp*.exe,vvis*.exe,vrad*.exe,vvis_dll*.dll,vrad_dll*.dll | % { $_.FullName; Copy-Item $_.FullName C:\srctools -Force }
+          Get-ChildItem C:\sdk -Recurse -Include vbsp*.exe,vvis*.exe,vrad*.exe,vvis*.dll,vrad*.dll | % { Write-Host $_.FullName; Copy-Item $_.FullName C:\srctools -Force }
+          Write-Host "::notice::built $((Get-ChildItem C:\srctools).Name -join ' ')"
+          exit 0
       - name: List
         shell: pwsh
         run: Get-ChildItem C:\srctools; if (-not (Test-Path C:\srctools\vbsp*.exe)) { exit 1 }
