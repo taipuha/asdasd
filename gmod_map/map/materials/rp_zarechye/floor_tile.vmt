@@ -1,0 +1,5 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "rp_zarechye/floor_tile"
+	"$surfaceprop" "tile"
+}

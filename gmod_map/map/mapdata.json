@@ -357,15 +357,15 @@
    "name": "cell_1584",
    "pos": [
     -3164,
-    -1504,
+    -1510,
     16
    ]
   },
   {
-   "name": "cell_1424",
+   "name": "cell_1436",
    "pos": [
     -3164,
-    -1336,
+    -1354,
     16
    ]
   },
@@ -453,7 +453,7 @@
    "name": "house_1_a",
    "pos": [
     997,
-    456,
+    424,
     24
    ]
   },
@@ -461,7 +461,7 @@
    "name": "house_1_b",
    "pos": [
     1173,
-    456,
+    424,
     24
    ]
   },
@@ -469,7 +469,7 @@
    "name": "house_2_a",
    "pos": [
     1562,
-    480,
+    504,
     24
    ]
   },
@@ -477,7 +477,7 @@
    "name": "house_2_b",
    "pos": [
     1770,
-    480,
+    504,
     24
    ]
   },
@@ -485,7 +485,7 @@
    "name": "house_3_a",
    "pos": [
     2149,
-    456,
+    440,
     24
    ]
   },
@@ -493,7 +493,7 @@
    "name": "house_3_b",
    "pos": [
     2325,
-    456,
+    440,
     24
    ]
   },
@@ -517,7 +517,7 @@
    "name": "house_5_a",
    "pos": [
     986,
-    -480,
+    -448,
     24
    ]
   },
@@ -525,7 +525,7 @@
    "name": "house_5_b",
    "pos": [
     1194,
-    -480,
+    -448,
     24
    ]
   },
@@ -533,7 +533,7 @@
    "name": "house_6_a",
    "pos": [
     1573,
-    -456,
+    -480,
     24
    ]
   },
@@ -541,7 +541,7 @@
    "name": "house_6_b",
    "pos": [
     1749,
-    -456,
+    -480,
     24
    ]
   },
@@ -549,7 +549,7 @@
    "name": "house_7_a",
    "pos": [
     2149,
-    -456,
+    -440,
     24
    ]
   },
@@ -557,7 +557,7 @@
    "name": "house_7_b",
    "pos": [
     2325,
-    -456,
+    -440,
     24
    ]
   },
@@ -942,7 +942,7 @@
    "kind": "house",
    "pos": [
     1032.5,
-    326.0,
+    294.0,
     70.5
    ],
    "label": "Дом 1"
@@ -952,7 +952,7 @@
    "kind": "house",
    "pos": [
     1608.5,
-    326.0,
+    350.0,
     70.5
    ],
    "label": "Дом 2"
@@ -962,7 +962,7 @@
    "kind": "house",
    "pos": [
     2184.5,
-    326.0,
+    310.0,
     70.5
    ],
    "label": "Дом 3"
@@ -982,7 +982,7 @@
    "kind": "house",
    "pos": [
     1032.5,
-    -326.0,
+    -294.0,
     70.5
    ],
    "label": "Дом 5"
@@ -992,7 +992,7 @@
    "kind": "house",
    "pos": [
     1608.5,
-    -326.0,
+    -350.0,
     70.5
    ],
    "label": "Дом 6"
@@ -1002,7 +1002,7 @@
    "kind": "house",
    "pos": [
     2184.5,
-    -326.0,
+    -310.0,
     70.5
    ],
    "label": "Дом 7"
@@ -1307,20 +1307,14 @@
   "concrete/concretewall001a",
   "concrete/concretewall015a",
   "concrete/concretewall041b",
-  "concrete/concretewall075h",
   "concrete/concretewall076a",
-  "concrete/concretewall076f",
-  "cs_italy/ceiling01",
   "cs_italy/cobble04",
   "cs_italy/cobble06",
   "cs_italy/ivy05",
   "cs_italy/marketwall02",
   "cs_italy/plasterwall02",
-  "cs_italy/plasterwall02a",
-  "cs_italy/ptilefloor1",
   "cs_italy/tileroof01",
   "de_tides/tides_roof_1",
-  "glass/reflectiveglass002",
   "lights/white002",
   "metal/metalroof002a",
   "nature/blendgrassdirt01",
@@ -1328,7 +1322,6 @@
   "nature/grassfloor002a",
   "nature/gravelfloor002a",
   "nature/water_canals_water2",
-  "plaster/plasterwall007a",
   "rp_zarechye/admin_room_1",
   "rp_zarechye/admin_room_10",
   "rp_zarechye/admin_room_2",
@@ -1363,6 +1356,10 @@
   "rp_zarechye/ban_room",
   "rp_zarechye/board",
   "rp_zarechye/cafe",
+  "rp_zarechye/ceiling",
+  "rp_zarechye/floor_tile",
+  "rp_zarechye/glass",
+  "rp_zarechye/hall_tile",
   "rp_zarechye/house1",
   "rp_zarechye/house2",
   "rp_zarechye/house3",
@@ -1371,29 +1368,32 @@
   "rp_zarechye/house6",
   "rp_zarechye/house7",
   "rp_zarechye/house8",
+  "rp_zarechye/int_warm",
+  "rp_zarechye/int_white",
   "rp_zarechye/meria",
+  "rp_zarechye/panel_orange",
+  "rp_zarechye/panel_white",
+  "rp_zarechye/parquet",
+  "rp_zarechye/parquet_dark",
   "rp_zarechye/pharmacy",
   "rp_zarechye/police",
   "rp_zarechye/post",
   "rp_zarechye/shop",
+  "rp_zarechye/siding_beige",
+  "rp_zarechye/siding_blue",
+  "rp_zarechye/siding_brown",
+  "rp_zarechye/siding_green",
+  "rp_zarechye/siding_ochre",
+  "rp_zarechye/siding_red",
+  "rp_zarechye/siding_slate",
+  "rp_zarechye/siding_white",
   "rp_zarechye/village",
-  "stone/stonefloor008a",
   "stone/stonewall006a",
-  "stone/stonewall006c",
   "tools/toolsnodraw",
   "tools/toolsplayerclip",
   "tools/toolsskybox",
   "wood/woodfloor001a",
-  "wood/woodfloor005a",
-  "wood/woodwall002a",
-  "wood/woodwall005a",
-  "wood/woodwall014a",
-  "wood/woodwall023a",
-  "wood/woodwall032a",
   "wood/woodwall037a",
-  "wood/woodwall039a",
-  "wood/woodwall040a",
-  "wood/woodwall045a",
   "wood/woodwall047f"
  ],
  "models": [
@@ -1401,10 +1401,12 @@
   "models/props/cs_office/chair_office.mdl",
   "models/props/cs_office/file_cabinet1.mdl",
   "models/props/cs_office/file_cabinet1_group.mdl",
+  "models/props/cs_office/table_meeting.mdl",
   "models/props/cs_office/vending_machine.mdl",
   "models/props/de_inferno/bench_wood.mdl",
   "models/props/de_inferno/de_inferno_well.mdl",
   "models/props/de_inferno/light_streetlight.mdl",
+  "models/props/de_inferno/tree_small.mdl",
   "models/props_c17/door01_left.mdl",
   "models/props_c17/fountain_01.mdl",
   "models/props_c17/utilitypole01a.mdl",
@@ -1415,14 +1417,12 @@
   "models/props_foliage/forestrock_cluster01.mdl",
   "models/props_foliage/shrub_01a.mdl",
   "models/props_foliage/shrub_small.mdl",
-  "models/props_foliage/tree_deciduous_01a.mdl",
-  "models/props_foliage/tree_deciduous_03a.mdl",
-  "models/props_foliage/tree_deciduous_03b.mdl",
   "models/props_foliage/tree_pine04.mdl",
   "models/props_foliage/tree_pine06.mdl",
   "models/props_foliage/tree_pine_01.mdl",
   "models/props_foliage/tree_pine_02.mdl",
   "models/props_foliage/tree_pine_large.mdl",
+  "models/props_foliage/tree_springers_01a.mdl",
   "models/props_junk/trashbin01a.mdl"
  ]
 }

@@ -15,6 +15,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from vmflib import VMF, Disp, box, hexa, fmt, write_vtf, NODRAW  # noqa: E402
+import textures  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CI = os.path.join(ROOT, 'ci_out', 'gmod')
@@ -29,22 +30,21 @@ M = dict(
     soil='nature/dirtfloor012a', terrain='nature/blendgrassdirt01', curb='concrete/concretetrim001a',
     quay='stone/stonewall006a', bed='nature/gravelfloor002a', water='nature/water_canals_water2',
     conc='concrete/concretewall001a', conc_dark='concrete/concretefloor014a',
-    white='concrete/concretewall075h', orange='concrete/concretewall076f', blue='concrete/concretewall076a',
+    white='rp_zarechye/panel_white', orange='rp_zarechye/panel_orange', blue='concrete/concretewall076a',
     police='concrete/concretewall041b', cream='cs_italy/plasterwall02', yellow='cs_italy/marketwall02',
-    column='concrete/concretewall015a', base='stone/stonewall006c', trim='wood/woodwall047f',
-    int_wall='cs_italy/plasterwall02a', int_wall2='plaster/plasterwall007a', int_floor='wood/woodfloor001a',
-    int_floor2='wood/woodfloor005a', ceil='cs_italy/ceiling01', tile='cs_italy/ptilefloor1',
-    stair='concrete/concretefloor011a', stone_floor='stone/stonefloor008a',
+    column='concrete/concretewall015a', base='concrete/concretewall001a', trim='wood/woodwall047f',
+    int_wall='rp_zarechye/int_white', int_wall2='rp_zarechye/int_warm', int_floor='rp_zarechye/parquet',
+    int_floor2='rp_zarechye/parquet_dark', ceil='rp_zarechye/ceiling', tile='rp_zarechye/floor_tile',
+    stair='concrete/concretefloor011a', stone_floor='rp_zarechye/hall_tile',
     roof_red='cs_italy/tileroof01', roof_grey='metal/metalroof002a', roof_dark='building_template/roof_template001a',
     roof_brown='de_tides/tides_roof_1', roof_flat='concrete/concretefloor014a',
     brick='brick/brickwall052c', brick_red='brick/brickwall031a', chimney='brick/brickwall001a',
-    glass='glass/reflectiveglass002', frame='wood/woodwall047f', frame_dark='metal/metalroof002a',
+    glass='rp_zarechye/glass', frame='wood/woodwall047f', frame_dark='metal/metalroof002a',
     metal='metal/metalroof002a', fence='wood/woodwall037a', fence_white='wood/woodwall047f',
-    hedge='cs_italy/ivy05', wood='wood/woodwall039a',
+    hedge='cs_italy/ivy05', wood='wood/woodfloor001a',
     sky='tools/toolsskybox', clip='tools/toolsplayerclip',
 )
-HOUSE_WALLS = ['wood/woodwall014a', 'wood/woodwall040a', 'wood/woodwall005a', 'wood/woodwall047f',
-               'wood/woodwall032a', 'wood/woodwall023a', 'wood/woodwall045a', 'wood/woodwall002a']
+HOUSE_WALLS = ['rp_zarechye/siding_' + c for c in ('red', 'slate', 'beige', 'white', 'ochre', 'blue', 'green', 'brown')]
 HOUSE_ROOFS = ['roof_grey', 'roof_red', 'roof_brown', 'roof_grey', 'roof_brown', 'roof_red', 'roof_dark', 'roof_grey']
 
 v = VMF()
@@ -515,7 +515,7 @@ def stairs_x(x0, x1, y0, y1, z0, z1, mat, rise=8):
     run = (x1 - x0) / n
     for i in range(n):
         t = z0 + (z1 - z0) * (i + 1) / n
-        D(x0 + run * i, y0, max(z0, t - 24), x0 + run * (i + 1), y1, t, mat)
+        D(x0 + run * i, y0, z0, x0 + run * (i + 1), y1, t, mat)
 
 
 def roof_gable(x0, y0, x1, y1, z, h, mat, wallmat, ridge='x', over=24, th=8):
@@ -604,6 +604,11 @@ prop('props_combine/breendesk', HX1 - 280, 64, HZ, 180)
 prop('props/cs_office/chair_office', HX1 - 340, 64, HZ, 0)
 prop('props/de_inferno/bench_wood', HX1 - 120, HY0 + 46, HZ, 90)
 prop('props/cs_office/file_cabinet1', HX0 + 36, -150, HZ, 0)
+prop('props/cs_office/table_meeting', HX1 - 250, 150, mz, 90)
+for y in (60, 150, 240):
+    prop('props/cs_office/chair_office', HX1 - 340, y, mz, 0)
+    prop('props/cs_office/chair_office', HX1 - 160, y, mz, 180)
+prop('props/de_inferno/bench_wood', HX1 - 260, HY0 + 46, HZ, 90)
 for z in (mz - 16, mz + HF - 16):
     for lx, ly in ((HX0 + 160, -40), (HX1 - 160, -40), (HX1 - 160, 240), (HX0 + 160, 200)):
         ceiling_lamp(lx, ly, z, 110)
@@ -666,7 +671,7 @@ stairs_x(PX0 + 200, PX0 + 440, -1200, PY1 - 16, PZ, pm, M['stair'])
 rail('x', PX0 + 200, PX0 + 440, -1200, pm, 40, 60)
 rail('y', -1200, PY1 - 16, PX0 + 196, pm, 40, 52)
 # камеры на первом этаже (запад)
-for y0, y1 in ((PY0 + 16, -1424), (-1424, -1248)):
+for y0, y1 in ((PY0 + 16, -1436), (-1436, -1272)):
     cx = PX0 + 192
     door_y = (y0 + y1) // 2 - 28
     for y in range(int(y0) + 8, int(y1) - 4, 12):
@@ -786,7 +791,7 @@ prop('props_junk/trashbin01a', -1920, -822, 0, 0)
 # ================================================================ БЛАГОУСТРОЙСТВО ГОРОДА
 
 
-def planter(x, y, tree='props_foliage/tree_deciduous_03a', s=56):
+def planter(x, y, tree='props/de_inferno/tree_small', s=56):
     D(x - s, y - s, 0, x + s, y - s + 10, 14, M['curb'])
     D(x - s, y + s - 10, 0, x + s, y + s, 14, M['curb'])
     D(x - s, y - s + 10, 0, x - s + 10, y + s - 10, 14, M['curb'])
@@ -837,7 +842,7 @@ for y in (-32, 288):
     D(-2554, y - 1, 216, -2490, y + 1, 276, M['white'] if y < 0 else M['blue'])
 # сквер перед домом (вместо парковки из референса)
 for x in (-3072, -2464, -1696, -1088):
-    planter(x, 912, 'props_foliage/tree_deciduous_01a', 48)
+    planter(x, 912, 'props_foliage/tree_springers_01a', 48)
 for x in (-2848, -2288, -1872, -1392):
     bench(x, 868, 90)
 for x in (-3168, -2560, -2176, -1920, -1520, -960):
@@ -888,8 +893,8 @@ for _ in range(1400):
     placed.append((x, y))
     edge = x < -3480 or abs(y) > 1900
     tree = rng.choice(['props_foliage/tree_pine_01', 'props_foliage/tree_pine_02'] if edge else
-                      ['props_foliage/tree_deciduous_01a', 'props_foliage/tree_deciduous_03a',
-                       'props_foliage/tree_deciduous_03a', 'props_foliage/tree_pine_02'])
+                      ['props_foliage/tree_springers_01a', 'props/de_inferno/tree_small',
+                       'props/de_inferno/tree_small', 'props_foliage/tree_pine_02'])
     prop(tree, x, y, 0, rng.randrange(360))
     prop('props_foliage/shrub_small', x + 48, y + 30, 0, rng.randrange(360), solid=False, fade=2400)
 # ограда по западной границе
@@ -918,7 +923,8 @@ def house(idx, cx, s, wdt, dep, wallmat, roof):
 
     z, h = 16, 144
     x0, x1 = cx - wdt // 2, cx + wdt // 2
-    v0, v1 = 320, 320 + dep
+    setback = (320, 288, 344, 304)[idx % 4]
+    v0, v1 = setback, setback + dep
     y0, y1 = yr(v0, v1)
     fy = (y0, y0 + 12) if s > 0 else (y1 - 12, y1)    # фасад
     by = (y1 - 12, y1) if s > 0 else (y0, y0 + 12)
@@ -987,8 +993,7 @@ def house(idx, cx, s, wdt, dep, wallmat, roof):
     for i, (ux, uv) in enumerate(((fx0 + 48, 224), (fx1 - 48, 232), (fx0 + 40, 740), (x0 - 40, v0 + 40), (x1 + 40, v0 + 120))):
         prop(['props_foliage/shrub_01a', 'props_foliage/bush2', 'props_foliage/shrub_small'][(i + idx) % 3],
              ux, Y(uv), 0, rng.randrange(360), solid=False, fade=2600)
-    prop('props_foliage/tree_deciduous_03b' if 'models/props_foliage/tree_deciduous_03b.mdl' in MODELS else 'props_foliage/shrub_01a',
-         fx1 - 90 if idx % 2 else fx0 + 90, Y(690), 0, rng.randrange(360))
+    prop('props_foliage/shrub_01a', fx1 - 90 if idx % 2 else fx0 + 90, Y(690), 0, rng.randrange(360))
 
 
 house_no = 0
@@ -1130,8 +1135,7 @@ for i in range(10):
 
 # ================================================================ спавны, свет, атмосфера
 spawns = [(x, y, 8) for x in (-2080, -1984, -1888, -1192, -1096) for y in (-64, 32, 128)]
-v.ent('info_player_start', spawns[0], angles='0 0 0', spawnflags=1)
-for p in spawns[1:]:
+for p in spawns:
     v.ent('info_player_start', p, angles='0 0 0', spawnflags=0)
 v.ent('light_environment', (0, 0, 1500), angles='0 232 0', pitch=-46, _light='255 241 216 320',
       _lightHDR='-1 -1 -1 1', _lightscaleHDR=1, _ambient='168 190 220 105', _ambientHDR='-1 -1 -1 1',
@@ -1152,6 +1156,7 @@ v.sky = 'sky_day01_01'
 def main(outdir):
     os.makedirs(outdir, exist_ok=True)
     bake_signs(outdir)
+    textures.bake(outdir, CUSTOM)
     ids = v.write(os.path.join(outdir, MAPNAME + '.vmf'))
     used = sorted({f.mat.lower() for b in v.world + v.disps + [b for e in [v.detail] + v.ents for b in e.brushes]
                    for f in b.faces})

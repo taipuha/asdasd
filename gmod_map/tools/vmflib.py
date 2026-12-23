@@ -228,8 +228,35 @@ class VMF:
         return ids
 
 
+def dxt1(rgb):
+    """Простое DXT1-сжатие (концы отрезка по bounding box блока)."""
+    import numpy as np
+    h, w = rgb.shape[:2]
+    pad = np.pad(rgb, ((0, (-h) % 4), (0, (-w) % 4), (0, 0)), 'edge').astype(np.int32)
+    H, W = pad.shape[:2]
+    b = pad.reshape(H // 4, 4, W // 4, 4, 3).transpose(0, 2, 1, 3, 4).reshape(-1, 16, 3)
+    hi, lo = b.max(1), b.min(1)
+
+    def to565(c):
+        return ((c[:, 0] * 31 + 127) // 255 << 11) | ((c[:, 1] * 63 + 127) // 255 << 5) | ((c[:, 2] * 31 + 127) // 255)
+
+    def from565(v):
+        return np.stack([(v >> 11) * 255 // 31, ((v >> 5) & 63) * 255 // 63, (v & 31) * 255 // 31], -1)
+
+    c0, c1 = to565(hi), to565(lo)
+    flat = c0 <= c1
+    p0, p1 = from565(c0), from565(c1)
+    pal = np.stack([p0, p1, (2 * p0 + p1) // 3, (p0 + 2 * p1) // 3], 1)
+    idx = ((b[:, :, None, :] - pal[:, None, :, :]) ** 2).sum(-1).argmin(-1)
+    idx[flat] = 0
+    bits = (idx << (2 * np.arange(16))).sum(1)
+    out = np.zeros(len(b), dtype=[('c0', '<u2'), ('c1', '<u2'), ('bits', '<u4')])
+    out['c0'], out['c1'], out['bits'] = c0, c1, bits
+    return out.tobytes()
+
+
 def write_vtf(path, rgb):
-    """rgb: numpy uint8 [h,w,3], h и w — степени двойки. VTF 7.2, BGR888 с мипами."""
+    """rgb: numpy uint8 [h,w,3], h и w — степени двойки. VTF 7.2, DXT1 с мипами."""
     import numpy as np
     from PIL import Image
     h, w = rgb.shape[:2]
@@ -241,9 +268,9 @@ def write_vtf(path, rgb):
     refl = ((rgb.reshape(-1, 3).mean(0) / 255.0) ** 2.2)
     hdr = struct.pack('<4sII I HH I HH 4x 3f 4x f I B i BB H',
                       b'VTF\0', 7, 2, 80, w, h, 0, 1, 0,
-                      refl[0], refl[1], refl[2], 1.0, 3, len(mips), -1, 0, 0, 1)
+                      refl[0], refl[1], refl[2], 1.0, 13, len(mips), -1, 0, 0, 1)
     hdr += b'\0' * (80 - len(hdr))
     with open(path, 'wb') as f:
         f.write(hdr)
         for m in reversed(mips):
-            f.write(m[:, :, ::-1].tobytes())
+            f.write(dxt1(m))

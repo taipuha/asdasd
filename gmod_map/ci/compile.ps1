@@ -41,3 +41,5 @@ if (Test-Path "$map.lin") { Write-Host '::error::LEAK'; Copy-Item "$map.lin" $ou
 Step vvis vvis.exe @('-game', 'C:\gm', $map)
 Step vrad vrad.exe @('-both', '-StaticPropLighting', '-game', 'C:\gm', $map)
 Copy-Item "$map.bsp" $out -Force
+python "$ws\gmod_map\ci\pack.py" "$out\rp_zarechye_v1.bsp" "$ws\gmod_map\map\materials" $gmod "$out\pack.json"
+if ($LASTEXITCODE -ne 0) { exit 1 }

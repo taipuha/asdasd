@@ -148,7 +148,7 @@ def material(name):
             if kv.get('$alphatest', '0').strip() == '1':
                 m['alpha'] = 0.5
             if kv.get('$translucent', '0').strip() == '1' or 'glass' in name:
-                m['blend'] = 0.45
+                m['blend'] = float(kv.get('$alpha', '0.45'))
             m['unlit'] = kv['shader'] == 'unlitgeneric' or name.startswith('lights/')
         MATS[name] = m
     return MATS[name]
@@ -390,9 +390,10 @@ out vec2 vuv; out vec2 vlm; out float va; out vec3 vli; out vec3 wp;
 void main(){ gl_Position = mvp * vec4(p,1); vuv=uv; vlm=lm; va=a; vli=li; wp=p; }''',
                    fragment_shader='''#version 330
 uniform sampler2D t0; uniform sampler2D t1; uniform sampler2D atlas; uniform vec3 eye;
-uniform float cut; uniform float blend; uniform int blend2; uniform int unlit; uniform int water;
+uniform float maxy; uniform float cut; uniform float blend; uniform int blend2; uniform int unlit; uniform int water;
 in vec2 vuv; in vec2 vlm; in float va; in vec3 vli; in vec3 wp; out vec4 o;
 void main(){
+  if (wp.y > maxy) discard;
   vec4 c = texture(t0, vuv);
   if (blend2==1) c = mix(c, texture(t1, vuv), clamp(va,0.0,1.0));
   if (cut>0.0 && c.a<cut) discard;
@@ -453,6 +454,7 @@ for cam in json.load(open(cam_path)):
     ctx.disable(moderngl.CULL_FACE)
     prog['mvp'].write(look(eye, cam['at'], cam.get('fov', 90)))
     prog['eye'].value = tuple(eye)
+    prog['maxy'].value = cam.get('maxy', 1e9)
     for m, vao in draws:
         if m['water'] or m['blend'] < 1:
             ctx.enable(moderngl.BLEND)

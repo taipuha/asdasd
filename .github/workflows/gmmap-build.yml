@@ -2,7 +2,7 @@ name: gmmap-build
 on:
   push:
     branches: ['arena/5066a108-asdasd']
-    paths: ['.github/workflows/gmmap-build.yml', 'gmod_map/map/**', 'gmod_map/ci/compile.ps1', 'gmod_map/ci/gameserver_test.sh', 'gmod_map/ci/render.py', 'gmod_map/ci/cameras.json', 'gmod_map/test/**', 'gmod_map/addon/**']
+    paths: ['.github/workflows/gmmap-build.yml', 'gmod_map/map/**', 'gmod_map/ci/compile.ps1', 'gmod_map/ci/gameserver_test.sh', 'gmod_map/ci/render.py', 'gmod_map/ci/pack.py', 'gmod_map/ci/cameras.json', 'gmod_map/test/**', 'gmod_map/addon/**']
 permissions:
   contents: write
 concurrency:
