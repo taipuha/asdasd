@@ -198,6 +198,8 @@ local function run()
         while CurTime() < t do coroutine.yield() end
         local d = ents.FindByName("ban_room")[1]
         res.banroom_command_ok = b:GetPos():Distance(d:GetPos()) < 200
+        res.banroom_debug = { nick = b:Nick(), pos = tostring(b:GetPos()), dest = tostring(d:GetPos()),
+            alive = b:Alive(), superadmin = b:IsSuperAdmin(), command = concommand.GetTable()["rp_banroom"] ~= nil }
     end
 
     file.Write("zarechye_test.json", util.TableToJSON(res, true))

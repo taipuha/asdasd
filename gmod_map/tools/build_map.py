@@ -66,7 +66,11 @@ def prop(model, x, y, z, yaw=0, solid=True, scale_note=None, fade=0, pitch=0):
     kv = dict(model=m, angles='%s %s 0' % (fmt(pitch), fmt(yaw % 360)), solid=6 if solid else 0, skin=0,
               fademindist=int(fade * 0.8) if fade else -1, fademaxdist=fade, fadescale=1,
               disableshadows=0, disablevertexlighting=0)
-    v.ent('prop_static', (x, y, z - zmin if zmin > -100 else z), **kv)
+    cls = 'prop_static'
+    if any(n in m for n in ('cs_office/chair_office', 'cs_office/file_cabinet1', 'trashbin01a')):
+        # у этих моделей есть prop_data: VBSP удаляет их из prop_static
+        cls = 'prop_dynamic_override'
+    v.ent(cls, (x, y, z - zmin if zmin > -100 else z), **kv)
     props.append(m)
 
 
@@ -604,10 +608,9 @@ prop('props_combine/breendesk', HX1 - 280, 64, HZ, 180)
 prop('props/cs_office/chair_office', HX1 - 340, 64, HZ, 0)
 prop('props/de_inferno/bench_wood', HX1 - 120, HY0 + 46, HZ, 90)
 prop('props/cs_office/file_cabinet1', HX0 + 36, -150, HZ, 0)
-prop('props/cs_office/table_meeting', HX1 - 250, 150, mz, 90)
-for y in (60, 150, 240):
-    prop('props/cs_office/chair_office', HX1 - 340, y, mz, 0)
-    prop('props/cs_office/chair_office', HX1 - 160, y, mz, 180)
+for y in (-20, 100):
+    prop('props/cs_office/chair_office', HX0 + 196, y, mz, 180)
+prop('props/cs_office/file_cabinet1_group', HX1 - 40, 230, mz, 180)
 prop('props/de_inferno/bench_wood', HX1 - 260, HY0 + 46, HZ, 90)
 for z in (mz - 16, mz + HF - 16):
     for lx, ly in ((HX0 + 160, -40), (HX1 - 160, -40), (HX1 - 160, 240), (HX0 + 160, 200)):

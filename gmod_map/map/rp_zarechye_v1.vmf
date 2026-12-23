@@ -321860,7 +321860,7 @@ entity
 entity
 {
 "id" "100243"
-"classname" "prop_static"
+"classname" "prop_dynamic_override"
 "model" "models/props/cs_office/chair_office.mdl"
 "angles" "0 0 0"
 "solid" "6"
@@ -321875,7 +321875,7 @@ entity
 entity
 {
 "id" "100244"
-"classname" "prop_static"
+"classname" "prop_dynamic_override"
 "model" "models/props/cs_office/file_cabinet1_group.mdl"
 "angles" "0 0 0"
 "solid" "6"
@@ -321905,7 +321905,7 @@ entity
 entity
 {
 "id" "100246"
-"classname" "prop_static"
+"classname" "prop_dynamic_override"
 "model" "models/props/cs_office/chair_office.mdl"
 "angles" "0 0 0"
 "solid" "6"
@@ -321935,7 +321935,7 @@ entity
 entity
 {
 "id" "100248"
-"classname" "prop_static"
+"classname" "prop_dynamic_override"
 "model" "models/props/cs_office/file_cabinet1.mdl"
 "angles" "0 0 0"
 "solid" "6"
@@ -321950,9 +321950,9 @@ entity
 entity
 {
 "id" "100249"
-"classname" "prop_static"
-"model" "models/props/cs_office/table_meeting.mdl"
-"angles" "0 90 0"
+"classname" "prop_dynamic_override"
+"model" "models/props/cs_office/chair_office.mdl"
+"angles" "0 180 0"
 "solid" "6"
 "skin" "0"
 "fademindist" "-1"
@@ -321960,14 +321960,14 @@ entity
 "fadescale" "1"
 "disableshadows" "0"
 "disablevertexlighting" "0"
-"origin" "-2938 150 200.3"
+"origin" "-3068 -20 200.3"
 }
 entity
 {
 "id" "100250"
-"classname" "prop_static"
+"classname" "prop_dynamic_override"
 "model" "models/props/cs_office/chair_office.mdl"
-"angles" "0 0 0"
+"angles" "0 180 0"
 "solid" "6"
 "skin" "0"
 "fademindist" "-1"
@@ -321975,13 +321975,13 @@ entity
 "fadescale" "1"
 "disableshadows" "0"
 "disablevertexlighting" "0"
-"origin" "-3028 60 200.3"
+"origin" "-3068 100 200.3"
 }
 entity
 {
 "id" "100251"
-"classname" "prop_static"
-"model" "models/props/cs_office/chair_office.mdl"
+"classname" "prop_dynamic_override"
+"model" "models/props/cs_office/file_cabinet1_group.mdl"
 "angles" "0 180 0"
 "solid" "6"
 "skin" "0"
@@ -321990,71 +321990,11 @@ entity
 "fadescale" "1"
 "disableshadows" "0"
 "disablevertexlighting" "0"
-"origin" "-2848 60 200.3"
+"origin" "-2728 230 200.3"
 }
 entity
 {
 "id" "100252"
-"classname" "prop_static"
-"model" "models/props/cs_office/chair_office.mdl"
-"angles" "0 0 0"
-"solid" "6"
-"skin" "0"
-"fademindist" "-1"
-"fademaxdist" "0"
-"fadescale" "1"
-"disableshadows" "0"
-"disablevertexlighting" "0"
-"origin" "-3028 150 200.3"
-}
-entity
-{
-"id" "100253"
-"classname" "prop_static"
-"model" "models/props/cs_office/chair_office.mdl"
-"angles" "0 180 0"
-"solid" "6"
-"skin" "0"
-"fademindist" "-1"
-"fademaxdist" "0"
-"fadescale" "1"
-"disableshadows" "0"
-"disablevertexlighting" "0"
-"origin" "-2848 150 200.3"
-}
-entity
-{
-"id" "100254"
-"classname" "prop_static"
-"model" "models/props/cs_office/chair_office.mdl"
-"angles" "0 0 0"
-"solid" "6"
-"skin" "0"
-"fademindist" "-1"
-"fademaxdist" "0"
-"fadescale" "1"
-"disableshadows" "0"
-"disablevertexlighting" "0"
-"origin" "-3028 240 200.3"
-}
-entity
-{
-"id" "100255"
-"classname" "prop_static"
-"model" "models/props/cs_office/chair_office.mdl"
-"angles" "0 180 0"
-"solid" "6"
-"skin" "0"
-"fademindist" "-1"
-"fademaxdist" "0"
-"fadescale" "1"
-"disableshadows" "0"
-"disablevertexlighting" "0"
-"origin" "-2848 240 200.3"
-}
-entity
-{
-"id" "100256"
 "classname" "prop_static"
 "model" "models/props/de_inferno/bench_wood.mdl"
 "angles" "0 90 0"
@@ -322069,7 +322009,7 @@ entity
 }
 entity
 {
-"id" "100257"
+"id" "100253"
 "classname" "light"
 "_light" "255 232 204 110"
 "_lightHDR" "-1 -1 -1 1"
@@ -322081,7 +322021,7 @@ entity
 }
 entity
 {
-"id" "100258"
+"id" "100254"
 "classname" "light"
 "_light" "255 232 204 110"
 "_lightHDR" "-1 -1 -1 1"
@@ -322093,7 +322033,7 @@ entity
 }
 entity
 {
-"id" "100259"
+"id" "100255"
 "classname" "light"
 "_light" "255 232 204 110"
 "_lightHDR" "-1 -1 -1 1"
@@ -322105,7 +322045,7 @@ entity
 }
 entity
 {
-"id" "100260"
+"id" "100256"
 "classname" "light"
 "_light" "255 232 204 110"
 "_lightHDR" "-1 -1 -1 1"
@@ -322117,7 +322057,7 @@ entity
 }
 entity
 {
-"id" "100261"
+"id" "100257"
 "classname" "light"
 "_light" "255 232 204 110"
 "_lightHDR" "-1 -1 -1 1"
@@ -322129,7 +322069,7 @@ entity
 }
 entity
 {
-"id" "100262"
+"id" "100258"
 "classname" "light"
 "_light" "255 232 204 110"
 "_lightHDR" "-1 -1 -1 1"
@@ -322141,7 +322081,7 @@ entity
 }
 entity
 {
-"id" "100263"
+"id" "100259"
 "classname" "light"
 "_light" "255 232 204 110"
 "_lightHDR" "-1 -1 -1 1"
@@ -322153,7 +322093,7 @@ entity
 }
 entity
 {
-"id" "100264"
+"id" "100260"
 "classname" "light"
 "_light" "255 232 204 110"
 "_lightHDR" "-1 -1 -1 1"
@@ -322165,7 +322105,7 @@ entity
 }
 entity
 {
-"id" "100265"
+"id" "100261"
 "classname" "prop_door_rotating"
 "model" "models/props_c17/door01_left.mdl"
 "angles" "0 0 0"
@@ -322186,7 +322126,7 @@ entity
 }
 entity
 {
-"id" "100266"
+"id" "100262"
 "classname" "prop_door_rotating"
 "model" "models/props_c17/door01_left.mdl"
 "angles" "0 180 0"
@@ -322207,7 +322147,7 @@ entity
 }
 entity
 {
-"id" "100267"
+"id" "100263"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -322287,7 +322227,7 @@ side
 }
 entity
 {
-"id" "100268"
+"id" "100264"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -322367,7 +322307,7 @@ side
 }
 entity
 {
-"id" "100269"
+"id" "100265"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -322447,7 +322387,7 @@ side
 }
 entity
 {
-"id" "100270"
+"id" "100266"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -322527,7 +322467,7 @@ side
 }
 entity
 {
-"id" "100271"
+"id" "100267"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -322607,7 +322547,7 @@ side
 }
 entity
 {
-"id" "100272"
+"id" "100268"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -322687,7 +322627,7 @@ side
 }
 entity
 {
-"id" "100273"
+"id" "100269"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -322767,7 +322707,7 @@ side
 }
 entity
 {
-"id" "100274"
+"id" "100270"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -322847,7 +322787,7 @@ side
 }
 entity
 {
-"id" "100275"
+"id" "100271"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -322927,7 +322867,7 @@ side
 }
 entity
 {
-"id" "100276"
+"id" "100272"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -323007,7 +322947,7 @@ side
 }
 entity
 {
-"id" "100277"
+"id" "100273"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -323087,7 +323027,7 @@ side
 }
 entity
 {
-"id" "100278"
+"id" "100274"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -323167,7 +323107,7 @@ side
 }
 entity
 {
-"id" "100279"
+"id" "100275"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -323247,7 +323187,7 @@ side
 }
 entity
 {
-"id" "100280"
+"id" "100276"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -323327,7 +323267,7 @@ side
 }
 entity
 {
-"id" "100281"
+"id" "100277"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -323407,7 +323347,7 @@ side
 }
 entity
 {
-"id" "100282"
+"id" "100278"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -323487,7 +323427,7 @@ side
 }
 entity
 {
-"id" "100283"
+"id" "100279"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -323567,7 +323507,7 @@ side
 }
 entity
 {
-"id" "100284"
+"id" "100280"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -323647,7 +323587,7 @@ side
 }
 entity
 {
-"id" "100285"
+"id" "100281"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -323727,7 +323667,7 @@ side
 }
 entity
 {
-"id" "100286"
+"id" "100282"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -323807,7 +323747,7 @@ side
 }
 entity
 {
-"id" "100287"
+"id" "100283"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -323887,7 +323827,7 @@ side
 }
 entity
 {
-"id" "100288"
+"id" "100284"
 "classname" "func_door_rotating"
 "targetname" "police_cell"
 "angles" "0 0 0"
@@ -324531,7 +324471,7 @@ side
 }
 entity
 {
-"id" "100289"
+"id" "100285"
 "classname" "light"
 "_light" "255 232 204 60"
 "_lightHDR" "-1 -1 -1 1"
@@ -324543,7 +324483,7 @@ entity
 }
 entity
 {
-"id" "100290"
+"id" "100286"
 "classname" "func_door_rotating"
 "targetname" "police_cell"
 "angles" "0 0 0"
@@ -325187,7 +325127,7 @@ side
 }
 entity
 {
-"id" "100291"
+"id" "100287"
 "classname" "light"
 "_light" "255 232 204 60"
 "_lightHDR" "-1 -1 -1 1"
@@ -325199,8 +325139,8 @@ entity
 }
 entity
 {
-"id" "100292"
-"classname" "prop_static"
+"id" "100288"
+"classname" "prop_dynamic_override"
 "model" "models/props/cs_office/chair_office.mdl"
 "angles" "0 0 0"
 "solid" "6"
@@ -325214,7 +325154,7 @@ entity
 }
 entity
 {
-"id" "100293"
+"id" "100289"
 "classname" "prop_static"
 "model" "models/props/de_inferno/bench_wood.mdl"
 "angles" "0 0 0"
@@ -325229,8 +325169,8 @@ entity
 }
 entity
 {
-"id" "100294"
-"classname" "prop_static"
+"id" "100290"
+"classname" "prop_dynamic_override"
 "model" "models/props/cs_office/file_cabinet1_group.mdl"
 "angles" "0 90 0"
 "solid" "6"
@@ -325244,7 +325184,7 @@ entity
 }
 entity
 {
-"id" "100295"
+"id" "100291"
 "classname" "prop_static"
 "model" "models/props_combine/breendesk.mdl"
 "angles" "0 0 0"
@@ -325259,8 +325199,8 @@ entity
 }
 entity
 {
-"id" "100296"
-"classname" "prop_static"
+"id" "100292"
+"classname" "prop_dynamic_override"
 "model" "models/props/cs_office/chair_office.mdl"
 "angles" "0 0 0"
 "solid" "6"
@@ -325274,7 +325214,7 @@ entity
 }
 entity
 {
-"id" "100297"
+"id" "100293"
 "classname" "prop_static"
 "model" "models/props_combine/breendesk.mdl"
 "angles" "0 180 0"
@@ -325289,8 +325229,8 @@ entity
 }
 entity
 {
-"id" "100298"
-"classname" "prop_static"
+"id" "100294"
+"classname" "prop_dynamic_override"
 "model" "models/props/cs_office/chair_office.mdl"
 "angles" "0 0 0"
 "solid" "6"
@@ -325304,8 +325244,8 @@ entity
 }
 entity
 {
-"id" "100299"
-"classname" "prop_static"
+"id" "100295"
+"classname" "prop_dynamic_override"
 "model" "models/props/cs_office/file_cabinet1_group.mdl"
 "angles" "0 0 0"
 "solid" "6"
@@ -325319,7 +325259,7 @@ entity
 }
 entity
 {
-"id" "100300"
+"id" "100296"
 "classname" "light"
 "_light" "255 232 204 100"
 "_lightHDR" "-1 -1 -1 1"
@@ -325331,7 +325271,7 @@ entity
 }
 entity
 {
-"id" "100301"
+"id" "100297"
 "classname" "light"
 "_light" "255 232 204 100"
 "_lightHDR" "-1 -1 -1 1"
@@ -325343,7 +325283,7 @@ entity
 }
 entity
 {
-"id" "100302"
+"id" "100298"
 "classname" "light"
 "_light" "255 232 204 100"
 "_lightHDR" "-1 -1 -1 1"
@@ -325355,7 +325295,7 @@ entity
 }
 entity
 {
-"id" "100303"
+"id" "100299"
 "classname" "light"
 "_light" "255 232 204 100"
 "_lightHDR" "-1 -1 -1 1"
@@ -325367,7 +325307,7 @@ entity
 }
 entity
 {
-"id" "100304"
+"id" "100300"
 "classname" "light"
 "_light" "255 232 204 100"
 "_lightHDR" "-1 -1 -1 1"
@@ -325379,7 +325319,7 @@ entity
 }
 entity
 {
-"id" "100305"
+"id" "100301"
 "classname" "light"
 "_light" "255 232 204 100"
 "_lightHDR" "-1 -1 -1 1"
@@ -325391,7 +325331,7 @@ entity
 }
 entity
 {
-"id" "100306"
+"id" "100302"
 "classname" "prop_door_rotating"
 "model" "models/props_c17/door01_left.mdl"
 "angles" "0 0 0"
@@ -325412,7 +325352,7 @@ entity
 }
 entity
 {
-"id" "100307"
+"id" "100303"
 "classname" "prop_door_rotating"
 "model" "models/props_c17/door01_left.mdl"
 "angles" "0 180 0"
@@ -325433,7 +325373,7 @@ entity
 }
 entity
 {
-"id" "100308"
+"id" "100304"
 "classname" "prop_static"
 "model" "models/props/de_inferno/bench_wood.mdl"
 "angles" "0 90 0"
@@ -325448,7 +325388,7 @@ entity
 }
 entity
 {
-"id" "100309"
+"id" "100305"
 "classname" "prop_static"
 "model" "models/props/de_inferno/bench_wood.mdl"
 "angles" "0 90 0"
@@ -325463,7 +325403,7 @@ entity
 }
 entity
 {
-"id" "100310"
+"id" "100306"
 "classname" "prop_static"
 "model" "models/props/de_inferno/light_streetlight.mdl"
 "angles" "0 0 0"
@@ -325478,7 +325418,7 @@ entity
 }
 entity
 {
-"id" "100311"
+"id" "100307"
 "classname" "light"
 "_light" "255 214 160 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -325490,7 +325430,7 @@ entity
 }
 entity
 {
-"id" "100312"
+"id" "100308"
 "classname" "prop_static"
 "model" "models/props/de_inferno/light_streetlight.mdl"
 "angles" "0 0 0"
@@ -325505,7 +325445,7 @@ entity
 }
 entity
 {
-"id" "100313"
+"id" "100309"
 "classname" "light"
 "_light" "255 214 160 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -325517,7 +325457,7 @@ entity
 }
 entity
 {
-"id" "100314"
+"id" "100310"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -325597,7 +325537,7 @@ side
 }
 entity
 {
-"id" "100315"
+"id" "100311"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -325677,7 +325617,7 @@ side
 }
 entity
 {
-"id" "100316"
+"id" "100312"
 "classname" "prop_door_rotating"
 "model" "models/props_c17/door01_left.mdl"
 "angles" "0 270 0"
@@ -325698,7 +325638,7 @@ entity
 }
 entity
 {
-"id" "100317"
+"id" "100313"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -325778,7 +325718,7 @@ side
 }
 entity
 {
-"id" "100318"
+"id" "100314"
 "classname" "light"
 "_light" "255 232 204 120"
 "_lightHDR" "-1 -1 -1 1"
@@ -325790,7 +325730,7 @@ entity
 }
 entity
 {
-"id" "100319"
+"id" "100315"
 "classname" "light"
 "_light" "255 232 204 60"
 "_lightHDR" "-1 -1 -1 1"
@@ -325802,7 +325742,7 @@ entity
 }
 entity
 {
-"id" "100320"
+"id" "100316"
 "classname" "light"
 "_light" "255 232 204 30"
 "_lightHDR" "-1 -1 -1 1"
@@ -325814,7 +325754,7 @@ entity
 }
 entity
 {
-"id" "100321"
+"id" "100317"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -325894,7 +325834,7 @@ side
 }
 entity
 {
-"id" "100322"
+"id" "100318"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -325974,7 +325914,7 @@ side
 }
 entity
 {
-"id" "100323"
+"id" "100319"
 "classname" "prop_door_rotating"
 "model" "models/props_c17/door01_left.mdl"
 "angles" "0 270 0"
@@ -325995,7 +325935,7 @@ entity
 }
 entity
 {
-"id" "100324"
+"id" "100320"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -326075,7 +326015,7 @@ side
 }
 entity
 {
-"id" "100325"
+"id" "100321"
 "classname" "light"
 "_light" "255 232 204 120"
 "_lightHDR" "-1 -1 -1 1"
@@ -326087,7 +326027,7 @@ entity
 }
 entity
 {
-"id" "100326"
+"id" "100322"
 "classname" "light"
 "_light" "255 232 204 60"
 "_lightHDR" "-1 -1 -1 1"
@@ -326099,7 +326039,7 @@ entity
 }
 entity
 {
-"id" "100327"
+"id" "100323"
 "classname" "light"
 "_light" "255 232 204 30"
 "_lightHDR" "-1 -1 -1 1"
@@ -326111,7 +326051,7 @@ entity
 }
 entity
 {
-"id" "100328"
+"id" "100324"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -326191,7 +326131,7 @@ side
 }
 entity
 {
-"id" "100329"
+"id" "100325"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -326271,7 +326211,7 @@ side
 }
 entity
 {
-"id" "100330"
+"id" "100326"
 "classname" "prop_door_rotating"
 "model" "models/props_c17/door01_left.mdl"
 "angles" "0 270 0"
@@ -326292,7 +326232,7 @@ entity
 }
 entity
 {
-"id" "100331"
+"id" "100327"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -326372,7 +326312,7 @@ side
 }
 entity
 {
-"id" "100332"
+"id" "100328"
 "classname" "light"
 "_light" "255 232 204 120"
 "_lightHDR" "-1 -1 -1 1"
@@ -326384,7 +326324,7 @@ entity
 }
 entity
 {
-"id" "100333"
+"id" "100329"
 "classname" "light"
 "_light" "255 232 204 60"
 "_lightHDR" "-1 -1 -1 1"
@@ -326396,7 +326336,7 @@ entity
 }
 entity
 {
-"id" "100334"
+"id" "100330"
 "classname" "light"
 "_light" "255 232 204 30"
 "_lightHDR" "-1 -1 -1 1"
@@ -326408,7 +326348,7 @@ entity
 }
 entity
 {
-"id" "100335"
+"id" "100331"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -326488,7 +326428,7 @@ side
 }
 entity
 {
-"id" "100336"
+"id" "100332"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -326568,7 +326508,7 @@ side
 }
 entity
 {
-"id" "100337"
+"id" "100333"
 "classname" "prop_door_rotating"
 "model" "models/props_c17/door01_left.mdl"
 "angles" "0 270 0"
@@ -326589,7 +326529,7 @@ entity
 }
 entity
 {
-"id" "100338"
+"id" "100334"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -326669,7 +326609,7 @@ side
 }
 entity
 {
-"id" "100339"
+"id" "100335"
 "classname" "light"
 "_light" "255 232 204 120"
 "_lightHDR" "-1 -1 -1 1"
@@ -326681,7 +326621,7 @@ entity
 }
 entity
 {
-"id" "100340"
+"id" "100336"
 "classname" "light"
 "_light" "255 232 204 60"
 "_lightHDR" "-1 -1 -1 1"
@@ -326693,7 +326633,7 @@ entity
 }
 entity
 {
-"id" "100341"
+"id" "100337"
 "classname" "light"
 "_light" "255 232 204 30"
 "_lightHDR" "-1 -1 -1 1"
@@ -326705,7 +326645,7 @@ entity
 }
 entity
 {
-"id" "100342"
+"id" "100338"
 "classname" "prop_static"
 "model" "models/props/cs_office/vending_machine.mdl"
 "angles" "0 180 0"
@@ -326720,8 +326660,8 @@ entity
 }
 entity
 {
-"id" "100343"
-"classname" "prop_static"
+"id" "100339"
+"classname" "prop_dynamic_override"
 "model" "models/props_junk/trashbin01a.mdl"
 "angles" "0 0 0"
 "solid" "6"
@@ -326735,8 +326675,8 @@ entity
 }
 entity
 {
-"id" "100344"
-"classname" "prop_static"
+"id" "100340"
+"classname" "prop_dynamic_override"
 "model" "models/props_junk/trashbin01a.mdl"
 "angles" "0 0 0"
 "solid" "6"
@@ -326750,7 +326690,7 @@ entity
 }
 entity
 {
-"id" "100345"
+"id" "100341"
 "classname" "prop_static"
 "model" "models/props_c17/fountain_01.mdl"
 "angles" "0 0 0"
@@ -326765,7 +326705,7 @@ entity
 }
 entity
 {
-"id" "100346"
+"id" "100342"
 "classname" "prop_static"
 "model" "models/props/de_inferno/tree_small.mdl"
 "angles" "0 341 0"
@@ -326780,7 +326720,7 @@ entity
 }
 entity
 {
-"id" "100347"
+"id" "100343"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 281 0"
@@ -326795,7 +326735,7 @@ entity
 }
 entity
 {
-"id" "100348"
+"id" "100344"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 259 0"
@@ -326810,7 +326750,7 @@ entity
 }
 entity
 {
-"id" "100349"
+"id" "100345"
 "classname" "prop_static"
 "model" "models/props/de_inferno/tree_small.mdl"
 "angles" "0 340 0"
@@ -326825,7 +326765,7 @@ entity
 }
 entity
 {
-"id" "100350"
+"id" "100346"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 35 0"
@@ -326840,7 +326780,7 @@ entity
 }
 entity
 {
-"id" "100351"
+"id" "100347"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 284 0"
@@ -326855,7 +326795,7 @@ entity
 }
 entity
 {
-"id" "100352"
+"id" "100348"
 "classname" "prop_static"
 "model" "models/props/de_inferno/tree_small.mdl"
 "angles" "0 52 0"
@@ -326870,7 +326810,7 @@ entity
 }
 entity
 {
-"id" "100353"
+"id" "100349"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 51 0"
@@ -326885,7 +326825,7 @@ entity
 }
 entity
 {
-"id" "100354"
+"id" "100350"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 60 0"
@@ -326900,7 +326840,7 @@ entity
 }
 entity
 {
-"id" "100355"
+"id" "100351"
 "classname" "prop_static"
 "model" "models/props/de_inferno/tree_small.mdl"
 "angles" "0 85 0"
@@ -326915,7 +326855,7 @@ entity
 }
 entity
 {
-"id" "100356"
+"id" "100352"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 283 0"
@@ -326930,7 +326870,7 @@ entity
 }
 entity
 {
-"id" "100357"
+"id" "100353"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 333 0"
@@ -326945,7 +326885,7 @@ entity
 }
 entity
 {
-"id" "100358"
+"id" "100354"
 "classname" "prop_static"
 "model" "models/props/de_inferno/tree_small.mdl"
 "angles" "0 140 0"
@@ -326960,7 +326900,7 @@ entity
 }
 entity
 {
-"id" "100359"
+"id" "100355"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 262 0"
@@ -326975,7 +326915,7 @@ entity
 }
 entity
 {
-"id" "100360"
+"id" "100356"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 14 0"
@@ -326990,7 +326930,7 @@ entity
 }
 entity
 {
-"id" "100361"
+"id" "100357"
 "classname" "prop_static"
 "model" "models/props/de_inferno/tree_small.mdl"
 "angles" "0 174 0"
@@ -327005,7 +326945,7 @@ entity
 }
 entity
 {
-"id" "100362"
+"id" "100358"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 23 0"
@@ -327020,7 +326960,7 @@ entity
 }
 entity
 {
-"id" "100363"
+"id" "100359"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 330 0"
@@ -327035,7 +326975,7 @@ entity
 }
 entity
 {
-"id" "100364"
+"id" "100360"
 "classname" "prop_static"
 "model" "models/props/de_inferno/tree_small.mdl"
 "angles" "0 153 0"
@@ -327050,7 +326990,7 @@ entity
 }
 entity
 {
-"id" "100365"
+"id" "100361"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 260 0"
@@ -327065,7 +327005,7 @@ entity
 }
 entity
 {
-"id" "100366"
+"id" "100362"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 20 0"
@@ -327080,7 +327020,7 @@ entity
 }
 entity
 {
-"id" "100367"
+"id" "100363"
 "classname" "prop_static"
 "model" "models/props/de_inferno/tree_small.mdl"
 "angles" "0 38 0"
@@ -327095,7 +327035,7 @@ entity
 }
 entity
 {
-"id" "100368"
+"id" "100364"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 251 0"
@@ -327110,7 +327050,7 @@ entity
 }
 entity
 {
-"id" "100369"
+"id" "100365"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 265 0"
@@ -327125,7 +327065,7 @@ entity
 }
 entity
 {
-"id" "100370"
+"id" "100366"
 "classname" "prop_static"
 "model" "models/props/de_inferno/bench_wood.mdl"
 "angles" "0 90 0"
@@ -327140,7 +327080,7 @@ entity
 }
 entity
 {
-"id" "100371"
+"id" "100367"
 "classname" "prop_static"
 "model" "models/props/de_inferno/bench_wood.mdl"
 "angles" "0 90 0"
@@ -327155,7 +327095,7 @@ entity
 }
 entity
 {
-"id" "100372"
+"id" "100368"
 "classname" "prop_static"
 "model" "models/props/de_inferno/bench_wood.mdl"
 "angles" "0 90 0"
@@ -327170,7 +327110,7 @@ entity
 }
 entity
 {
-"id" "100373"
+"id" "100369"
 "classname" "prop_static"
 "model" "models/props/de_inferno/bench_wood.mdl"
 "angles" "0 90 0"
@@ -327185,7 +327125,7 @@ entity
 }
 entity
 {
-"id" "100374"
+"id" "100370"
 "classname" "prop_static"
 "model" "models/props/de_inferno/bench_wood.mdl"
 "angles" "0 0 0"
@@ -327200,7 +327140,7 @@ entity
 }
 entity
 {
-"id" "100375"
+"id" "100371"
 "classname" "prop_static"
 "model" "models/props/de_inferno/bench_wood.mdl"
 "angles" "0 180 0"
@@ -327215,7 +327155,7 @@ entity
 }
 entity
 {
-"id" "100376"
+"id" "100372"
 "classname" "prop_static"
 "model" "models/props/de_inferno/bench_wood.mdl"
 "angles" "0 0 0"
@@ -327230,7 +327170,7 @@ entity
 }
 entity
 {
-"id" "100377"
+"id" "100373"
 "classname" "prop_static"
 "model" "models/props/de_inferno/bench_wood.mdl"
 "angles" "0 180 0"
@@ -327245,7 +327185,7 @@ entity
 }
 entity
 {
-"id" "100378"
+"id" "100374"
 "classname" "prop_static"
 "model" "models/props/de_inferno/light_streetlight.mdl"
 "angles" "0 90 0"
@@ -327260,7 +327200,7 @@ entity
 }
 entity
 {
-"id" "100379"
+"id" "100375"
 "classname" "light"
 "_light" "255 214 160 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -327272,7 +327212,7 @@ entity
 }
 entity
 {
-"id" "100380"
+"id" "100376"
 "classname" "prop_static"
 "model" "models/props/de_inferno/light_streetlight.mdl"
 "angles" "0 90 0"
@@ -327287,7 +327227,7 @@ entity
 }
 entity
 {
-"id" "100381"
+"id" "100377"
 "classname" "light"
 "_light" "255 214 160 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -327299,7 +327239,7 @@ entity
 }
 entity
 {
-"id" "100382"
+"id" "100378"
 "classname" "prop_static"
 "model" "models/props/de_inferno/light_streetlight.mdl"
 "angles" "0 90 0"
@@ -327314,7 +327254,7 @@ entity
 }
 entity
 {
-"id" "100383"
+"id" "100379"
 "classname" "light"
 "_light" "255 214 160 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -327326,7 +327266,7 @@ entity
 }
 entity
 {
-"id" "100384"
+"id" "100380"
 "classname" "prop_static"
 "model" "models/props/de_inferno/light_streetlight.mdl"
 "angles" "0 90 0"
@@ -327341,7 +327281,7 @@ entity
 }
 entity
 {
-"id" "100385"
+"id" "100381"
 "classname" "light"
 "_light" "255 214 160 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -327353,7 +327293,7 @@ entity
 }
 entity
 {
-"id" "100386"
+"id" "100382"
 "classname" "prop_static"
 "model" "models/props/de_inferno/light_streetlight.mdl"
 "angles" "0 90 0"
@@ -327368,7 +327308,7 @@ entity
 }
 entity
 {
-"id" "100387"
+"id" "100383"
 "classname" "light"
 "_light" "255 214 160 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -327380,7 +327320,7 @@ entity
 }
 entity
 {
-"id" "100388"
+"id" "100384"
 "classname" "prop_static"
 "model" "models/props/de_inferno/light_streetlight.mdl"
 "angles" "0 90 0"
@@ -327395,7 +327335,7 @@ entity
 }
 entity
 {
-"id" "100389"
+"id" "100385"
 "classname" "light"
 "_light" "255 214 160 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -327407,7 +327347,7 @@ entity
 }
 entity
 {
-"id" "100390"
+"id" "100386"
 "classname" "prop_static"
 "model" "models/props/de_inferno/light_streetlight.mdl"
 "angles" "0 90 0"
@@ -327422,7 +327362,7 @@ entity
 }
 entity
 {
-"id" "100391"
+"id" "100387"
 "classname" "light"
 "_light" "255 214 160 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -327434,7 +327374,7 @@ entity
 }
 entity
 {
-"id" "100392"
+"id" "100388"
 "classname" "prop_static"
 "model" "models/props/de_inferno/light_streetlight.mdl"
 "angles" "0 90 0"
@@ -327449,7 +327389,7 @@ entity
 }
 entity
 {
-"id" "100393"
+"id" "100389"
 "classname" "light"
 "_light" "255 214 160 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -327461,7 +327401,7 @@ entity
 }
 entity
 {
-"id" "100394"
+"id" "100390"
 "classname" "prop_static"
 "model" "models/props/de_inferno/light_streetlight.mdl"
 "angles" "0 0 0"
@@ -327476,7 +327416,7 @@ entity
 }
 entity
 {
-"id" "100395"
+"id" "100391"
 "classname" "light"
 "_light" "255 214 160 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -327488,7 +327428,7 @@ entity
 }
 entity
 {
-"id" "100396"
+"id" "100392"
 "classname" "prop_static"
 "model" "models/props/de_inferno/light_streetlight.mdl"
 "angles" "0 0 0"
@@ -327503,7 +327443,7 @@ entity
 }
 entity
 {
-"id" "100397"
+"id" "100393"
 "classname" "light"
 "_light" "255 214 160 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -327515,8 +327455,8 @@ entity
 }
 entity
 {
-"id" "100398"
-"classname" "prop_static"
+"id" "100394"
+"classname" "prop_dynamic_override"
 "model" "models/props_junk/trashbin01a.mdl"
 "angles" "0 0 0"
 "solid" "6"
@@ -327530,8 +327470,8 @@ entity
 }
 entity
 {
-"id" "100399"
-"classname" "prop_static"
+"id" "100395"
+"classname" "prop_dynamic_override"
 "model" "models/props_junk/trashbin01a.mdl"
 "angles" "0 0 0"
 "solid" "6"
@@ -327545,8 +327485,8 @@ entity
 }
 entity
 {
-"id" "100400"
-"classname" "prop_static"
+"id" "100396"
+"classname" "prop_dynamic_override"
 "model" "models/props_junk/trashbin01a.mdl"
 "angles" "0 0 0"
 "solid" "6"
@@ -327560,7 +327500,7 @@ entity
 }
 entity
 {
-"id" "100401"
+"id" "100397"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_springers_01a.mdl"
 "angles" "0 263 0"
@@ -327575,7 +327515,7 @@ entity
 }
 entity
 {
-"id" "100402"
+"id" "100398"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 273 0"
@@ -327590,7 +327530,7 @@ entity
 }
 entity
 {
-"id" "100403"
+"id" "100399"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 16 0"
@@ -327605,7 +327545,7 @@ entity
 }
 entity
 {
-"id" "100404"
+"id" "100400"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_springers_01a.mdl"
 "angles" "0 324 0"
@@ -327620,7 +327560,7 @@ entity
 }
 entity
 {
-"id" "100405"
+"id" "100401"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 148 0"
@@ -327635,7 +327575,7 @@ entity
 }
 entity
 {
-"id" "100406"
+"id" "100402"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 175 0"
@@ -327650,7 +327590,7 @@ entity
 }
 entity
 {
-"id" "100407"
+"id" "100403"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_springers_01a.mdl"
 "angles" "0 38 0"
@@ -327665,7 +327605,7 @@ entity
 }
 entity
 {
-"id" "100408"
+"id" "100404"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 91 0"
@@ -327680,7 +327620,7 @@ entity
 }
 entity
 {
-"id" "100409"
+"id" "100405"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 129 0"
@@ -327695,7 +327635,7 @@ entity
 }
 entity
 {
-"id" "100410"
+"id" "100406"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_springers_01a.mdl"
 "angles" "0 349 0"
@@ -327710,7 +327650,7 @@ entity
 }
 entity
 {
-"id" "100411"
+"id" "100407"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 216 0"
@@ -327725,7 +327665,7 @@ entity
 }
 entity
 {
-"id" "100412"
+"id" "100408"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 157 0"
@@ -327740,7 +327680,7 @@ entity
 }
 entity
 {
-"id" "100413"
+"id" "100409"
 "classname" "prop_static"
 "model" "models/props/de_inferno/bench_wood.mdl"
 "angles" "0 90 0"
@@ -327755,7 +327695,7 @@ entity
 }
 entity
 {
-"id" "100414"
+"id" "100410"
 "classname" "prop_static"
 "model" "models/props/de_inferno/bench_wood.mdl"
 "angles" "0 90 0"
@@ -327770,7 +327710,7 @@ entity
 }
 entity
 {
-"id" "100415"
+"id" "100411"
 "classname" "prop_static"
 "model" "models/props/de_inferno/bench_wood.mdl"
 "angles" "0 90 0"
@@ -327785,7 +327725,7 @@ entity
 }
 entity
 {
-"id" "100416"
+"id" "100412"
 "classname" "prop_static"
 "model" "models/props/de_inferno/bench_wood.mdl"
 "angles" "0 90 0"
@@ -327800,7 +327740,7 @@ entity
 }
 entity
 {
-"id" "100417"
+"id" "100413"
 "classname" "prop_static"
 "model" "models/props/de_inferno/light_streetlight.mdl"
 "angles" "0 90 0"
@@ -327815,7 +327755,7 @@ entity
 }
 entity
 {
-"id" "100418"
+"id" "100414"
 "classname" "light"
 "_light" "255 214 160 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -327827,7 +327767,7 @@ entity
 }
 entity
 {
-"id" "100419"
+"id" "100415"
 "classname" "prop_static"
 "model" "models/props/de_inferno/light_streetlight.mdl"
 "angles" "0 90 0"
@@ -327842,7 +327782,7 @@ entity
 }
 entity
 {
-"id" "100420"
+"id" "100416"
 "classname" "light"
 "_light" "255 214 160 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -327854,7 +327794,7 @@ entity
 }
 entity
 {
-"id" "100421"
+"id" "100417"
 "classname" "prop_static"
 "model" "models/props/de_inferno/light_streetlight.mdl"
 "angles" "0 90 0"
@@ -327869,7 +327809,7 @@ entity
 }
 entity
 {
-"id" "100422"
+"id" "100418"
 "classname" "light"
 "_light" "255 214 160 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -327881,7 +327821,7 @@ entity
 }
 entity
 {
-"id" "100423"
+"id" "100419"
 "classname" "prop_static"
 "model" "models/props/de_inferno/light_streetlight.mdl"
 "angles" "0 90 0"
@@ -327896,7 +327836,7 @@ entity
 }
 entity
 {
-"id" "100424"
+"id" "100420"
 "classname" "light"
 "_light" "255 214 160 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -327908,7 +327848,7 @@ entity
 }
 entity
 {
-"id" "100425"
+"id" "100421"
 "classname" "prop_static"
 "model" "models/props/de_inferno/light_streetlight.mdl"
 "angles" "0 90 0"
@@ -327923,7 +327863,7 @@ entity
 }
 entity
 {
-"id" "100426"
+"id" "100422"
 "classname" "light"
 "_light" "255 214 160 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -327935,7 +327875,7 @@ entity
 }
 entity
 {
-"id" "100427"
+"id" "100423"
 "classname" "prop_static"
 "model" "models/props/de_inferno/light_streetlight.mdl"
 "angles" "0 90 0"
@@ -327950,7 +327890,7 @@ entity
 }
 entity
 {
-"id" "100428"
+"id" "100424"
 "classname" "light"
 "_light" "255 214 160 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -327962,7 +327902,7 @@ entity
 }
 entity
 {
-"id" "100429"
+"id" "100425"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 263 0"
@@ -327977,7 +327917,7 @@ entity
 }
 entity
 {
-"id" "100430"
+"id" "100426"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 11 0"
@@ -327992,7 +327932,7 @@ entity
 }
 entity
 {
-"id" "100431"
+"id" "100427"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 49 0"
@@ -328007,7 +327947,7 @@ entity
 }
 entity
 {
-"id" "100432"
+"id" "100428"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 330 0"
@@ -328022,7 +327962,7 @@ entity
 }
 entity
 {
-"id" "100433"
+"id" "100429"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 252 0"
@@ -328037,7 +327977,7 @@ entity
 }
 entity
 {
-"id" "100434"
+"id" "100430"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 38 0"
@@ -328052,7 +327992,7 @@ entity
 }
 entity
 {
-"id" "100435"
+"id" "100431"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 320 0"
@@ -328067,7 +328007,7 @@ entity
 }
 entity
 {
-"id" "100436"
+"id" "100432"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 239 0"
@@ -328082,7 +328022,7 @@ entity
 }
 entity
 {
-"id" "100437"
+"id" "100433"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 1 0"
@@ -328097,7 +328037,7 @@ entity
 }
 entity
 {
-"id" "100438"
+"id" "100434"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 15 0"
@@ -328112,7 +328052,7 @@ entity
 }
 entity
 {
-"id" "100439"
+"id" "100435"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 234 0"
@@ -328127,8 +328067,8 @@ entity
 }
 entity
 {
-"id" "100440"
-"classname" "prop_static"
+"id" "100436"
+"classname" "prop_dynamic_override"
 "model" "models/props_junk/trashbin01a.mdl"
 "angles" "0 0 0"
 "solid" "6"
@@ -328142,8 +328082,8 @@ entity
 }
 entity
 {
-"id" "100441"
-"classname" "prop_static"
+"id" "100437"
+"classname" "prop_dynamic_override"
 "model" "models/props_junk/trashbin01a.mdl"
 "angles" "0 0 0"
 "solid" "6"
@@ -328157,7 +328097,7 @@ entity
 }
 entity
 {
-"id" "100442"
+"id" "100438"
 "classname" "prop_static"
 "model" "models/props/de_inferno/bench_wood.mdl"
 "angles" "0 90 0"
@@ -328172,7 +328112,7 @@ entity
 }
 entity
 {
-"id" "100443"
+"id" "100439"
 "classname" "prop_static"
 "model" "models/props/de_inferno/bench_wood.mdl"
 "angles" "0 90 0"
@@ -328187,7 +328127,7 @@ entity
 }
 entity
 {
-"id" "100444"
+"id" "100440"
 "classname" "prop_static"
 "model" "models/props/de_inferno/light_streetlight.mdl"
 "angles" "0 180 0"
@@ -328202,7 +328142,7 @@ entity
 }
 entity
 {
-"id" "100445"
+"id" "100441"
 "classname" "light"
 "_light" "255 214 160 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -328214,7 +328154,7 @@ entity
 }
 entity
 {
-"id" "100446"
+"id" "100442"
 "classname" "prop_static"
 "model" "models/props/de_inferno/light_streetlight.mdl"
 "angles" "0 180 0"
@@ -328229,7 +328169,7 @@ entity
 }
 entity
 {
-"id" "100447"
+"id" "100443"
 "classname" "light"
 "_light" "255 214 160 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -328241,7 +328181,7 @@ entity
 }
 entity
 {
-"id" "100448"
+"id" "100444"
 "classname" "prop_static"
 "model" "models/props/de_inferno/light_streetlight.mdl"
 "angles" "0 180 0"
@@ -328256,7 +328196,7 @@ entity
 }
 entity
 {
-"id" "100449"
+"id" "100445"
 "classname" "light"
 "_light" "255 214 160 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -328268,7 +328208,7 @@ entity
 }
 entity
 {
-"id" "100450"
+"id" "100446"
 "classname" "prop_static"
 "model" "models/props/de_inferno/light_streetlight.mdl"
 "angles" "0 180 0"
@@ -328283,7 +328223,7 @@ entity
 }
 entity
 {
-"id" "100451"
+"id" "100447"
 "classname" "light"
 "_light" "255 214 160 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -328295,7 +328235,7 @@ entity
 }
 entity
 {
-"id" "100452"
+"id" "100448"
 "classname" "prop_static"
 "model" "models/props/de_inferno/light_streetlight.mdl"
 "angles" "0 180 0"
@@ -328310,7 +328250,7 @@ entity
 }
 entity
 {
-"id" "100453"
+"id" "100449"
 "classname" "light"
 "_light" "255 214 160 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -328322,7 +328262,7 @@ entity
 }
 entity
 {
-"id" "100454"
+"id" "100450"
 "classname" "prop_static"
 "model" "models/props/de_inferno/light_streetlight.mdl"
 "angles" "0 180 0"
@@ -328337,7 +328277,7 @@ entity
 }
 entity
 {
-"id" "100455"
+"id" "100451"
 "classname" "light"
 "_light" "255 214 160 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -328349,7 +328289,7 @@ entity
 }
 entity
 {
-"id" "100456"
+"id" "100452"
 "classname" "prop_static"
 "model" "models/props/de_inferno/light_streetlight.mdl"
 "angles" "0 180 0"
@@ -328364,7 +328304,7 @@ entity
 }
 entity
 {
-"id" "100457"
+"id" "100453"
 "classname" "light"
 "_light" "255 214 160 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -328376,7 +328316,7 @@ entity
 }
 entity
 {
-"id" "100458"
+"id" "100454"
 "classname" "prop_static"
 "model" "models/props/de_inferno/light_streetlight.mdl"
 "angles" "0 180 0"
@@ -328391,7 +328331,7 @@ entity
 }
 entity
 {
-"id" "100459"
+"id" "100455"
 "classname" "light"
 "_light" "255 214 160 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -328403,7 +328343,7 @@ entity
 }
 entity
 {
-"id" "100460"
+"id" "100456"
 "classname" "prop_static"
 "model" "models/props/de_inferno/light_streetlight.mdl"
 "angles" "0 180 0"
@@ -328418,7 +328358,7 @@ entity
 }
 entity
 {
-"id" "100461"
+"id" "100457"
 "classname" "light"
 "_light" "255 214 160 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -328430,7 +328370,7 @@ entity
 }
 entity
 {
-"id" "100462"
+"id" "100458"
 "classname" "prop_static"
 "model" "models/props/de_inferno/light_streetlight.mdl"
 "angles" "0 180 0"
@@ -328445,7 +328385,7 @@ entity
 }
 entity
 {
-"id" "100463"
+"id" "100459"
 "classname" "light"
 "_light" "255 214 160 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -328457,7 +328397,7 @@ entity
 }
 entity
 {
-"id" "100464"
+"id" "100460"
 "classname" "prop_static"
 "model" "models/props/de_inferno/bench_wood.mdl"
 "angles" "0 0 0"
@@ -328472,7 +328412,7 @@ entity
 }
 entity
 {
-"id" "100465"
+"id" "100461"
 "classname" "prop_static"
 "model" "models/props/de_inferno/bench_wood.mdl"
 "angles" "0 0 0"
@@ -328487,7 +328427,7 @@ entity
 }
 entity
 {
-"id" "100466"
+"id" "100462"
 "classname" "prop_static"
 "model" "models/props/de_inferno/bench_wood.mdl"
 "angles" "0 0 0"
@@ -328502,7 +328442,7 @@ entity
 }
 entity
 {
-"id" "100467"
+"id" "100463"
 "classname" "prop_static"
 "model" "models/props/de_inferno/bench_wood.mdl"
 "angles" "0 0 0"
@@ -328517,7 +328457,7 @@ entity
 }
 entity
 {
-"id" "100468"
+"id" "100464"
 "classname" "prop_static"
 "model" "models/props/de_inferno/bench_wood.mdl"
 "angles" "0 0 0"
@@ -328532,7 +328472,7 @@ entity
 }
 entity
 {
-"id" "100469"
+"id" "100465"
 "classname" "prop_static"
 "model" "models/props/de_inferno/bench_wood.mdl"
 "angles" "0 0 0"
@@ -328547,7 +328487,7 @@ entity
 }
 entity
 {
-"id" "100470"
+"id" "100466"
 "classname" "prop_static"
 "model" "models/props/de_inferno/bench_wood.mdl"
 "angles" "0 0 0"
@@ -328562,7 +328502,7 @@ entity
 }
 entity
 {
-"id" "100471"
+"id" "100467"
 "classname" "prop_static"
 "model" "models/props/de_inferno/bench_wood.mdl"
 "angles" "0 0 0"
@@ -328577,7 +328517,7 @@ entity
 }
 entity
 {
-"id" "100472"
+"id" "100468"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 294 0"
@@ -328592,7 +328532,7 @@ entity
 }
 entity
 {
-"id" "100473"
+"id" "100469"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 330 0"
@@ -328607,7 +328547,7 @@ entity
 }
 entity
 {
-"id" "100474"
+"id" "100470"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 151 0"
@@ -328622,7 +328562,7 @@ entity
 }
 entity
 {
-"id" "100475"
+"id" "100471"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 320 0"
@@ -328637,7 +328577,7 @@ entity
 }
 entity
 {
-"id" "100476"
+"id" "100472"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 53 0"
@@ -328652,7 +328592,7 @@ entity
 }
 entity
 {
-"id" "100477"
+"id" "100473"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 31 0"
@@ -328667,7 +328607,7 @@ entity
 }
 entity
 {
-"id" "100478"
+"id" "100474"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 302 0"
@@ -328682,7 +328622,7 @@ entity
 }
 entity
 {
-"id" "100479"
+"id" "100475"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 154 0"
@@ -328697,7 +328637,7 @@ entity
 }
 entity
 {
-"id" "100480"
+"id" "100476"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 269 0"
@@ -328712,7 +328652,7 @@ entity
 }
 entity
 {
-"id" "100481"
+"id" "100477"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 293 0"
@@ -328727,7 +328667,7 @@ entity
 }
 entity
 {
-"id" "100482"
+"id" "100478"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 292 0"
@@ -328742,7 +328682,7 @@ entity
 }
 entity
 {
-"id" "100483"
+"id" "100479"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 64 0"
@@ -328757,7 +328697,7 @@ entity
 }
 entity
 {
-"id" "100484"
+"id" "100480"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 225 0"
@@ -328772,7 +328712,7 @@ entity
 }
 entity
 {
-"id" "100485"
+"id" "100481"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 243 0"
@@ -328787,7 +328727,7 @@ entity
 }
 entity
 {
-"id" "100486"
+"id" "100482"
 "classname" "prop_static"
 "model" "models/props/de_inferno/tree_small.mdl"
 "angles" "0 220 0"
@@ -328802,7 +328742,7 @@ entity
 }
 entity
 {
-"id" "100487"
+"id" "100483"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 166 0"
@@ -328817,7 +328757,7 @@ entity
 }
 entity
 {
-"id" "100488"
+"id" "100484"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 255 0"
@@ -328832,7 +328772,7 @@ entity
 }
 entity
 {
-"id" "100489"
+"id" "100485"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 281 0"
@@ -328847,7 +328787,7 @@ entity
 }
 entity
 {
-"id" "100490"
+"id" "100486"
 "classname" "prop_static"
 "model" "models/props/de_inferno/tree_small.mdl"
 "angles" "0 12 0"
@@ -328862,7 +328802,7 @@ entity
 }
 entity
 {
-"id" "100491"
+"id" "100487"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 151 0"
@@ -328877,7 +328817,7 @@ entity
 }
 entity
 {
-"id" "100492"
+"id" "100488"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 112 0"
@@ -328892,7 +328832,7 @@ entity
 }
 entity
 {
-"id" "100493"
+"id" "100489"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 93 0"
@@ -328907,7 +328847,7 @@ entity
 }
 entity
 {
-"id" "100494"
+"id" "100490"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_springers_01a.mdl"
 "angles" "0 119 0"
@@ -328922,7 +328862,7 @@ entity
 }
 entity
 {
-"id" "100495"
+"id" "100491"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 308 0"
@@ -328937,7 +328877,7 @@ entity
 }
 entity
 {
-"id" "100496"
+"id" "100492"
 "classname" "prop_static"
 "model" "models/props/de_inferno/tree_small.mdl"
 "angles" "0 18 0"
@@ -328952,7 +328892,7 @@ entity
 }
 entity
 {
-"id" "100497"
+"id" "100493"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 100 0"
@@ -328967,7 +328907,7 @@ entity
 }
 entity
 {
-"id" "100498"
+"id" "100494"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 101 0"
@@ -328982,7 +328922,7 @@ entity
 }
 entity
 {
-"id" "100499"
+"id" "100495"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 216 0"
@@ -328997,7 +328937,7 @@ entity
 }
 entity
 {
-"id" "100500"
+"id" "100496"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 354 0"
@@ -329012,7 +328952,7 @@ entity
 }
 entity
 {
-"id" "100501"
+"id" "100497"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 32 0"
@@ -329027,7 +328967,7 @@ entity
 }
 entity
 {
-"id" "100502"
+"id" "100498"
 "classname" "prop_static"
 "model" "models/props/de_inferno/tree_small.mdl"
 "angles" "0 164 0"
@@ -329042,7 +328982,7 @@ entity
 }
 entity
 {
-"id" "100503"
+"id" "100499"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 356 0"
@@ -329057,7 +328997,7 @@ entity
 }
 entity
 {
-"id" "100504"
+"id" "100500"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_springers_01a.mdl"
 "angles" "0 282 0"
@@ -329072,7 +329012,7 @@ entity
 }
 entity
 {
-"id" "100505"
+"id" "100501"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 190 0"
@@ -329087,7 +329027,7 @@ entity
 }
 entity
 {
-"id" "100506"
+"id" "100502"
 "classname" "prop_static"
 "model" "models/props/de_inferno/tree_small.mdl"
 "angles" "0 342 0"
@@ -329102,7 +329042,7 @@ entity
 }
 entity
 {
-"id" "100507"
+"id" "100503"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 337 0"
@@ -329117,7 +329057,7 @@ entity
 }
 entity
 {
-"id" "100508"
+"id" "100504"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 332 0"
@@ -329132,7 +329072,7 @@ entity
 }
 entity
 {
-"id" "100509"
+"id" "100505"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 45 0"
@@ -329147,7 +329087,7 @@ entity
 }
 entity
 {
-"id" "100510"
+"id" "100506"
 "classname" "prop_static"
 "model" "models/props/de_inferno/tree_small.mdl"
 "angles" "0 57 0"
@@ -329162,7 +329102,7 @@ entity
 }
 entity
 {
-"id" "100511"
+"id" "100507"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 127 0"
@@ -329177,7 +329117,7 @@ entity
 }
 entity
 {
-"id" "100512"
+"id" "100508"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 138 0"
@@ -329192,7 +329132,7 @@ entity
 }
 entity
 {
-"id" "100513"
+"id" "100509"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 276 0"
@@ -329207,7 +329147,7 @@ entity
 }
 entity
 {
-"id" "100514"
+"id" "100510"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 192 0"
@@ -329222,7 +329162,7 @@ entity
 }
 entity
 {
-"id" "100515"
+"id" "100511"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 301 0"
@@ -329237,7 +329177,7 @@ entity
 }
 entity
 {
-"id" "100516"
+"id" "100512"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 20 0"
@@ -329252,7 +329192,7 @@ entity
 }
 entity
 {
-"id" "100517"
+"id" "100513"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 54 0"
@@ -329267,7 +329207,7 @@ entity
 }
 entity
 {
-"id" "100518"
+"id" "100514"
 "classname" "prop_static"
 "model" "models/props/de_inferno/tree_small.mdl"
 "angles" "0 100 0"
@@ -329282,7 +329222,7 @@ entity
 }
 entity
 {
-"id" "100519"
+"id" "100515"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 296 0"
@@ -329297,7 +329237,7 @@ entity
 }
 entity
 {
-"id" "100520"
+"id" "100516"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 280 0"
@@ -329312,7 +329252,7 @@ entity
 }
 entity
 {
-"id" "100521"
+"id" "100517"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 280 0"
@@ -329327,7 +329267,7 @@ entity
 }
 entity
 {
-"id" "100522"
+"id" "100518"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 231 0"
@@ -329342,7 +329282,7 @@ entity
 }
 entity
 {
-"id" "100523"
+"id" "100519"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 116 0"
@@ -329357,7 +329297,7 @@ entity
 }
 entity
 {
-"id" "100524"
+"id" "100520"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 156 0"
@@ -329372,7 +329312,7 @@ entity
 }
 entity
 {
-"id" "100525"
+"id" "100521"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 157 0"
@@ -329387,7 +329327,7 @@ entity
 }
 entity
 {
-"id" "100526"
+"id" "100522"
 "classname" "prop_static"
 "model" "models/props/de_inferno/tree_small.mdl"
 "angles" "0 46 0"
@@ -329402,7 +329342,7 @@ entity
 }
 entity
 {
-"id" "100527"
+"id" "100523"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 38 0"
@@ -329417,7 +329357,7 @@ entity
 }
 entity
 {
-"id" "100528"
+"id" "100524"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 275 0"
@@ -329432,7 +329372,7 @@ entity
 }
 entity
 {
-"id" "100529"
+"id" "100525"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 264 0"
@@ -329447,7 +329387,7 @@ entity
 }
 entity
 {
-"id" "100530"
+"id" "100526"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 283 0"
@@ -329462,7 +329402,7 @@ entity
 }
 entity
 {
-"id" "100531"
+"id" "100527"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 305 0"
@@ -329477,7 +329417,7 @@ entity
 }
 entity
 {
-"id" "100532"
+"id" "100528"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 325 0"
@@ -329492,7 +329432,7 @@ entity
 }
 entity
 {
-"id" "100533"
+"id" "100529"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 347 0"
@@ -329507,7 +329447,7 @@ entity
 }
 entity
 {
-"id" "100534"
+"id" "100530"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 35 0"
@@ -329522,7 +329462,7 @@ entity
 }
 entity
 {
-"id" "100535"
+"id" "100531"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 30 0"
@@ -329537,7 +329477,7 @@ entity
 }
 entity
 {
-"id" "100536"
+"id" "100532"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 128 0"
@@ -329552,7 +329492,7 @@ entity
 }
 entity
 {
-"id" "100537"
+"id" "100533"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 67 0"
@@ -329567,7 +329507,7 @@ entity
 }
 entity
 {
-"id" "100538"
+"id" "100534"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 224 0"
@@ -329582,7 +329522,7 @@ entity
 }
 entity
 {
-"id" "100539"
+"id" "100535"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 60 0"
@@ -329597,7 +329537,7 @@ entity
 }
 entity
 {
-"id" "100540"
+"id" "100536"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 146 0"
@@ -329612,7 +329552,7 @@ entity
 }
 entity
 {
-"id" "100541"
+"id" "100537"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 7 0"
@@ -329627,7 +329567,7 @@ entity
 }
 entity
 {
-"id" "100542"
+"id" "100538"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_springers_01a.mdl"
 "angles" "0 82 0"
@@ -329642,7 +329582,7 @@ entity
 }
 entity
 {
-"id" "100543"
+"id" "100539"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 114 0"
@@ -329657,7 +329597,7 @@ entity
 }
 entity
 {
-"id" "100544"
+"id" "100540"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 235 0"
@@ -329672,7 +329612,7 @@ entity
 }
 entity
 {
-"id" "100545"
+"id" "100541"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 43 0"
@@ -329687,7 +329627,7 @@ entity
 }
 entity
 {
-"id" "100546"
+"id" "100542"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 282 0"
@@ -329702,7 +329642,7 @@ entity
 }
 entity
 {
-"id" "100547"
+"id" "100543"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 234 0"
@@ -329717,7 +329657,7 @@ entity
 }
 entity
 {
-"id" "100548"
+"id" "100544"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -329797,7 +329737,7 @@ side
 }
 entity
 {
-"id" "100549"
+"id" "100545"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -329877,7 +329817,7 @@ side
 }
 entity
 {
-"id" "100550"
+"id" "100546"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -329957,7 +329897,7 @@ side
 }
 entity
 {
-"id" "100551"
+"id" "100547"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -330037,7 +329977,7 @@ side
 }
 entity
 {
-"id" "100552"
+"id" "100548"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -330117,7 +330057,7 @@ side
 }
 entity
 {
-"id" "100553"
+"id" "100549"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -330197,7 +330137,7 @@ side
 }
 entity
 {
-"id" "100554"
+"id" "100550"
 "classname" "prop_door_rotating"
 "model" "models/props_c17/door01_left.mdl"
 "angles" "0 270 0"
@@ -330218,7 +330158,7 @@ entity
 }
 entity
 {
-"id" "100555"
+"id" "100551"
 "classname" "light"
 "_light" "255 232 204 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -330230,7 +330170,7 @@ entity
 }
 entity
 {
-"id" "100556"
+"id" "100552"
 "classname" "light"
 "_light" "255 232 204 70"
 "_lightHDR" "-1 -1 -1 1"
@@ -330242,7 +330182,7 @@ entity
 }
 entity
 {
-"id" "100557"
+"id" "100553"
 "classname" "light"
 "_light" "255 232 204 40"
 "_lightHDR" "-1 -1 -1 1"
@@ -330254,7 +330194,7 @@ entity
 }
 entity
 {
-"id" "100558"
+"id" "100554"
 "classname" "prop_static"
 "model" "models/props/cs_militia/mailbox01.mdl"
 "angles" "0 270 0"
@@ -330269,7 +330209,7 @@ entity
 }
 entity
 {
-"id" "100559"
+"id" "100555"
 "classname" "prop_static"
 "model" "models/props_foliage/bush2.mdl"
 "angles" "0 283 0"
@@ -330284,7 +330224,7 @@ entity
 }
 entity
 {
-"id" "100560"
+"id" "100556"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 343 0"
@@ -330299,7 +330239,7 @@ entity
 }
 entity
 {
-"id" "100561"
+"id" "100557"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 268 0"
@@ -330314,7 +330254,7 @@ entity
 }
 entity
 {
-"id" "100562"
+"id" "100558"
 "classname" "prop_static"
 "model" "models/props_foliage/bush2.mdl"
 "angles" "0 32 0"
@@ -330329,7 +330269,7 @@ entity
 }
 entity
 {
-"id" "100563"
+"id" "100559"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 38 0"
@@ -330344,7 +330284,7 @@ entity
 }
 entity
 {
-"id" "100564"
+"id" "100560"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 185 0"
@@ -330359,7 +330299,7 @@ entity
 }
 entity
 {
-"id" "100565"
+"id" "100561"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -330439,7 +330379,7 @@ side
 }
 entity
 {
-"id" "100566"
+"id" "100562"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -330519,7 +330459,7 @@ side
 }
 entity
 {
-"id" "100567"
+"id" "100563"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -330599,7 +330539,7 @@ side
 }
 entity
 {
-"id" "100568"
+"id" "100564"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -330679,7 +330619,7 @@ side
 }
 entity
 {
-"id" "100569"
+"id" "100565"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -330759,7 +330699,7 @@ side
 }
 entity
 {
-"id" "100570"
+"id" "100566"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -330839,7 +330779,7 @@ side
 }
 entity
 {
-"id" "100571"
+"id" "100567"
 "classname" "prop_door_rotating"
 "model" "models/props_c17/door01_left.mdl"
 "angles" "0 270 0"
@@ -330860,7 +330800,7 @@ entity
 }
 entity
 {
-"id" "100572"
+"id" "100568"
 "classname" "light"
 "_light" "255 232 204 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -330872,7 +330812,7 @@ entity
 }
 entity
 {
-"id" "100573"
+"id" "100569"
 "classname" "light"
 "_light" "255 232 204 70"
 "_lightHDR" "-1 -1 -1 1"
@@ -330884,7 +330824,7 @@ entity
 }
 entity
 {
-"id" "100574"
+"id" "100570"
 "classname" "light"
 "_light" "255 232 204 40"
 "_lightHDR" "-1 -1 -1 1"
@@ -330896,7 +330836,7 @@ entity
 }
 entity
 {
-"id" "100575"
+"id" "100571"
 "classname" "prop_static"
 "model" "models/props/cs_militia/mailbox01.mdl"
 "angles" "0 270 0"
@@ -330911,7 +330851,7 @@ entity
 }
 entity
 {
-"id" "100576"
+"id" "100572"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 251 0"
@@ -330926,7 +330866,7 @@ entity
 }
 entity
 {
-"id" "100577"
+"id" "100573"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 217 0"
@@ -330941,7 +330881,7 @@ entity
 }
 entity
 {
-"id" "100578"
+"id" "100574"
 "classname" "prop_static"
 "model" "models/props_foliage/bush2.mdl"
 "angles" "0 222 0"
@@ -330956,7 +330896,7 @@ entity
 }
 entity
 {
-"id" "100579"
+"id" "100575"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 112 0"
@@ -330971,7 +330911,7 @@ entity
 }
 entity
 {
-"id" "100580"
+"id" "100576"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 52 0"
@@ -330986,7 +330926,7 @@ entity
 }
 entity
 {
-"id" "100581"
+"id" "100577"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 49 0"
@@ -331001,7 +330941,7 @@ entity
 }
 entity
 {
-"id" "100582"
+"id" "100578"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -331081,7 +331021,7 @@ side
 }
 entity
 {
-"id" "100583"
+"id" "100579"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -331161,7 +331101,7 @@ side
 }
 entity
 {
-"id" "100584"
+"id" "100580"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -331241,7 +331181,7 @@ side
 }
 entity
 {
-"id" "100585"
+"id" "100581"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -331321,7 +331261,7 @@ side
 }
 entity
 {
-"id" "100586"
+"id" "100582"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -331401,7 +331341,7 @@ side
 }
 entity
 {
-"id" "100587"
+"id" "100583"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -331481,7 +331421,7 @@ side
 }
 entity
 {
-"id" "100588"
+"id" "100584"
 "classname" "prop_door_rotating"
 "model" "models/props_c17/door01_left.mdl"
 "angles" "0 270 0"
@@ -331502,7 +331442,7 @@ entity
 }
 entity
 {
-"id" "100589"
+"id" "100585"
 "classname" "light"
 "_light" "255 232 204 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -331514,7 +331454,7 @@ entity
 }
 entity
 {
-"id" "100590"
+"id" "100586"
 "classname" "light"
 "_light" "255 232 204 70"
 "_lightHDR" "-1 -1 -1 1"
@@ -331526,7 +331466,7 @@ entity
 }
 entity
 {
-"id" "100591"
+"id" "100587"
 "classname" "light"
 "_light" "255 232 204 40"
 "_lightHDR" "-1 -1 -1 1"
@@ -331538,7 +331478,7 @@ entity
 }
 entity
 {
-"id" "100592"
+"id" "100588"
 "classname" "prop_static"
 "model" "models/props/cs_militia/mailbox01.mdl"
 "angles" "0 270 0"
@@ -331553,7 +331493,7 @@ entity
 }
 entity
 {
-"id" "100593"
+"id" "100589"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 18 0"
@@ -331568,7 +331508,7 @@ entity
 }
 entity
 {
-"id" "100594"
+"id" "100590"
 "classname" "prop_static"
 "model" "models/props_foliage/bush2.mdl"
 "angles" "0 3 0"
@@ -331583,7 +331523,7 @@ entity
 }
 entity
 {
-"id" "100595"
+"id" "100591"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 195 0"
@@ -331598,7 +331538,7 @@ entity
 }
 entity
 {
-"id" "100596"
+"id" "100592"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 3 0"
@@ -331613,7 +331553,7 @@ entity
 }
 entity
 {
-"id" "100597"
+"id" "100593"
 "classname" "prop_static"
 "model" "models/props_foliage/bush2.mdl"
 "angles" "0 133 0"
@@ -331628,7 +331568,7 @@ entity
 }
 entity
 {
-"id" "100598"
+"id" "100594"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 172 0"
@@ -331643,7 +331583,7 @@ entity
 }
 entity
 {
-"id" "100599"
+"id" "100595"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -331723,7 +331663,7 @@ side
 }
 entity
 {
-"id" "100600"
+"id" "100596"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -331803,7 +331743,7 @@ side
 }
 entity
 {
-"id" "100601"
+"id" "100597"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -331883,7 +331823,7 @@ side
 }
 entity
 {
-"id" "100602"
+"id" "100598"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -331963,7 +331903,7 @@ side
 }
 entity
 {
-"id" "100603"
+"id" "100599"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -332043,7 +331983,7 @@ side
 }
 entity
 {
-"id" "100604"
+"id" "100600"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -332123,7 +332063,7 @@ side
 }
 entity
 {
-"id" "100605"
+"id" "100601"
 "classname" "prop_door_rotating"
 "model" "models/props_c17/door01_left.mdl"
 "angles" "0 270 0"
@@ -332144,7 +332084,7 @@ entity
 }
 entity
 {
-"id" "100606"
+"id" "100602"
 "classname" "light"
 "_light" "255 232 204 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -332156,7 +332096,7 @@ entity
 }
 entity
 {
-"id" "100607"
+"id" "100603"
 "classname" "light"
 "_light" "255 232 204 70"
 "_lightHDR" "-1 -1 -1 1"
@@ -332168,7 +332108,7 @@ entity
 }
 entity
 {
-"id" "100608"
+"id" "100604"
 "classname" "light"
 "_light" "255 232 204 40"
 "_lightHDR" "-1 -1 -1 1"
@@ -332180,7 +332120,7 @@ entity
 }
 entity
 {
-"id" "100609"
+"id" "100605"
 "classname" "prop_static"
 "model" "models/props/cs_militia/mailbox01.mdl"
 "angles" "0 270 0"
@@ -332195,7 +332135,7 @@ entity
 }
 entity
 {
-"id" "100610"
+"id" "100606"
 "classname" "prop_static"
 "model" "models/props_foliage/bush2.mdl"
 "angles" "0 2 0"
@@ -332210,7 +332150,7 @@ entity
 }
 entity
 {
-"id" "100611"
+"id" "100607"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 97 0"
@@ -332225,7 +332165,7 @@ entity
 }
 entity
 {
-"id" "100612"
+"id" "100608"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 311 0"
@@ -332240,7 +332180,7 @@ entity
 }
 entity
 {
-"id" "100613"
+"id" "100609"
 "classname" "prop_static"
 "model" "models/props_foliage/bush2.mdl"
 "angles" "0 38 0"
@@ -332255,7 +332195,7 @@ entity
 }
 entity
 {
-"id" "100614"
+"id" "100610"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 224 0"
@@ -332270,7 +332210,7 @@ entity
 }
 entity
 {
-"id" "100615"
+"id" "100611"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 271 0"
@@ -332285,7 +332225,7 @@ entity
 }
 entity
 {
-"id" "100616"
+"id" "100612"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -332365,7 +332305,7 @@ side
 }
 entity
 {
-"id" "100617"
+"id" "100613"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -332445,7 +332385,7 @@ side
 }
 entity
 {
-"id" "100618"
+"id" "100614"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -332525,7 +332465,7 @@ side
 }
 entity
 {
-"id" "100619"
+"id" "100615"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -332605,7 +332545,7 @@ side
 }
 entity
 {
-"id" "100620"
+"id" "100616"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -332685,7 +332625,7 @@ side
 }
 entity
 {
-"id" "100621"
+"id" "100617"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -332765,7 +332705,7 @@ side
 }
 entity
 {
-"id" "100622"
+"id" "100618"
 "classname" "prop_door_rotating"
 "model" "models/props_c17/door01_left.mdl"
 "angles" "0 270 0"
@@ -332786,7 +332726,7 @@ entity
 }
 entity
 {
-"id" "100623"
+"id" "100619"
 "classname" "light"
 "_light" "255 232 204 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -332798,7 +332738,7 @@ entity
 }
 entity
 {
-"id" "100624"
+"id" "100620"
 "classname" "light"
 "_light" "255 232 204 70"
 "_lightHDR" "-1 -1 -1 1"
@@ -332810,7 +332750,7 @@ entity
 }
 entity
 {
-"id" "100625"
+"id" "100621"
 "classname" "light"
 "_light" "255 232 204 40"
 "_lightHDR" "-1 -1 -1 1"
@@ -332822,7 +332762,7 @@ entity
 }
 entity
 {
-"id" "100626"
+"id" "100622"
 "classname" "prop_static"
 "model" "models/props/cs_militia/mailbox01.mdl"
 "angles" "0 90 0"
@@ -332837,7 +332777,7 @@ entity
 }
 entity
 {
-"id" "100627"
+"id" "100623"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 128 0"
@@ -332852,7 +332792,7 @@ entity
 }
 entity
 {
-"id" "100628"
+"id" "100624"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 139 0"
@@ -332867,7 +332807,7 @@ entity
 }
 entity
 {
-"id" "100629"
+"id" "100625"
 "classname" "prop_static"
 "model" "models/props_foliage/bush2.mdl"
 "angles" "0 326 0"
@@ -332882,7 +332822,7 @@ entity
 }
 entity
 {
-"id" "100630"
+"id" "100626"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 317 0"
@@ -332897,7 +332837,7 @@ entity
 }
 entity
 {
-"id" "100631"
+"id" "100627"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 34 0"
@@ -332912,7 +332852,7 @@ entity
 }
 entity
 {
-"id" "100632"
+"id" "100628"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 336 0"
@@ -332927,7 +332867,7 @@ entity
 }
 entity
 {
-"id" "100633"
+"id" "100629"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -333007,7 +332947,7 @@ side
 }
 entity
 {
-"id" "100634"
+"id" "100630"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -333087,7 +333027,7 @@ side
 }
 entity
 {
-"id" "100635"
+"id" "100631"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -333167,7 +333107,7 @@ side
 }
 entity
 {
-"id" "100636"
+"id" "100632"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -333247,7 +333187,7 @@ side
 }
 entity
 {
-"id" "100637"
+"id" "100633"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -333327,7 +333267,7 @@ side
 }
 entity
 {
-"id" "100638"
+"id" "100634"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -333407,7 +333347,7 @@ side
 }
 entity
 {
-"id" "100639"
+"id" "100635"
 "classname" "prop_door_rotating"
 "model" "models/props_c17/door01_left.mdl"
 "angles" "0 270 0"
@@ -333428,7 +333368,7 @@ entity
 }
 entity
 {
-"id" "100640"
+"id" "100636"
 "classname" "light"
 "_light" "255 232 204 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -333440,7 +333380,7 @@ entity
 }
 entity
 {
-"id" "100641"
+"id" "100637"
 "classname" "light"
 "_light" "255 232 204 70"
 "_lightHDR" "-1 -1 -1 1"
@@ -333452,7 +333392,7 @@ entity
 }
 entity
 {
-"id" "100642"
+"id" "100638"
 "classname" "light"
 "_light" "255 232 204 40"
 "_lightHDR" "-1 -1 -1 1"
@@ -333464,7 +333404,7 @@ entity
 }
 entity
 {
-"id" "100643"
+"id" "100639"
 "classname" "prop_static"
 "model" "models/props/cs_militia/mailbox01.mdl"
 "angles" "0 90 0"
@@ -333479,7 +333419,7 @@ entity
 }
 entity
 {
-"id" "100644"
+"id" "100640"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 180 0"
@@ -333494,7 +333434,7 @@ entity
 }
 entity
 {
-"id" "100645"
+"id" "100641"
 "classname" "prop_static"
 "model" "models/props_foliage/bush2.mdl"
 "angles" "0 300 0"
@@ -333509,7 +333449,7 @@ entity
 }
 entity
 {
-"id" "100646"
+"id" "100642"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 79 0"
@@ -333524,7 +333464,7 @@ entity
 }
 entity
 {
-"id" "100647"
+"id" "100643"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 294 0"
@@ -333539,7 +333479,7 @@ entity
 }
 entity
 {
-"id" "100648"
+"id" "100644"
 "classname" "prop_static"
 "model" "models/props_foliage/bush2.mdl"
 "angles" "0 118 0"
@@ -333554,7 +333494,7 @@ entity
 }
 entity
 {
-"id" "100649"
+"id" "100645"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 244 0"
@@ -333569,7 +333509,7 @@ entity
 }
 entity
 {
-"id" "100650"
+"id" "100646"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -333649,7 +333589,7 @@ side
 }
 entity
 {
-"id" "100651"
+"id" "100647"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -333729,7 +333669,7 @@ side
 }
 entity
 {
-"id" "100652"
+"id" "100648"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -333809,7 +333749,7 @@ side
 }
 entity
 {
-"id" "100653"
+"id" "100649"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -333889,7 +333829,7 @@ side
 }
 entity
 {
-"id" "100654"
+"id" "100650"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -333969,7 +333909,7 @@ side
 }
 entity
 {
-"id" "100655"
+"id" "100651"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -334049,7 +333989,7 @@ side
 }
 entity
 {
-"id" "100656"
+"id" "100652"
 "classname" "prop_door_rotating"
 "model" "models/props_c17/door01_left.mdl"
 "angles" "0 270 0"
@@ -334070,7 +334010,7 @@ entity
 }
 entity
 {
-"id" "100657"
+"id" "100653"
 "classname" "light"
 "_light" "255 232 204 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -334082,7 +334022,7 @@ entity
 }
 entity
 {
-"id" "100658"
+"id" "100654"
 "classname" "light"
 "_light" "255 232 204 70"
 "_lightHDR" "-1 -1 -1 1"
@@ -334094,7 +334034,7 @@ entity
 }
 entity
 {
-"id" "100659"
+"id" "100655"
 "classname" "light"
 "_light" "255 232 204 40"
 "_lightHDR" "-1 -1 -1 1"
@@ -334106,7 +334046,7 @@ entity
 }
 entity
 {
-"id" "100660"
+"id" "100656"
 "classname" "prop_static"
 "model" "models/props/cs_militia/mailbox01.mdl"
 "angles" "0 90 0"
@@ -334121,7 +334061,7 @@ entity
 }
 entity
 {
-"id" "100661"
+"id" "100657"
 "classname" "prop_static"
 "model" "models/props_foliage/bush2.mdl"
 "angles" "0 78 0"
@@ -334136,7 +334076,7 @@ entity
 }
 entity
 {
-"id" "100662"
+"id" "100658"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 93 0"
@@ -334151,7 +334091,7 @@ entity
 }
 entity
 {
-"id" "100663"
+"id" "100659"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 315 0"
@@ -334166,7 +334106,7 @@ entity
 }
 entity
 {
-"id" "100664"
+"id" "100660"
 "classname" "prop_static"
 "model" "models/props_foliage/bush2.mdl"
 "angles" "0 61 0"
@@ -334181,7 +334121,7 @@ entity
 }
 entity
 {
-"id" "100665"
+"id" "100661"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 31 0"
@@ -334196,7 +334136,7 @@ entity
 }
 entity
 {
-"id" "100666"
+"id" "100662"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 77 0"
@@ -334211,7 +334151,7 @@ entity
 }
 entity
 {
-"id" "100667"
+"id" "100663"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -334291,7 +334231,7 @@ side
 }
 entity
 {
-"id" "100668"
+"id" "100664"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -334371,7 +334311,7 @@ side
 }
 entity
 {
-"id" "100669"
+"id" "100665"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -334451,7 +334391,7 @@ side
 }
 entity
 {
-"id" "100670"
+"id" "100666"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -334531,7 +334471,7 @@ side
 }
 entity
 {
-"id" "100671"
+"id" "100667"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -334611,7 +334551,7 @@ side
 }
 entity
 {
-"id" "100672"
+"id" "100668"
 "classname" "func_brush"
 "Solidity" "0"
 "disableshadows" "1"
@@ -334691,7 +334631,7 @@ side
 }
 entity
 {
-"id" "100673"
+"id" "100669"
 "classname" "prop_door_rotating"
 "model" "models/props_c17/door01_left.mdl"
 "angles" "0 270 0"
@@ -334712,7 +334652,7 @@ entity
 }
 entity
 {
-"id" "100674"
+"id" "100670"
 "classname" "light"
 "_light" "255 232 204 90"
 "_lightHDR" "-1 -1 -1 1"
@@ -334724,7 +334664,7 @@ entity
 }
 entity
 {
-"id" "100675"
+"id" "100671"
 "classname" "light"
 "_light" "255 232 204 70"
 "_lightHDR" "-1 -1 -1 1"
@@ -334736,7 +334676,7 @@ entity
 }
 entity
 {
-"id" "100676"
+"id" "100672"
 "classname" "light"
 "_light" "255 232 204 40"
 "_lightHDR" "-1 -1 -1 1"
@@ -334748,7 +334688,7 @@ entity
 }
 entity
 {
-"id" "100677"
+"id" "100673"
 "classname" "prop_static"
 "model" "models/props/cs_militia/mailbox01.mdl"
 "angles" "0 90 0"
@@ -334763,7 +334703,7 @@ entity
 }
 entity
 {
-"id" "100678"
+"id" "100674"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 185 0"
@@ -334778,7 +334718,7 @@ entity
 }
 entity
 {
-"id" "100679"
+"id" "100675"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 234 0"
@@ -334793,7 +334733,7 @@ entity
 }
 entity
 {
-"id" "100680"
+"id" "100676"
 "classname" "prop_static"
 "model" "models/props_foliage/bush2.mdl"
 "angles" "0 332 0"
@@ -334808,7 +334748,7 @@ entity
 }
 entity
 {
-"id" "100681"
+"id" "100677"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 162 0"
@@ -334823,7 +334763,7 @@ entity
 }
 entity
 {
-"id" "100682"
+"id" "100678"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 10 0"
@@ -334838,7 +334778,7 @@ entity
 }
 entity
 {
-"id" "100683"
+"id" "100679"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 230 0"
@@ -334853,7 +334793,7 @@ entity
 }
 entity
 {
-"id" "100684"
+"id" "100680"
 "classname" "prop_static"
 "model" "models/props/de_inferno/de_inferno_well.mdl"
 "angles" "0 0 0"
@@ -334868,7 +334808,7 @@ entity
 }
 entity
 {
-"id" "100685"
+"id" "100681"
 "classname" "prop_static"
 "model" "models/props/de_inferno/bench_wood.mdl"
 "angles" "0 90 0"
@@ -334883,7 +334823,7 @@ entity
 }
 entity
 {
-"id" "100686"
+"id" "100682"
 "classname" "prop_static"
 "model" "models/props/de_inferno/bench_wood.mdl"
 "angles" "0 90 0"
@@ -334898,7 +334838,7 @@ entity
 }
 entity
 {
-"id" "100687"
+"id" "100683"
 "classname" "prop_static"
 "model" "models/props_c17/utilitypole01a.mdl"
 "angles" "0 90 0"
@@ -334913,7 +334853,7 @@ entity
 }
 entity
 {
-"id" "100688"
+"id" "100684"
 "classname" "light"
 "_light" "255 206 140 110"
 "_lightHDR" "-1 -1 -1 1"
@@ -334925,7 +334865,7 @@ entity
 }
 entity
 {
-"id" "100689"
+"id" "100685"
 "classname" "prop_static"
 "model" "models/props_c17/utilitypole01a.mdl"
 "angles" "0 90 0"
@@ -334940,7 +334880,7 @@ entity
 }
 entity
 {
-"id" "100690"
+"id" "100686"
 "classname" "light"
 "_light" "255 206 140 110"
 "_lightHDR" "-1 -1 -1 1"
@@ -334952,7 +334892,7 @@ entity
 }
 entity
 {
-"id" "100691"
+"id" "100687"
 "classname" "prop_static"
 "model" "models/props_c17/utilitypole01a.mdl"
 "angles" "0 90 0"
@@ -334967,7 +334907,7 @@ entity
 }
 entity
 {
-"id" "100692"
+"id" "100688"
 "classname" "light"
 "_light" "255 206 140 110"
 "_lightHDR" "-1 -1 -1 1"
@@ -334979,7 +334919,7 @@ entity
 }
 entity
 {
-"id" "100693"
+"id" "100689"
 "classname" "prop_static"
 "model" "models/props_c17/utilitypole01a.mdl"
 "angles" "0 90 0"
@@ -334994,7 +334934,7 @@ entity
 }
 entity
 {
-"id" "100694"
+"id" "100690"
 "classname" "light"
 "_light" "255 206 140 110"
 "_lightHDR" "-1 -1 -1 1"
@@ -335006,7 +334946,7 @@ entity
 }
 entity
 {
-"id" "100695"
+"id" "100691"
 "classname" "prop_static"
 "model" "models/props_c17/utilitypole01a.mdl"
 "angles" "0 90 0"
@@ -335021,7 +334961,7 @@ entity
 }
 entity
 {
-"id" "100696"
+"id" "100692"
 "classname" "light"
 "_light" "255 206 140 110"
 "_lightHDR" "-1 -1 -1 1"
@@ -335033,7 +334973,7 @@ entity
 }
 entity
 {
-"id" "100697"
+"id" "100693"
 "classname" "prop_static"
 "model" "models/props_c17/utilitypole01a.mdl"
 "angles" "0 90 0"
@@ -335048,7 +334988,7 @@ entity
 }
 entity
 {
-"id" "100698"
+"id" "100694"
 "classname" "light"
 "_light" "255 206 140 110"
 "_lightHDR" "-1 -1 -1 1"
@@ -335060,7 +335000,7 @@ entity
 }
 entity
 {
-"id" "100699"
+"id" "100695"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 50 0"
@@ -335075,7 +335015,7 @@ entity
 }
 entity
 {
-"id" "100700"
+"id" "100696"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 22 0"
@@ -335090,7 +335030,7 @@ entity
 }
 entity
 {
-"id" "100701"
+"id" "100697"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 28 0"
@@ -335105,7 +335045,7 @@ entity
 }
 entity
 {
-"id" "100702"
+"id" "100698"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 269 0"
@@ -335120,7 +335060,7 @@ entity
 }
 entity
 {
-"id" "100703"
+"id" "100699"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 85 0"
@@ -335135,7 +335075,7 @@ entity
 }
 entity
 {
-"id" "100704"
+"id" "100700"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 318 0"
@@ -335150,7 +335090,7 @@ entity
 }
 entity
 {
-"id" "100705"
+"id" "100701"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine06.mdl"
 "angles" "0 180 0"
@@ -335165,7 +335105,7 @@ entity
 }
 entity
 {
-"id" "100706"
+"id" "100702"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 104 0"
@@ -335180,7 +335120,7 @@ entity
 }
 entity
 {
-"id" "100707"
+"id" "100703"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 227 0"
@@ -335195,7 +335135,7 @@ entity
 }
 entity
 {
-"id" "100708"
+"id" "100704"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 309 0"
@@ -335210,7 +335150,7 @@ entity
 }
 entity
 {
-"id" "100709"
+"id" "100705"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine06.mdl"
 "angles" "0 195 0"
@@ -335225,7 +335165,7 @@ entity
 }
 entity
 {
-"id" "100710"
+"id" "100706"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 220 0"
@@ -335240,7 +335180,7 @@ entity
 }
 entity
 {
-"id" "100711"
+"id" "100707"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 201 0"
@@ -335255,7 +335195,7 @@ entity
 }
 entity
 {
-"id" "100712"
+"id" "100708"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 41 0"
@@ -335270,7 +335210,7 @@ entity
 }
 entity
 {
-"id" "100713"
+"id" "100709"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 328 0"
@@ -335285,7 +335225,7 @@ entity
 }
 entity
 {
-"id" "100714"
+"id" "100710"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine04.mdl"
 "angles" "0 234 0"
@@ -335300,7 +335240,7 @@ entity
 }
 entity
 {
-"id" "100715"
+"id" "100711"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine06.mdl"
 "angles" "0 192 0"
@@ -335315,7 +335255,7 @@ entity
 }
 entity
 {
-"id" "100716"
+"id" "100712"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 80 0"
@@ -335330,7 +335270,7 @@ entity
 }
 entity
 {
-"id" "100717"
+"id" "100713"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 335 0"
@@ -335345,7 +335285,7 @@ entity
 }
 entity
 {
-"id" "100718"
+"id" "100714"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 149 0"
@@ -335360,7 +335300,7 @@ entity
 }
 entity
 {
-"id" "100719"
+"id" "100715"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 318 0"
@@ -335375,7 +335315,7 @@ entity
 }
 entity
 {
-"id" "100720"
+"id" "100716"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 113 0"
@@ -335390,7 +335330,7 @@ entity
 }
 entity
 {
-"id" "100721"
+"id" "100717"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 305 0"
@@ -335405,7 +335345,7 @@ entity
 }
 entity
 {
-"id" "100722"
+"id" "100718"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 21 0"
@@ -335420,7 +335360,7 @@ entity
 }
 entity
 {
-"id" "100723"
+"id" "100719"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 320 0"
@@ -335435,7 +335375,7 @@ entity
 }
 entity
 {
-"id" "100724"
+"id" "100720"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine04.mdl"
 "angles" "0 78 0"
@@ -335450,7 +335390,7 @@ entity
 }
 entity
 {
-"id" "100725"
+"id" "100721"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 223 0"
@@ -335465,7 +335405,7 @@ entity
 }
 entity
 {
-"id" "100726"
+"id" "100722"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine04.mdl"
 "angles" "0 195 0"
@@ -335480,7 +335420,7 @@ entity
 }
 entity
 {
-"id" "100727"
+"id" "100723"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 235 0"
@@ -335495,7 +335435,7 @@ entity
 }
 entity
 {
-"id" "100728"
+"id" "100724"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine04.mdl"
 "angles" "0 133 0"
@@ -335510,7 +335450,7 @@ entity
 }
 entity
 {
-"id" "100729"
+"id" "100725"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine04.mdl"
 "angles" "0 283 0"
@@ -335525,7 +335465,7 @@ entity
 }
 entity
 {
-"id" "100730"
+"id" "100726"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 181 0"
@@ -335540,7 +335480,7 @@ entity
 }
 entity
 {
-"id" "100731"
+"id" "100727"
 "classname" "prop_static"
 "model" "models/props_foliage/ferns02.mdl"
 "angles" "0 339 0"
@@ -335555,7 +335495,7 @@ entity
 }
 entity
 {
-"id" "100732"
+"id" "100728"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine04.mdl"
 "angles" "0 225 0"
@@ -335570,7 +335510,7 @@ entity
 }
 entity
 {
-"id" "100733"
+"id" "100729"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine06.mdl"
 "angles" "0 257 0"
@@ -335585,7 +335525,7 @@ entity
 }
 entity
 {
-"id" "100734"
+"id" "100730"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 209 0"
@@ -335600,7 +335540,7 @@ entity
 }
 entity
 {
-"id" "100735"
+"id" "100731"
 "classname" "prop_static"
 "model" "models/props_foliage/ferns02.mdl"
 "angles" "0 77 0"
@@ -335615,7 +335555,7 @@ entity
 }
 entity
 {
-"id" "100736"
+"id" "100732"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine06.mdl"
 "angles" "0 102 0"
@@ -335630,7 +335570,7 @@ entity
 }
 entity
 {
-"id" "100737"
+"id" "100733"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 18 0"
@@ -335645,7 +335585,7 @@ entity
 }
 entity
 {
-"id" "100738"
+"id" "100734"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 293 0"
@@ -335660,7 +335600,7 @@ entity
 }
 entity
 {
-"id" "100739"
+"id" "100735"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 342 0"
@@ -335675,7 +335615,7 @@ entity
 }
 entity
 {
-"id" "100740"
+"id" "100736"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 67 0"
@@ -335690,7 +335630,7 @@ entity
 }
 entity
 {
-"id" "100741"
+"id" "100737"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 228 0"
@@ -335705,7 +335645,7 @@ entity
 }
 entity
 {
-"id" "100742"
+"id" "100738"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 60 0"
@@ -335720,7 +335660,7 @@ entity
 }
 entity
 {
-"id" "100743"
+"id" "100739"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 169 0"
@@ -335735,7 +335675,7 @@ entity
 }
 entity
 {
-"id" "100744"
+"id" "100740"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine06.mdl"
 "angles" "0 335 0"
@@ -335750,7 +335690,7 @@ entity
 }
 entity
 {
-"id" "100745"
+"id" "100741"
 "classname" "prop_static"
 "model" "models/props_foliage/ferns02.mdl"
 "angles" "0 240 0"
@@ -335765,7 +335705,7 @@ entity
 }
 entity
 {
-"id" "100746"
+"id" "100742"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 244 0"
@@ -335780,7 +335720,7 @@ entity
 }
 entity
 {
-"id" "100747"
+"id" "100743"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 129 0"
@@ -335795,7 +335735,7 @@ entity
 }
 entity
 {
-"id" "100748"
+"id" "100744"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 171 0"
@@ -335810,7 +335750,7 @@ entity
 }
 entity
 {
-"id" "100749"
+"id" "100745"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine04.mdl"
 "angles" "0 20 0"
@@ -335825,7 +335765,7 @@ entity
 }
 entity
 {
-"id" "100750"
+"id" "100746"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 158 0"
@@ -335840,7 +335780,7 @@ entity
 }
 entity
 {
-"id" "100751"
+"id" "100747"
 "classname" "prop_static"
 "model" "models/props_foliage/bush2.mdl"
 "angles" "0 245 0"
@@ -335855,7 +335795,7 @@ entity
 }
 entity
 {
-"id" "100752"
+"id" "100748"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 38 0"
@@ -335870,7 +335810,7 @@ entity
 }
 entity
 {
-"id" "100753"
+"id" "100749"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 49 0"
@@ -335885,7 +335825,7 @@ entity
 }
 entity
 {
-"id" "100754"
+"id" "100750"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 262 0"
@@ -335900,7 +335840,7 @@ entity
 }
 entity
 {
-"id" "100755"
+"id" "100751"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine06.mdl"
 "angles" "0 55 0"
@@ -335915,7 +335855,7 @@ entity
 }
 entity
 {
-"id" "100756"
+"id" "100752"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 269 0"
@@ -335930,7 +335870,7 @@ entity
 }
 entity
 {
-"id" "100757"
+"id" "100753"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 62 0"
@@ -335945,7 +335885,7 @@ entity
 }
 entity
 {
-"id" "100758"
+"id" "100754"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 55 0"
@@ -335960,7 +335900,7 @@ entity
 }
 entity
 {
-"id" "100759"
+"id" "100755"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 94 0"
@@ -335975,7 +335915,7 @@ entity
 }
 entity
 {
-"id" "100760"
+"id" "100756"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 20 0"
@@ -335990,7 +335930,7 @@ entity
 }
 entity
 {
-"id" "100761"
+"id" "100757"
 "classname" "prop_static"
 "model" "models/props_foliage/bush2.mdl"
 "angles" "0 14 0"
@@ -336005,7 +335945,7 @@ entity
 }
 entity
 {
-"id" "100762"
+"id" "100758"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 343 0"
@@ -336020,7 +335960,7 @@ entity
 }
 entity
 {
-"id" "100763"
+"id" "100759"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 82 0"
@@ -336035,7 +335975,7 @@ entity
 }
 entity
 {
-"id" "100764"
+"id" "100760"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 3 0"
@@ -336050,7 +335990,7 @@ entity
 }
 entity
 {
-"id" "100765"
+"id" "100761"
 "classname" "prop_static"
 "model" "models/props_foliage/bush2.mdl"
 "angles" "0 198 0"
@@ -336065,7 +336005,7 @@ entity
 }
 entity
 {
-"id" "100766"
+"id" "100762"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine04.mdl"
 "angles" "0 58 0"
@@ -336080,7 +336020,7 @@ entity
 }
 entity
 {
-"id" "100767"
+"id" "100763"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 45 0"
@@ -336095,7 +336035,7 @@ entity
 }
 entity
 {
-"id" "100768"
+"id" "100764"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 199 0"
@@ -336110,7 +336050,7 @@ entity
 }
 entity
 {
-"id" "100769"
+"id" "100765"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 162 0"
@@ -336125,7 +336065,7 @@ entity
 }
 entity
 {
-"id" "100770"
+"id" "100766"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine06.mdl"
 "angles" "0 194 0"
@@ -336140,7 +336080,7 @@ entity
 }
 entity
 {
-"id" "100771"
+"id" "100767"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 17 0"
@@ -336155,7 +336095,7 @@ entity
 }
 entity
 {
-"id" "100772"
+"id" "100768"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine06.mdl"
 "angles" "0 194 0"
@@ -336170,7 +336110,7 @@ entity
 }
 entity
 {
-"id" "100773"
+"id" "100769"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 327 0"
@@ -336185,7 +336125,7 @@ entity
 }
 entity
 {
-"id" "100774"
+"id" "100770"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 201 0"
@@ -336200,7 +336140,7 @@ entity
 }
 entity
 {
-"id" "100775"
+"id" "100771"
 "classname" "prop_static"
 "model" "models/props_foliage/bush2.mdl"
 "angles" "0 277 0"
@@ -336215,7 +336155,7 @@ entity
 }
 entity
 {
-"id" "100776"
+"id" "100772"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine06.mdl"
 "angles" "0 269 0"
@@ -336230,7 +336170,7 @@ entity
 }
 entity
 {
-"id" "100777"
+"id" "100773"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine04.mdl"
 "angles" "0 357 0"
@@ -336245,7 +336185,7 @@ entity
 }
 entity
 {
-"id" "100778"
+"id" "100774"
 "classname" "prop_static"
 "model" "models/props_foliage/bush2.mdl"
 "angles" "0 108 0"
@@ -336260,7 +336200,7 @@ entity
 }
 entity
 {
-"id" "100779"
+"id" "100775"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 52 0"
@@ -336275,7 +336215,7 @@ entity
 }
 entity
 {
-"id" "100780"
+"id" "100776"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 209 0"
@@ -336290,7 +336230,7 @@ entity
 }
 entity
 {
-"id" "100781"
+"id" "100777"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 45 0"
@@ -336305,7 +336245,7 @@ entity
 }
 entity
 {
-"id" "100782"
+"id" "100778"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine04.mdl"
 "angles" "0 13 0"
@@ -336320,7 +336260,7 @@ entity
 }
 entity
 {
-"id" "100783"
+"id" "100779"
 "classname" "prop_static"
 "model" "models/props_foliage/bush2.mdl"
 "angles" "0 143 0"
@@ -336335,7 +336275,7 @@ entity
 }
 entity
 {
-"id" "100784"
+"id" "100780"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 330 0"
@@ -336350,7 +336290,7 @@ entity
 }
 entity
 {
-"id" "100785"
+"id" "100781"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 212 0"
@@ -336365,7 +336305,7 @@ entity
 }
 entity
 {
-"id" "100786"
+"id" "100782"
 "classname" "prop_static"
 "model" "models/props_foliage/bush2.mdl"
 "angles" "0 298 0"
@@ -336380,7 +336320,7 @@ entity
 }
 entity
 {
-"id" "100787"
+"id" "100783"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine06.mdl"
 "angles" "0 208 0"
@@ -336395,7 +336335,7 @@ entity
 }
 entity
 {
-"id" "100788"
+"id" "100784"
 "classname" "prop_static"
 "model" "models/props_foliage/ferns02.mdl"
 "angles" "0 25 0"
@@ -336410,7 +336350,7 @@ entity
 }
 entity
 {
-"id" "100789"
+"id" "100785"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine04.mdl"
 "angles" "0 230 0"
@@ -336425,7 +336365,7 @@ entity
 }
 entity
 {
-"id" "100790"
+"id" "100786"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine06.mdl"
 "angles" "0 27 0"
@@ -336440,7 +336380,7 @@ entity
 }
 entity
 {
-"id" "100791"
+"id" "100787"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 96 0"
@@ -336455,7 +336395,7 @@ entity
 }
 entity
 {
-"id" "100792"
+"id" "100788"
 "classname" "prop_static"
 "model" "models/props_foliage/ferns02.mdl"
 "angles" "0 340 0"
@@ -336470,7 +336410,7 @@ entity
 }
 entity
 {
-"id" "100793"
+"id" "100789"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine06.mdl"
 "angles" "0 323 0"
@@ -336485,7 +336425,7 @@ entity
 }
 entity
 {
-"id" "100794"
+"id" "100790"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 18 0"
@@ -336500,7 +336440,7 @@ entity
 }
 entity
 {
-"id" "100795"
+"id" "100791"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 251 0"
@@ -336515,7 +336455,7 @@ entity
 }
 entity
 {
-"id" "100796"
+"id" "100792"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 193 0"
@@ -336530,7 +336470,7 @@ entity
 }
 entity
 {
-"id" "100797"
+"id" "100793"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine04.mdl"
 "angles" "0 78 0"
@@ -336545,7 +336485,7 @@ entity
 }
 entity
 {
-"id" "100798"
+"id" "100794"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 135 0"
@@ -336560,7 +336500,7 @@ entity
 }
 entity
 {
-"id" "100799"
+"id" "100795"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine06.mdl"
 "angles" "0 89 0"
@@ -336575,7 +336515,7 @@ entity
 }
 entity
 {
-"id" "100800"
+"id" "100796"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 264 0"
@@ -336590,7 +336530,7 @@ entity
 }
 entity
 {
-"id" "100801"
+"id" "100797"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 231 0"
@@ -336605,7 +336545,7 @@ entity
 }
 entity
 {
-"id" "100802"
+"id" "100798"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 286 0"
@@ -336620,7 +336560,7 @@ entity
 }
 entity
 {
-"id" "100803"
+"id" "100799"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 199 0"
@@ -336635,7 +336575,7 @@ entity
 }
 entity
 {
-"id" "100804"
+"id" "100800"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 292 0"
@@ -336650,7 +336590,7 @@ entity
 }
 entity
 {
-"id" "100805"
+"id" "100801"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 357 0"
@@ -336665,7 +336605,7 @@ entity
 }
 entity
 {
-"id" "100806"
+"id" "100802"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 257 0"
@@ -336680,7 +336620,7 @@ entity
 }
 entity
 {
-"id" "100807"
+"id" "100803"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine04.mdl"
 "angles" "0 292 0"
@@ -336695,7 +336635,7 @@ entity
 }
 entity
 {
-"id" "100808"
+"id" "100804"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 197 0"
@@ -336710,7 +336650,7 @@ entity
 }
 entity
 {
-"id" "100809"
+"id" "100805"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 330 0"
@@ -336725,7 +336665,7 @@ entity
 }
 entity
 {
-"id" "100810"
+"id" "100806"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine06.mdl"
 "angles" "0 222 0"
@@ -336740,7 +336680,7 @@ entity
 }
 entity
 {
-"id" "100811"
+"id" "100807"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine06.mdl"
 "angles" "0 337 0"
@@ -336755,7 +336695,7 @@ entity
 }
 entity
 {
-"id" "100812"
+"id" "100808"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine04.mdl"
 "angles" "0 86 0"
@@ -336770,7 +336710,7 @@ entity
 }
 entity
 {
-"id" "100813"
+"id" "100809"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 19 0"
@@ -336785,7 +336725,7 @@ entity
 }
 entity
 {
-"id" "100814"
+"id" "100810"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 172 0"
@@ -336800,7 +336740,7 @@ entity
 }
 entity
 {
-"id" "100815"
+"id" "100811"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine04.mdl"
 "angles" "0 127 0"
@@ -336815,7 +336755,7 @@ entity
 }
 entity
 {
-"id" "100816"
+"id" "100812"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 332 0"
@@ -336830,7 +336770,7 @@ entity
 }
 entity
 {
-"id" "100817"
+"id" "100813"
 "classname" "prop_static"
 "model" "models/props_foliage/ferns02.mdl"
 "angles" "0 104 0"
@@ -336845,7 +336785,7 @@ entity
 }
 entity
 {
-"id" "100818"
+"id" "100814"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine06.mdl"
 "angles" "0 278 0"
@@ -336860,7 +336800,7 @@ entity
 }
 entity
 {
-"id" "100819"
+"id" "100815"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 41 0"
@@ -336875,7 +336815,7 @@ entity
 }
 entity
 {
-"id" "100820"
+"id" "100816"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 100 0"
@@ -336890,7 +336830,7 @@ entity
 }
 entity
 {
-"id" "100821"
+"id" "100817"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine06.mdl"
 "angles" "0 128 0"
@@ -336905,7 +336845,7 @@ entity
 }
 entity
 {
-"id" "100822"
+"id" "100818"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 218 0"
@@ -336920,7 +336860,7 @@ entity
 }
 entity
 {
-"id" "100823"
+"id" "100819"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 161 0"
@@ -336935,7 +336875,7 @@ entity
 }
 entity
 {
-"id" "100824"
+"id" "100820"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 315 0"
@@ -336950,7 +336890,7 @@ entity
 }
 entity
 {
-"id" "100825"
+"id" "100821"
 "classname" "prop_static"
 "model" "models/props_foliage/bush2.mdl"
 "angles" "0 306 0"
@@ -336965,7 +336905,7 @@ entity
 }
 entity
 {
-"id" "100826"
+"id" "100822"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 56 0"
@@ -336980,7 +336920,7 @@ entity
 }
 entity
 {
-"id" "100827"
+"id" "100823"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 0 0"
@@ -336995,7 +336935,7 @@ entity
 }
 entity
 {
-"id" "100828"
+"id" "100824"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 185 0"
@@ -337010,7 +336950,7 @@ entity
 }
 entity
 {
-"id" "100829"
+"id" "100825"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 320 0"
@@ -337025,7 +336965,7 @@ entity
 }
 entity
 {
-"id" "100830"
+"id" "100826"
 "classname" "prop_static"
 "model" "models/props_foliage/ferns02.mdl"
 "angles" "0 96 0"
@@ -337040,7 +336980,7 @@ entity
 }
 entity
 {
-"id" "100831"
+"id" "100827"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 272 0"
@@ -337055,7 +336995,7 @@ entity
 }
 entity
 {
-"id" "100832"
+"id" "100828"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 197 0"
@@ -337070,7 +337010,7 @@ entity
 }
 entity
 {
-"id" "100833"
+"id" "100829"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine06.mdl"
 "angles" "0 130 0"
@@ -337085,7 +337025,7 @@ entity
 }
 entity
 {
-"id" "100834"
+"id" "100830"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 317 0"
@@ -337100,7 +337040,7 @@ entity
 }
 entity
 {
-"id" "100835"
+"id" "100831"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine04.mdl"
 "angles" "0 259 0"
@@ -337115,7 +337055,7 @@ entity
 }
 entity
 {
-"id" "100836"
+"id" "100832"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 116 0"
@@ -337130,7 +337070,7 @@ entity
 }
 entity
 {
-"id" "100837"
+"id" "100833"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 301 0"
@@ -337145,7 +337085,7 @@ entity
 }
 entity
 {
-"id" "100838"
+"id" "100834"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 214 0"
@@ -337160,7 +337100,7 @@ entity
 }
 entity
 {
-"id" "100839"
+"id" "100835"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine04.mdl"
 "angles" "0 104 0"
@@ -337175,7 +337115,7 @@ entity
 }
 entity
 {
-"id" "100840"
+"id" "100836"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine04.mdl"
 "angles" "0 132 0"
@@ -337190,7 +337130,7 @@ entity
 }
 entity
 {
-"id" "100841"
+"id" "100837"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 132 0"
@@ -337205,7 +337145,7 @@ entity
 }
 entity
 {
-"id" "100842"
+"id" "100838"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine04.mdl"
 "angles" "0 348 0"
@@ -337220,7 +337160,7 @@ entity
 }
 entity
 {
-"id" "100843"
+"id" "100839"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 100 0"
@@ -337235,7 +337175,7 @@ entity
 }
 entity
 {
-"id" "100844"
+"id" "100840"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 327 0"
@@ -337250,7 +337190,7 @@ entity
 }
 entity
 {
-"id" "100845"
+"id" "100841"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 119 0"
@@ -337265,7 +337205,7 @@ entity
 }
 entity
 {
-"id" "100846"
+"id" "100842"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 121 0"
@@ -337280,7 +337220,7 @@ entity
 }
 entity
 {
-"id" "100847"
+"id" "100843"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 175 0"
@@ -337295,7 +337235,7 @@ entity
 }
 entity
 {
-"id" "100848"
+"id" "100844"
 "classname" "prop_static"
 "model" "models/props_foliage/ferns02.mdl"
 "angles" "0 263 0"
@@ -337310,7 +337250,7 @@ entity
 }
 entity
 {
-"id" "100849"
+"id" "100845"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_large.mdl"
 "angles" "0 355 0"
@@ -337325,7 +337265,7 @@ entity
 }
 entity
 {
-"id" "100850"
+"id" "100846"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 25 0"
@@ -337340,7 +337280,7 @@ entity
 }
 entity
 {
-"id" "100851"
+"id" "100847"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine04.mdl"
 "angles" "0 189 0"
@@ -337355,7 +337295,7 @@ entity
 }
 entity
 {
-"id" "100852"
+"id" "100848"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 297 0"
@@ -337370,7 +337310,7 @@ entity
 }
 entity
 {
-"id" "100853"
+"id" "100849"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine06.mdl"
 "angles" "0 104 0"
@@ -337385,7 +337325,7 @@ entity
 }
 entity
 {
-"id" "100854"
+"id" "100850"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 103 0"
@@ -337400,7 +337340,7 @@ entity
 }
 entity
 {
-"id" "100855"
+"id" "100851"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 57 0"
@@ -337415,7 +337355,7 @@ entity
 }
 entity
 {
-"id" "100856"
+"id" "100852"
 "classname" "prop_static"
 "model" "models/props_foliage/ferns02.mdl"
 "angles" "0 102 0"
@@ -337430,7 +337370,7 @@ entity
 }
 entity
 {
-"id" "100857"
+"id" "100853"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 235 0"
@@ -337445,7 +337385,7 @@ entity
 }
 entity
 {
-"id" "100858"
+"id" "100854"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_02.mdl"
 "angles" "0 158 0"
@@ -337460,7 +337400,7 @@ entity
 }
 entity
 {
-"id" "100859"
+"id" "100855"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 210 0"
@@ -337475,7 +337415,7 @@ entity
 }
 entity
 {
-"id" "100860"
+"id" "100856"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_small.mdl"
 "angles" "0 4 0"
@@ -337490,7 +337430,7 @@ entity
 }
 entity
 {
-"id" "100861"
+"id" "100857"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine04.mdl"
 "angles" "0 158 0"
@@ -337505,7 +337445,7 @@ entity
 }
 entity
 {
-"id" "100862"
+"id" "100858"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 223 0"
@@ -337520,7 +337460,7 @@ entity
 }
 entity
 {
-"id" "100863"
+"id" "100859"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine04.mdl"
 "angles" "0 96 0"
@@ -337535,7 +337475,7 @@ entity
 }
 entity
 {
-"id" "100864"
+"id" "100860"
 "classname" "prop_static"
 "model" "models/props_foliage/shrub_01a.mdl"
 "angles" "0 77 0"
@@ -337550,7 +337490,7 @@ entity
 }
 entity
 {
-"id" "100865"
+"id" "100861"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine04.mdl"
 "angles" "0 298 0"
@@ -337565,7 +337505,7 @@ entity
 }
 entity
 {
-"id" "100866"
+"id" "100862"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 58 0"
@@ -337580,7 +337520,7 @@ entity
 }
 entity
 {
-"id" "100867"
+"id" "100863"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine_01.mdl"
 "angles" "0 146 0"
@@ -337595,7 +337535,7 @@ entity
 }
 entity
 {
-"id" "100868"
+"id" "100864"
 "classname" "prop_static"
 "model" "models/props_foliage/tree_pine06.mdl"
 "angles" "0 95 0"
@@ -337610,7 +337550,7 @@ entity
 }
 entity
 {
-"id" "100869"
+"id" "100865"
 "classname" "prop_static"
 "model" "models/props_foliage/forestrock_cluster01.mdl"
 "angles" "0 324 0"
@@ -337625,7 +337565,7 @@ entity
 }
 entity
 {
-"id" "100870"
+"id" "100866"
 "classname" "prop_static"
 "model" "models/props_foliage/forestrock_cluster01.mdl"
 "angles" "0 7 0"
@@ -337640,7 +337580,7 @@ entity
 }
 entity
 {
-"id" "100871"
+"id" "100867"
 "classname" "prop_static"
 "model" "models/props_foliage/forestrock_cluster01.mdl"
 "angles" "0 59 0"
@@ -337655,7 +337595,7 @@ entity
 }
 entity
 {
-"id" "100872"
+"id" "100868"
 "classname" "prop_static"
 "model" "models/props_foliage/forestrock_cluster01.mdl"
 "angles" "0 144 0"
@@ -337670,7 +337610,7 @@ entity
 }
 entity
 {
-"id" "100873"
+"id" "100869"
 "classname" "prop_static"
 "model" "models/props_foliage/forestrock_cluster01.mdl"
 "angles" "0 188 0"
@@ -337685,7 +337625,7 @@ entity
 }
 entity
 {
-"id" "100874"
+"id" "100870"
 "classname" "prop_static"
 "model" "models/props_canal/rock_riverbed02a.mdl"
 "angles" "0 98 0"
@@ -337700,7 +337640,7 @@ entity
 }
 entity
 {
-"id" "100875"
+"id" "100871"
 "classname" "prop_static"
 "model" "models/props_foliage/ferns02.mdl"
 "angles" "0 25 0"
@@ -337715,7 +337655,7 @@ entity
 }
 entity
 {
-"id" "100876"
+"id" "100872"
 "classname" "prop_static"
 "model" "models/props_canal/rock_riverbed02a.mdl"
 "angles" "0 120 0"
@@ -337730,7 +337670,7 @@ entity
 }
 entity
 {
-"id" "100877"
+"id" "100873"
 "classname" "prop_static"
 "model" "models/props_foliage/ferns02.mdl"
 "angles" "0 346 0"
@@ -337745,7 +337685,7 @@ entity
 }
 entity
 {
-"id" "100878"
+"id" "100874"
 "classname" "prop_static"
 "model" "models/props_canal/rock_riverbed02a.mdl"
 "angles" "0 333 0"
@@ -337760,7 +337700,7 @@ entity
 }
 entity
 {
-"id" "100879"
+"id" "100875"
 "classname" "prop_static"
 "model" "models/props_foliage/ferns02.mdl"
 "angles" "0 103 0"
@@ -337775,7 +337715,7 @@ entity
 }
 entity
 {
-"id" "100880"
+"id" "100876"
 "classname" "prop_static"
 "model" "models/props_canal/rock_riverbed02a.mdl"
 "angles" "0 84 0"
@@ -337790,7 +337730,7 @@ entity
 }
 entity
 {
-"id" "100881"
+"id" "100877"
 "classname" "prop_static"
 "model" "models/props_foliage/ferns02.mdl"
 "angles" "0 227 0"
@@ -337805,7 +337745,7 @@ entity
 }
 entity
 {
-"id" "100882"
+"id" "100878"
 "classname" "prop_static"
 "model" "models/props_canal/rock_riverbed02a.mdl"
 "angles" "0 342 0"
@@ -337820,7 +337760,7 @@ entity
 }
 entity
 {
-"id" "100883"
+"id" "100879"
 "classname" "prop_static"
 "model" "models/props_foliage/ferns02.mdl"
 "angles" "0 53 0"
@@ -337835,7 +337775,7 @@ entity
 }
 entity
 {
-"id" "100884"
+"id" "100880"
 "classname" "prop_static"
 "model" "models/props_canal/rock_riverbed02a.mdl"
 "angles" "0 345 0"
@@ -337850,7 +337790,7 @@ entity
 }
 entity
 {
-"id" "100885"
+"id" "100881"
 "classname" "prop_static"
 "model" "models/props_foliage/ferns02.mdl"
 "angles" "0 331 0"
@@ -337865,7 +337805,7 @@ entity
 }
 entity
 {
-"id" "100886"
+"id" "100882"
 "classname" "prop_static"
 "model" "models/props_canal/rock_riverbed02a.mdl"
 "angles" "0 229 0"
@@ -337880,7 +337820,7 @@ entity
 }
 entity
 {
-"id" "100887"
+"id" "100883"
 "classname" "prop_static"
 "model" "models/props_foliage/ferns02.mdl"
 "angles" "0 355 0"
@@ -337895,7 +337835,7 @@ entity
 }
 entity
 {
-"id" "100888"
+"id" "100884"
 "classname" "prop_static"
 "model" "models/props_canal/rock_riverbed02a.mdl"
 "angles" "0 245 0"
@@ -337910,7 +337850,7 @@ entity
 }
 entity
 {
-"id" "100889"
+"id" "100885"
 "classname" "prop_static"
 "model" "models/props_foliage/ferns02.mdl"
 "angles" "0 318 0"
@@ -337925,7 +337865,7 @@ entity
 }
 entity
 {
-"id" "100890"
+"id" "100886"
 "classname" "prop_static"
 "model" "models/props_canal/rock_riverbed02a.mdl"
 "angles" "0 126 0"
@@ -337940,7 +337880,7 @@ entity
 }
 entity
 {
-"id" "100891"
+"id" "100887"
 "classname" "prop_static"
 "model" "models/props_foliage/ferns02.mdl"
 "angles" "0 148 0"
@@ -337955,7 +337895,7 @@ entity
 }
 entity
 {
-"id" "100892"
+"id" "100888"
 "classname" "prop_static"
 "model" "models/props_canal/rock_riverbed02a.mdl"
 "angles" "0 281 0"
@@ -337970,7 +337910,7 @@ entity
 }
 entity
 {
-"id" "100893"
+"id" "100889"
 "classname" "prop_static"
 "model" "models/props_foliage/ferns02.mdl"
 "angles" "0 180 0"
@@ -337985,7 +337925,7 @@ entity
 }
 entity
 {
-"id" "100894"
+"id" "100890"
 "classname" "prop_static"
 "model" "models/props_canal/rock_riverbed02a.mdl"
 "angles" "0 175 0"
@@ -338000,7 +337940,7 @@ entity
 }
 entity
 {
-"id" "100895"
+"id" "100891"
 "classname" "prop_static"
 "model" "models/props_foliage/ferns02.mdl"
 "angles" "0 299 0"
@@ -338015,7 +337955,7 @@ entity
 }
 entity
 {
-"id" "100896"
+"id" "100892"
 "classname" "prop_static"
 "model" "models/props_canal/rock_riverbed02a.mdl"
 "angles" "0 77 0"
@@ -338030,7 +337970,7 @@ entity
 }
 entity
 {
-"id" "100897"
+"id" "100893"
 "classname" "prop_static"
 "model" "models/props_foliage/ferns02.mdl"
 "angles" "0 12 0"
@@ -338045,7 +337985,7 @@ entity
 }
 entity
 {
-"id" "100898"
+"id" "100894"
 "classname" "prop_static"
 "model" "models/props_canal/rock_riverbed02a.mdl"
 "angles" "0 153 0"
@@ -338060,7 +338000,7 @@ entity
 }
 entity
 {
-"id" "100899"
+"id" "100895"
 "classname" "prop_static"
 "model" "models/props_foliage/ferns02.mdl"
 "angles" "0 347 0"
@@ -338075,7 +338015,7 @@ entity
 }
 entity
 {
-"id" "100900"
+"id" "100896"
 "classname" "prop_static"
 "model" "models/props_canal/rock_riverbed02a.mdl"
 "angles" "0 53 0"
@@ -338090,7 +338030,7 @@ entity
 }
 entity
 {
-"id" "100901"
+"id" "100897"
 "classname" "prop_static"
 "model" "models/props_foliage/ferns02.mdl"
 "angles" "0 101 0"
@@ -338105,7 +338045,7 @@ entity
 }
 entity
 {
-"id" "100902"
+"id" "100898"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338117,7 +338057,7 @@ entity
 }
 entity
 {
-"id" "100903"
+"id" "100899"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338129,7 +338069,7 @@ entity
 }
 entity
 {
-"id" "100904"
+"id" "100900"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338141,7 +338081,7 @@ entity
 }
 entity
 {
-"id" "100905"
+"id" "100901"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338153,7 +338093,7 @@ entity
 }
 entity
 {
-"id" "100906"
+"id" "100902"
 "classname" "info_teleport_destination"
 "targetname" "ban_room"
 "angles" "0 90 0"
@@ -338161,7 +338101,7 @@ entity
 }
 entity
 {
-"id" "100907"
+"id" "100903"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338173,7 +338113,7 @@ entity
 }
 entity
 {
-"id" "100908"
+"id" "100904"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338185,7 +338125,7 @@ entity
 }
 entity
 {
-"id" "100909"
+"id" "100905"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338197,7 +338137,7 @@ entity
 }
 entity
 {
-"id" "100910"
+"id" "100906"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338209,7 +338149,7 @@ entity
 }
 entity
 {
-"id" "100911"
+"id" "100907"
 "classname" "info_teleport_destination"
 "targetname" "admin_room_1"
 "angles" "0 90 0"
@@ -338217,7 +338157,7 @@ entity
 }
 entity
 {
-"id" "100912"
+"id" "100908"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338229,7 +338169,7 @@ entity
 }
 entity
 {
-"id" "100913"
+"id" "100909"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338241,7 +338181,7 @@ entity
 }
 entity
 {
-"id" "100914"
+"id" "100910"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338253,7 +338193,7 @@ entity
 }
 entity
 {
-"id" "100915"
+"id" "100911"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338265,7 +338205,7 @@ entity
 }
 entity
 {
-"id" "100916"
+"id" "100912"
 "classname" "info_teleport_destination"
 "targetname" "admin_room_2"
 "angles" "0 90 0"
@@ -338273,7 +338213,7 @@ entity
 }
 entity
 {
-"id" "100917"
+"id" "100913"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338285,7 +338225,7 @@ entity
 }
 entity
 {
-"id" "100918"
+"id" "100914"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338297,7 +338237,7 @@ entity
 }
 entity
 {
-"id" "100919"
+"id" "100915"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338309,7 +338249,7 @@ entity
 }
 entity
 {
-"id" "100920"
+"id" "100916"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338321,7 +338261,7 @@ entity
 }
 entity
 {
-"id" "100921"
+"id" "100917"
 "classname" "info_teleport_destination"
 "targetname" "admin_room_3"
 "angles" "0 90 0"
@@ -338329,7 +338269,7 @@ entity
 }
 entity
 {
-"id" "100922"
+"id" "100918"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338341,7 +338281,7 @@ entity
 }
 entity
 {
-"id" "100923"
+"id" "100919"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338353,7 +338293,7 @@ entity
 }
 entity
 {
-"id" "100924"
+"id" "100920"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338365,7 +338305,7 @@ entity
 }
 entity
 {
-"id" "100925"
+"id" "100921"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338377,7 +338317,7 @@ entity
 }
 entity
 {
-"id" "100926"
+"id" "100922"
 "classname" "info_teleport_destination"
 "targetname" "admin_room_4"
 "angles" "0 90 0"
@@ -338385,7 +338325,7 @@ entity
 }
 entity
 {
-"id" "100927"
+"id" "100923"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338397,7 +338337,7 @@ entity
 }
 entity
 {
-"id" "100928"
+"id" "100924"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338409,7 +338349,7 @@ entity
 }
 entity
 {
-"id" "100929"
+"id" "100925"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338421,7 +338361,7 @@ entity
 }
 entity
 {
-"id" "100930"
+"id" "100926"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338433,7 +338373,7 @@ entity
 }
 entity
 {
-"id" "100931"
+"id" "100927"
 "classname" "info_teleport_destination"
 "targetname" "admin_room_5"
 "angles" "0 90 0"
@@ -338441,7 +338381,7 @@ entity
 }
 entity
 {
-"id" "100932"
+"id" "100928"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338453,7 +338393,7 @@ entity
 }
 entity
 {
-"id" "100933"
+"id" "100929"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338465,7 +338405,7 @@ entity
 }
 entity
 {
-"id" "100934"
+"id" "100930"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338477,7 +338417,7 @@ entity
 }
 entity
 {
-"id" "100935"
+"id" "100931"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338489,7 +338429,7 @@ entity
 }
 entity
 {
-"id" "100936"
+"id" "100932"
 "classname" "info_teleport_destination"
 "targetname" "admin_room_6"
 "angles" "0 90 0"
@@ -338497,7 +338437,7 @@ entity
 }
 entity
 {
-"id" "100937"
+"id" "100933"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338509,7 +338449,7 @@ entity
 }
 entity
 {
-"id" "100938"
+"id" "100934"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338521,7 +338461,7 @@ entity
 }
 entity
 {
-"id" "100939"
+"id" "100935"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338533,7 +338473,7 @@ entity
 }
 entity
 {
-"id" "100940"
+"id" "100936"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338545,7 +338485,7 @@ entity
 }
 entity
 {
-"id" "100941"
+"id" "100937"
 "classname" "info_teleport_destination"
 "targetname" "admin_room_7"
 "angles" "0 90 0"
@@ -338553,7 +338493,7 @@ entity
 }
 entity
 {
-"id" "100942"
+"id" "100938"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338565,7 +338505,7 @@ entity
 }
 entity
 {
-"id" "100943"
+"id" "100939"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338577,7 +338517,7 @@ entity
 }
 entity
 {
-"id" "100944"
+"id" "100940"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338589,7 +338529,7 @@ entity
 }
 entity
 {
-"id" "100945"
+"id" "100941"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338601,7 +338541,7 @@ entity
 }
 entity
 {
-"id" "100946"
+"id" "100942"
 "classname" "info_teleport_destination"
 "targetname" "admin_room_8"
 "angles" "0 90 0"
@@ -338609,7 +338549,7 @@ entity
 }
 entity
 {
-"id" "100947"
+"id" "100943"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338621,7 +338561,7 @@ entity
 }
 entity
 {
-"id" "100948"
+"id" "100944"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338633,7 +338573,7 @@ entity
 }
 entity
 {
-"id" "100949"
+"id" "100945"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338645,7 +338585,7 @@ entity
 }
 entity
 {
-"id" "100950"
+"id" "100946"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338657,7 +338597,7 @@ entity
 }
 entity
 {
-"id" "100951"
+"id" "100947"
 "classname" "info_teleport_destination"
 "targetname" "admin_room_9"
 "angles" "0 90 0"
@@ -338665,7 +338605,7 @@ entity
 }
 entity
 {
-"id" "100952"
+"id" "100948"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338677,7 +338617,7 @@ entity
 }
 entity
 {
-"id" "100953"
+"id" "100949"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338689,7 +338629,7 @@ entity
 }
 entity
 {
-"id" "100954"
+"id" "100950"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338701,7 +338641,7 @@ entity
 }
 entity
 {
-"id" "100955"
+"id" "100951"
 "classname" "light"
 "_light" "255 244 230 130"
 "_lightHDR" "-1 -1 -1 1"
@@ -338713,7 +338653,7 @@ entity
 }
 entity
 {
-"id" "100956"
+"id" "100952"
 "classname" "info_teleport_destination"
 "targetname" "admin_room_10"
 "angles" "0 90 0"
@@ -338721,7 +338661,7 @@ entity
 }
 entity
 {
-"id" "100957"
+"id" "100953"
 "classname" "info_player_start"
 "angles" "0 0 0"
 "spawnflags" "0"
@@ -338729,7 +338669,7 @@ entity
 }
 entity
 {
-"id" "100958"
+"id" "100954"
 "classname" "info_player_start"
 "angles" "0 0 0"
 "spawnflags" "0"
@@ -338737,7 +338677,7 @@ entity
 }
 entity
 {
-"id" "100959"
+"id" "100955"
 "classname" "info_player_start"
 "angles" "0 0 0"
 "spawnflags" "0"
@@ -338745,7 +338685,7 @@ entity
 }
 entity
 {
-"id" "100960"
+"id" "100956"
 "classname" "info_player_start"
 "angles" "0 0 0"
 "spawnflags" "0"
@@ -338753,7 +338693,7 @@ entity
 }
 entity
 {
-"id" "100961"
+"id" "100957"
 "classname" "info_player_start"
 "angles" "0 0 0"
 "spawnflags" "0"
@@ -338761,7 +338701,7 @@ entity
 }
 entity
 {
-"id" "100962"
+"id" "100958"
 "classname" "info_player_start"
 "angles" "0 0 0"
 "spawnflags" "0"
@@ -338769,7 +338709,7 @@ entity
 }
 entity
 {
-"id" "100963"
+"id" "100959"
 "classname" "info_player_start"
 "angles" "0 0 0"
 "spawnflags" "0"
@@ -338777,7 +338717,7 @@ entity
 }
 entity
 {
-"id" "100964"
+"id" "100960"
 "classname" "info_player_start"
 "angles" "0 0 0"
 "spawnflags" "0"
@@ -338785,7 +338725,7 @@ entity
 }
 entity
 {
-"id" "100965"
+"id" "100961"
 "classname" "info_player_start"
 "angles" "0 0 0"
 "spawnflags" "0"
@@ -338793,7 +338733,7 @@ entity
 }
 entity
 {
-"id" "100966"
+"id" "100962"
 "classname" "info_player_start"
 "angles" "0 0 0"
 "spawnflags" "0"
@@ -338801,7 +338741,7 @@ entity
 }
 entity
 {
-"id" "100967"
+"id" "100963"
 "classname" "info_player_start"
 "angles" "0 0 0"
 "spawnflags" "0"
@@ -338809,7 +338749,7 @@ entity
 }
 entity
 {
-"id" "100968"
+"id" "100964"
 "classname" "info_player_start"
 "angles" "0 0 0"
 "spawnflags" "0"
@@ -338817,7 +338757,7 @@ entity
 }
 entity
 {
-"id" "100969"
+"id" "100965"
 "classname" "info_player_start"
 "angles" "0 0 0"
 "spawnflags" "0"
@@ -338825,7 +338765,7 @@ entity
 }
 entity
 {
-"id" "100970"
+"id" "100966"
 "classname" "info_player_start"
 "angles" "0 0 0"
 "spawnflags" "0"
@@ -338833,7 +338773,7 @@ entity
 }
 entity
 {
-"id" "100971"
+"id" "100967"
 "classname" "info_player_start"
 "angles" "0 0 0"
 "spawnflags" "0"
@@ -338841,7 +338781,7 @@ entity
 }
 entity
 {
-"id" "100972"
+"id" "100968"
 "classname" "light_environment"
 "angles" "0 232 0"
 "pitch" "-46"
@@ -338856,7 +338796,7 @@ entity
 }
 entity
 {
-"id" "100973"
+"id" "100969"
 "classname" "env_sun"
 "angles" "0 232 0"
 "pitch" "-46"
@@ -338872,7 +338812,7 @@ entity
 }
 entity
 {
-"id" "100974"
+"id" "100970"
 "classname" "env_fog_controller"
 "fogenable" "1"
 "fogstart" "1800"
@@ -338886,7 +338826,7 @@ entity
 }
 entity
 {
-"id" "100975"
+"id" "100971"
 "classname" "shadow_control"
 "angles" "46 52 0"
 "color" "110 110 120"
@@ -338895,7 +338835,7 @@ entity
 }
 entity
 {
-"id" "100976"
+"id" "100972"
 "classname" "water_lod_control"
 "cheapwaterstartdistance" "2000"
 "cheapwaterenddistance" "3000"
@@ -338903,56 +338843,56 @@ entity
 }
 entity
 {
-"id" "100977"
+"id" "100973"
 "classname" "env_cubemap"
 "cubemapsize" "0"
 "origin" "0 0 96"
 }
 entity
 {
-"id" "100978"
+"id" "100974"
 "classname" "env_cubemap"
 "cubemapsize" "0"
 "origin" "0 1200 64"
 }
 entity
 {
-"id" "100979"
+"id" "100975"
 "classname" "env_cubemap"
 "cubemapsize" "0"
 "origin" "0 -1200 64"
 }
 entity
 {
-"id" "100980"
+"id" "100976"
 "classname" "env_cubemap"
 "cubemapsize" "0"
 "origin" "-1536 32 300"
 }
 entity
 {
-"id" "100981"
+"id" "100977"
 "classname" "env_cubemap"
 "cubemapsize" "0"
 "origin" "1700 0 96"
 }
 entity
 {
-"id" "100982"
+"id" "100978"
 "classname" "env_cubemap"
 "cubemapsize" "0"
 "origin" "-2048 1100 64"
 }
 entity
 {
-"id" "100983"
+"id" "100979"
 "classname" "env_cubemap"
 "cubemapsize" "0"
 "origin" "-2900 128 100"
 }
 entity
 {
-"id" "100984"
+"id" "100980"
 "classname" "env_cubemap"
 "cubemapsize" "0"
 "origin" "-1500 -760 64"
