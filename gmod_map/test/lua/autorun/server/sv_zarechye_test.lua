@@ -1,5 +1,5 @@
 -- Внутриигровая проверка карты. Только для CI, игрокам не ставить.
-local CELL, SUB = 24, 8
+local CELL, SUB = 12, 6
 local HMIN, HMAX = Vector(-16, -16, 0), Vector(16, 16, 72)
 
 local function run()
@@ -95,7 +95,7 @@ local function run()
 
     local t0 = SysTime()
     local spawn = data.spawns[1]
-    local nodes = flood(Vector(spawn[1], spawn[2], spawn[3] + 2), 220000)
+    local nodes = flood(Vector(spawn[1], spawn[2], spawn[3] + 2), 600000)
     res.walk_nodes, res.walk_seconds = #nodes, math.floor(SysTime() - t0)
 
     -- бакеты для поиска ближайшего узла
@@ -151,7 +151,7 @@ local function run()
             local p = d:GetPos()
             ok = not hull(p, p).StartSolid
             if ok then
-                for _, q in ipairs(flood(p, 4000)) do
+                for _, q in ipairs(flood(p, 16000)) do
                     if q.x < r.mins[1] or q.x > r.maxs[1] or q.y < r.mins[2] or q.y > r.maxs[2] then ok = false break end
                 end
             end
@@ -183,7 +183,10 @@ local function run()
     for _, b in ipairs(bots) do
         local p = b:GetPos()
         local tr = util.TraceHull({ start = p, endpos = p, mins = HMIN, maxs = HMAX, mask = MASK_PLAYERSOLID_BRUSHONLY })
-        if tr.StartSolid or p.z < -2 or not b:Alive() then botbad = botbad + 1 end
+        if tr.StartSolid or p.z < -2 or not b:Alive() then
+            botbad = botbad + 1
+            fail("bot " .. tostring(p) .. " alive=" .. tostring(b:Alive()) .. " solid=" .. tostring(tr.StartSolid))
+        end
     end
     res.bots_spawned, res.bots_bad = #bots, botbad
 

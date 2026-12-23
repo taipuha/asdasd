@@ -18,6 +18,8 @@ $vpks = Get-ChildItem $gmod -Recurse -Filter *_dir.vpk | ? { $_.Name -match 'gar
 		{
 			game+mod+mod_write+default_write_path "|gameinfo_path|."
 $($vpks -join "`n")
+			game+mod "$($gmod -replace '\\','/')/garrysmod"
+			game "$($gmod -replace '\\','/')/sourceengine"
 			platform "$($sdk -replace '\\','/')/platform"
 		}
 	}

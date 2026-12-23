@@ -450,7 +450,10 @@ for f in range(NF):
         wall('y', c0, c1, 1608, AY1 - 16, z, top, M['int_wall2'], M['int_wall2'])
     for lx, ly in ((-2500, 1552), (-2048, 1552), (-1600, 1552), (-2048, 1370), (-2048, 1808)):
         light(lx, ly, z + 108, 60)
-        D(lx - 8, ly - 8, top - 4, lx + 8, ly + 8, top, 'lights/white002')
+        if (lx, ly) == (-2048, 1808):      # над межэтажной площадкой: плафон на стене, не на потолке
+            D(lx - 12, AY1 - 18, z + 112, lx + 12, AY1 - 16, z + 124, 'lights/white002')
+        else:
+            D(lx - 8, ly - 8, top - 4, lx + 8, ly + 8, top, 'lights/white002')
     # перекрытие над этажом (в лестничной клетке оставлен проём)
     mats = {'top': M['int_floor'], 'bottom': M['ceil'], '*': M['int_wall2']}
     zs0, zs1 = z + FH - 16, z + FH
@@ -585,7 +588,7 @@ W(HX0 + 16, 304, mz - 16, HX0 + 144, HY1 - 16, mz, flo)
 W(HX0 + 432, 304, mz - 16, HX1 - 16, HY1 - 16, mz, flo)
 stairs_x(HX0 + 168, HX0 + 432, 320, HY1 - 16, HZ, mz, M['stair'])
 rail('x', HX0 + 168, HX0 + 432, 304, mz, 40, 66)
-rail('y', 304, HY1 - 16, HX0 + 438, mz, 40, 64)
+rail('y', 304, HY1 - 16, HX0 + 140, mz, 40, 64)
 target('mayor_lobby', HX1 - 120, 128, HZ + 8)
 target('mayor_office', HX0 + 200, 0, mz + 8)
 # кабинет мэра: стена с дверью
@@ -661,7 +664,7 @@ W(PX0 + 16, -1200, pm - 16, PX0 + 200, PY1 - 16, pm, flo)
 W(PX0 + 440, -1200, pm - 16, PX1 - 16, PY1 - 16, pm, flo)
 stairs_x(PX0 + 200, PX0 + 440, -1200, PY1 - 16, PZ, pm, M['stair'])
 rail('x', PX0 + 200, PX0 + 440, -1200, pm, 40, 60)
-rail('y', -1200, PY1 - 16, PX0 + 446, pm, 40, 52)
+rail('y', -1200, PY1 - 16, PX0 + 196, pm, 40, 52)
 # камеры на первом этаже (запад)
 for y0, y1 in ((PY0 + 16, -1424), (-1424, -1248)):
     cx = PX0 + 192
