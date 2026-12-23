@@ -197,7 +197,9 @@ local function run()
         local t = CurTime() + 2
         while CurTime() < t do coroutine.yield() end
         local d = ents.FindByName("ban_room")[1]
-        res.banroom_command_ok = b:GetPos():Distance(d:GetPos()) < 200
+        -- внутри комнаты 768x768 вокруг точки (бот может отойти от неё)
+        local off = b:GetPos() - d:GetPos()
+        res.banroom_command_ok = math.abs(off.x) < 384 and math.abs(off.y) < 384 and math.abs(off.z) < 208
         res.banroom_debug = { nick = b:Nick(), pos = tostring(b:GetPos()), dest = tostring(d:GetPos()),
             alive = b:Alive(), superadmin = b:IsSuperAdmin(), command = concommand.GetTable()["rp_banroom"] ~= nil }
     end

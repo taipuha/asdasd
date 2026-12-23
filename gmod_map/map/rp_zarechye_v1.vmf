@@ -194254,7 +194254,7 @@ side
 {
 "id" "16202"
 "plane" "(-2824 -1520 8) (-2792 -1520 8) (-2792 -1416 8)"
-"material" "CONCRETE/CONCRETEWALL076A"
+"material" "RP_ZARECHYE/SIDING_BROWN"
 "uaxis" "[1 0 0 0] 0.250000"
 "vaxis" "[0 -1 0 0] 0.250000"
 "rotation" "0"
@@ -194265,7 +194265,7 @@ side
 {
 "id" "16203"
 "plane" "(-2824 -1520 8) (-2824 -1416 8) (-2824 -1416 48)"
-"material" "CONCRETE/CONCRETEWALL076A"
+"material" "RP_ZARECHYE/SIDING_BROWN"
 "uaxis" "[0 1 0 0] 0.250000"
 "vaxis" "[0 0 -1 0] 0.250000"
 "rotation" "0"
@@ -194276,7 +194276,7 @@ side
 {
 "id" "16204"
 "plane" "(-2792 -1520 8) (-2792 -1520 48) (-2792 -1416 48)"
-"material" "CONCRETE/CONCRETEWALL076A"
+"material" "RP_ZARECHYE/SIDING_BROWN"
 "uaxis" "[0 1 0 0] 0.250000"
 "vaxis" "[0 0 -1 0] 0.250000"
 "rotation" "0"
@@ -194287,7 +194287,7 @@ side
 {
 "id" "16205"
 "plane" "(-2824 -1520 8) (-2824 -1520 48) (-2792 -1520 48)"
-"material" "CONCRETE/CONCRETEWALL076A"
+"material" "RP_ZARECHYE/SIDING_BROWN"
 "uaxis" "[1 0 0 0] 0.250000"
 "vaxis" "[0 0 -1 0] 0.250000"
 "rotation" "0"
@@ -194298,7 +194298,7 @@ side
 {
 "id" "16206"
 "plane" "(-2824 -1416 8) (-2792 -1416 8) (-2792 -1416 48)"
-"material" "CONCRETE/CONCRETEWALL076A"
+"material" "RP_ZARECHYE/SIDING_BROWN"
 "uaxis" "[-1 0 0 0] 0.250000"
 "vaxis" "[0 0 -1 0] 0.250000"
 "rotation" "0"
@@ -338103,7 +338103,7 @@ entity
 {
 "id" "100903"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338115,7 +338115,7 @@ entity
 {
 "id" "100904"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338127,7 +338127,7 @@ entity
 {
 "id" "100905"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338139,7 +338139,7 @@ entity
 {
 "id" "100906"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338159,7 +338159,7 @@ entity
 {
 "id" "100908"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338171,7 +338171,7 @@ entity
 {
 "id" "100909"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338183,7 +338183,7 @@ entity
 {
 "id" "100910"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338195,7 +338195,7 @@ entity
 {
 "id" "100911"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338215,7 +338215,7 @@ entity
 {
 "id" "100913"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338227,7 +338227,7 @@ entity
 {
 "id" "100914"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338239,7 +338239,7 @@ entity
 {
 "id" "100915"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338251,7 +338251,7 @@ entity
 {
 "id" "100916"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338271,7 +338271,7 @@ entity
 {
 "id" "100918"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338283,7 +338283,7 @@ entity
 {
 "id" "100919"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338295,7 +338295,7 @@ entity
 {
 "id" "100920"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338307,7 +338307,7 @@ entity
 {
 "id" "100921"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338327,7 +338327,7 @@ entity
 {
 "id" "100923"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338339,7 +338339,7 @@ entity
 {
 "id" "100924"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338351,7 +338351,7 @@ entity
 {
 "id" "100925"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338363,7 +338363,7 @@ entity
 {
 "id" "100926"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338383,7 +338383,7 @@ entity
 {
 "id" "100928"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338395,7 +338395,7 @@ entity
 {
 "id" "100929"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338407,7 +338407,7 @@ entity
 {
 "id" "100930"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338419,7 +338419,7 @@ entity
 {
 "id" "100931"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338439,7 +338439,7 @@ entity
 {
 "id" "100933"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338451,7 +338451,7 @@ entity
 {
 "id" "100934"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338463,7 +338463,7 @@ entity
 {
 "id" "100935"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338475,7 +338475,7 @@ entity
 {
 "id" "100936"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338495,7 +338495,7 @@ entity
 {
 "id" "100938"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338507,7 +338507,7 @@ entity
 {
 "id" "100939"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338519,7 +338519,7 @@ entity
 {
 "id" "100940"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338531,7 +338531,7 @@ entity
 {
 "id" "100941"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338551,7 +338551,7 @@ entity
 {
 "id" "100943"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338563,7 +338563,7 @@ entity
 {
 "id" "100944"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338575,7 +338575,7 @@ entity
 {
 "id" "100945"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338587,7 +338587,7 @@ entity
 {
 "id" "100946"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338607,7 +338607,7 @@ entity
 {
 "id" "100948"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338619,7 +338619,7 @@ entity
 {
 "id" "100949"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338631,7 +338631,7 @@ entity
 {
 "id" "100950"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"
@@ -338643,7 +338643,7 @@ entity
 {
 "id" "100951"
 "classname" "light"
-"_light" "255 244 230 130"
+"_light" "255 244 230 60"
 "_lightHDR" "-1 -1 -1 1"
 "_lightscaleHDR" "1"
 "_fifty_percent_distance" "140"

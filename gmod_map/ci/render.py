@@ -139,7 +139,7 @@ def material(name):
         if kv is None:
             missing.add(name)
             m['tex'] = texture('__missing__')
-        elif kv['shader'] == 'water':
+        elif kv['shader'] == 'water' or 'water_canals' in name:
             m['water'] = True
         else:
             m['tex'] = texture(kv.get('$basetexture', '__missing__'))

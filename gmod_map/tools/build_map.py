@@ -691,7 +691,7 @@ for y0, y1 in ((PY0 + 16, -1436), (-1436, -1272)):
     ceiling_lamp(PX0 + 100, (y0 + y1) // 2, pm - 16, 60)
     target('cell_%d' % abs(y0), PX0 + 100, (y0 + y1) // 2, PZ + 8)
 # стойка дежурного и мебель
-D(PX1 - 200, -1520, PZ, PX1 - 168, -1416, PZ + 40, {'top': M['int_floor2'], '*': M['blue']})
+D(PX1 - 200, -1520, PZ, PX1 - 168, -1416, PZ + 40, {'top': M['int_floor2'], '*': 'rp_zarechye/siding_brown'})
 prop('props/cs_office/chair_office', PX1 - 232, -1468, PZ, 0)
 prop('props/de_inferno/bench_wood', PX1 - 60, -1520, PZ, 0)
 prop('props/cs_office/file_cabinet1_group', PX1 - 248, PY0 + 36, PZ, 90)
@@ -1125,7 +1125,7 @@ def sealed_room(cx, cy, z, w, d, h, floor, walls, title, key, color):
     for lx in (cx - w // 4, cx + w // 4):
         for ly in (cy - d // 4, cy + d // 4):
             D(lx - 16, ly - 16, z + h - 4, lx + 16, ly + 16, z + h, 'lights/white002')
-            light(lx, ly, z + h - 28, 130, (255, 244, 230), 140, 600)
+            light(lx, ly, z + h - 28, 60 if d < 500 else 130, (255, 244, 230), 140, 600)
     sign(key, title, '-y', cx, y1, z + h - 48, min(256, w - 64), 40, color, thick=2)
     v.ent('info_teleport_destination', (cx, cy, z + 8), targetname=key, angles='0 90 0')
     admin_points.append(dict(name=key, pos=[cx, cy, z + 8], mins=[x0, y0, z], maxs=[x1, y1, z + h]))
