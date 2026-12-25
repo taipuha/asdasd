@@ -1,0 +1,6 @@
+"LightmappedGeneric"
+{
+	"$surfaceprop" "solidmetal"
+	"$alphatest" "1"
+	"$basetexture" "fallsrp/fence_chain"
+}

@@ -1,0 +1,9 @@
+"Water"
+{
+	"$basetexture" "fallsrp/water_base"
+	"$normalmap" "fallsrp/water_normal"
+	"$surfaceprop" "water"
+	"$reflectivity" "[0.35 0.45 0.55]"
+	"$fogenable" "1"
+	"$fogcolor" "[0.25 0.35 0.38]"
+}
