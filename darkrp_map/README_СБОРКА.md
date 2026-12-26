@@ -1,15 +1,27 @@
 # FALLS RP — diorama map (исходники)
 
 Карта DarkRP для Garry's Mod, собранная процедурно из изометрического референса.
-Поставляется в виде **исходника VMF + кастомных материалов**; компиляторы
-Source (VBSP/VVIS/VRAD) в среде сборки недоступны, поэтому `.bsp` нужно
-собрать локально — инструкция ниже.
+
+**Готовый `fallsrp_diorama.bsp` уже в архиве** (VMF скомпилирован Linux-инструментами
+Source Engine: vbsp → vvis -fast → vrad -bounce 0; кастомные материалы упакованы
+внутрь BSP в pakfile). Достаточно скопировать `.bsp` в `garrysmod/maps/`.
+
+Ограничения этой сборки (важно знать):
+
+- **Vis — быстрый (`vvis -fast`)**: PVS консервативная (почти все кластеры видны
+  почти отовсюду) — карта работает, но FPS ниже, чем при полном vis.
+- **Свет без bounce (`vrad -bounce 0`)**: только прямое освещение, без
+  непрямого отражения — углы темнее, картинка «плоше».
+- Полная пересборка на обычном ПК (Windows + SDK 2013/GMod инструменты) даёт
+  максимальный визуал: выполните команды из раздела «Локальная компиляция» —
+  VMF и материалы полностью к этому готовы.
 
 ## Состав архива
 
 | Путь | Что это |
 |---|---|
-| `fallsrp_diorama.vmf` | карта (1466 world-кисть, 171 func_detail, 255 func_lod, 59 дверей, 59 areaportal, 119 light + light_environment, 24 спавна, 5 hint, 2 env_cubemap) |
+| `fallsrp_diorama.bsp` | готовая карта (v21, материалы внутри pakfile) |
+| `fallsrp_diorama.vmf` | исходник карты (1467 world-кисть, 171 func_detail, 255 func_lod, 59 дверей, 59 areaportal, 119 light + light_environment, 24 спавна, 5 hint, 2 env_cubemap) |
 | `materials/fallsrp/*.vmt, *.vtf` | 38 кастомных материалов (35 текстур, процедурные) |
 | `bspzip_list.txt` | список файлов для упаковки материалов в BSP |
 | `tools/*.py` | генераторы: geo, layout, props, parts_city, parts_rural, build_map, validate_map, gen_materials |
@@ -74,3 +86,26 @@ OnOpen/OnClose → `func_areaportal` проёма. Модель указана �
 .venv/bin/python tools/build_map.py       # → fallsrp_diorama.vmf
 .venv/bin/python tools/validate_map.py    # аудит
 ```
+
+## Заметки о сборке Linux-инструментов (для воспроизведения)
+
+В архиве лежит `tools/apply_se_patches.py` — патчсет, который одним запуском
+превращает чистый клон `nillerusr/source-engine` (+ submodule thirdparty) в
+сборку Linux vbsp/vvis/vrad/filesystem/materialsystem:
+
+```bash
+git clone --depth 1 https://github.com/nillerusr/source-engine /tmp/se
+cd /tmp/se && git submodule update --init --depth 1 thirdparty
+python3 tools/apply_se_patches.py /tmp/se
+./waf configure -T release --disable-warns --use-sdl 0 --use-togl 0
+./waf build --targets=vbsp,vvis,vrad,filesystem_stdio,materialsystem,shaderapiempty,stdshader_dx9 -j2
+bash tools/mkmaprun.sh   # соберёт /tmp/maprun с рантаймом
+```
+
+Ключевые правки внутри: фикс `PlaneFromPoints` (nillerusr перевёрнутые нормали),
+поднятые лимиты BSP, кламп вместо фатала «Bad surface extents», pthread-порты,
+VMPI-off стабы, фикс переполнения буфера сэмплов в vrad (фейсы 127×127),
+толерантность vrad к отсутствию vphysics DLL.
+
+Упаковка материалов в готовый BSP без bspzip: `python3 tools/pack_bsp.py maps/fallsrp_diorama.bsp bspzip_list.txt .`
+(создаёт ZIP и записывает его в LUMP_PAKFILE = 40).

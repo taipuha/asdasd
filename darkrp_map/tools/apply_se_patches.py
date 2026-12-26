@@ -1141,3 +1141,27 @@ rep("utils/vrad/radial.cpp", "distt = max( 1.0, distt );", "distt = max( 1.0f, d
 
 print("round-2 fixes OK")
 
+
+# ================================================================ round-3 fixes
+# vradstaticprops: tolerate missing vphysics DLL (no static prop lighting).
+rep("utils/vrad/vradstaticprops.cpp",
+    """\tCreateInterfaceFn physicsFactory = GetPhysicsFactory();
+\tif ( !physicsFactory )
+\t\tError( "Unable to load vphysics DLL." );
+\t\t
+\ts_pPhysCollision = (IPhysicsCollision *)physicsFactory( VPHYSICS_COLLISION_INTERFACE_VERSION, NULL );""",
+    """\tCreateInterfaceFn physicsFactory = GetPhysicsFactory();
+\tif ( !physicsFactory )
+\t{
+\t\tWarning( "No vphysics DLL, skipping static prop lighting.\\n" );
+\t\ts_pPhysCollision = NULL;
+\t\treturn;
+\t}
+
+\ts_pPhysCollision = (IPhysicsCollision *)physicsFactory( VPHYSICS_COLLISION_INTERFACE_VERSION, NULL );""", cnt=1)
+
+# vrad BuildFacesamples: sample buffer must hold width*height (clamped 127x127 faces overflow SINGLE_BRUSH_MAP*2)
+rep("utils/vrad/lightmap.cpp",
+    "sampleData.SetCount( SINGLE_BRUSH_MAP * 2 );",
+    "sampleData.SetCount( Max( width * height, SINGLE_BRUSH_MAP * 2 ) );", cnt=1)
+print("round-3 fixes OK")
