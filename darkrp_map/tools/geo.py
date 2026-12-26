@@ -242,7 +242,20 @@ class Map:
         return name
 
     def add_areaportal(self, door_name, x0, x1, y0, y1, z0, z1):
-        """Ареапортал, заполняющий дверной проём; target → дверь."""
+        """Ареапортал в дверном проёме; target → дверь.
+
+        ВАЖНО: кисть расширяется за пределы проёма (вглубь стены — сильно,
+        по ширине/высоте — чуть-чуть). Кисть точь-в-точь в размер проёма
+        vbsp отбрасывает с "areaportal brush doesn't touch two areas",
+        а portalnumber в энтити остаются → движок падает с
+        "portalnum > numareaportals OR < 1".
+        """
+        dx, dy = x1 - x0, y1 - y0
+        if dx <= dy:  # тонкая ось — X (стена вдоль Y)
+            x0 -= 16; x1 += 16; y0 -= 4; y1 += 4
+        else:         # тонкая ось — Y (стена вдоль X)
+            y0 -= 16; y1 += 16; x0 -= 4; x1 += 4
+        z0 -= 2; z1 += 2
         faces = _box_faces(x0, x1, y0, y1, z0, z1)
         sides = [self._mk_side(faces[k], AREAPORTAL_MAT) for k in faces]
         sol = Solid(self.vmf, sides=sides)

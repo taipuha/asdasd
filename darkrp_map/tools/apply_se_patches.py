@@ -1165,3 +1165,41 @@ rep("utils/vrad/lightmap.cpp",
     "sampleData.SetCount( SINGLE_BRUSH_MAP * 2 );",
     "sampleData.SetCount( Max( width * height, SINGLE_BRUSH_MAP * 2 ) );", cnt=1)
 print("round-3 fixes OK")
+
+# ================================================================ round-4 fixes
+# vbsp EmitAreaPortals: dropped areaportal brushes still leave "portalnumber"
+# keyvalues on entities; engine fatals when portalnumber > numareaportals.
+# Emit synthetic dareaportal_t entries for missing keys (BSP consistency).
+rep("utils/vbsp/portals.cpp",
+    "\tSetNodeAreaIndices_R( headnode );\n",
+    """\tSetNodeAreaIndices_R( headnode );
+
+\t// --- consistency fix: synth dareaportals for dropped areaportal entities
+\t{
+\t\tCUtlVector<unsigned short> emittedKeys;
+\t\tfor ( int i=1; i<numareaportals; i++ )
+\t\t\temittedKeys.AddToTail( dareaportals[i].m_PortalKey );
+
+\t\tfor (int j=0 ; j<num_entities ; j++)
+\t\t{
+\t\t\tentity_t *e2 = &entities[j];
+\t\t\tif ( !e2->areaportalnum )
+\t\t\t\tcontinue;
+\t\t\tif ( emittedKeys.Find( (unsigned short)e2->areaportalnum ) != emittedKeys.InvalidIndex() )
+\t\t\t\tcontinue;
+
+\t\t\tdareaportal_t *dp2 = &dareaportals[numareaportals++];
+\t\t\tdp2->m_PortalKey = (unsigned short)e2->areaportalnum;
+\t\t\tdp2->otherarea = e2->portalareas[0] ? e2->portalareas[0] : (e2->portalareas[1] ? e2->portalareas[1] : 1);
+\t\t\tdp2->m_FirstClipPortalVert = 0;
+\t\t\tdp2->m_nClipPortalVerts = 0;
+\t\t\tdp2->planenum = 0;
+\t\t\tif ( e2->m_pPortalsLeadingIntoAreas[0] )
+\t\t\t\tdp2->planenum = e2->m_pPortalsLeadingIntoAreas[0]->onnode->planenum;
+\t\t\telse if ( e2->m_pPortalsLeadingIntoAreas[1] )
+\t\t\t\tdp2->planenum = e2->m_pPortalsLeadingIntoAreas[1]->onnode->planenum;
+\t\t\tWarning( "areaportal entity %i (portalnumber %i) dropped during compile; emitted synthetic portal for BSP consistency\\n", j, e2->areaportalnum );
+\t\t}
+\t}
+""", cnt=1)
+print("round-4 fixes OK")
