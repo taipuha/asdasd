@@ -25,9 +25,8 @@ def pine(m: Map, x, y, z=0, s=1.0, fade=FADE_TREES):
     jx = ((int(abs(x) * 7 + abs(y) * 3)) % 7) - 3
     jy = ((int(abs(x) * 5 + abs(y) * 11)) % 13) - 6 + 0.5
     tiers = [
-        (110 * s, 300 * s, 210 * s),
-        (240 * s, 430 * s, 150 * s),
-        (360 * s, 530 * s, 92 * s),
+        (150 * s, 330 * s, 220 * s),
+        (320 * s, 540 * s, 130 * s),
     ]
     for z0, z1, w in tiers:
         z0, z1 = z0 + jit, z1 + jit
@@ -52,8 +51,8 @@ def deciduous(m: Map, x, y, z=0, s=1.0, fade=FADE_TREES):
     jx = ((int(abs(x) * 7 + abs(y) * 3)) % 7) - 3
     jy = ((int(abs(x) * 5 + abs(y) * 11)) % 13) - 6 + 0.5
     tiers = [
-        (130 * s, 400 * s, 260 * s),
-        (300 * s, 520 * s, 170 * s),
+        (170 * s, 360 * s, 260 * s),
+        (350 * s, 520 * s, 170 * s),
     ]
     for z0, z1, w in tiers:
         z0, z1 = z0 + jit, z1 + jit
@@ -73,7 +72,6 @@ def lamp(m: Map, x, y, z=0, h=300):
     solids = [
         m.box(x - 5, x + 5, y - 5, y + 5, z, z + h, METAL_MAT),
         m.box(x - 14, x + 14, y - 9, y + 9, z + h, z + h + 14, METAL_MAT),
-        m.box(x - 6, x + 6, y - 6, y + 6, z - 8, z + 6, METAL_MAT),
     ]
     m.add_lod(*solids, fade_min=FADE_SMALL[0], fade_max=FADE_SMALL[1])
     m.light(x, y, z + h + 6, rgb=(255, 216, 158), intensity=140)
@@ -117,7 +115,7 @@ _POSTS = set()
 
 
 def fence_run(m: Map, x0, y0, x1, y1, mat="fallsrp/fence_chain",
-              h=160, z=0, post_every=192, gaps=()):
+              h=160, z=0, post_every=320, gaps=()):
     """Забор по отрезку (ось-параллельный). gaps — список (a,b) проёмы."""
     horiz = abs(x1 - x0) >= abs(y1 - y0)
     length = (x1 - x0) if horiz else (y1 - y0)
@@ -174,7 +172,7 @@ def fence_run(m: Map, x0, y0, x1, y1, mat="fallsrp/fence_chain",
 def wood_fence(m: Map, x0, y0, x1, y1, h=96, z=0, gaps=()):
     """Деревянный частокол: доски + лаги."""
     fence_run(m, x0, y0, x1, y1, mat="fallsrp/fence_wood", h=h, z=z,
-              post_every=160, gaps=gaps)
+              post_every=256, gaps=gaps)
 
 
 # ------------------------------------------------------------------ мелочь

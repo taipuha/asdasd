@@ -18,14 +18,23 @@ Source Engine: vbsp → vvis -fast → vrad -bounce 0; кастомные мат
   геймплей не влияет, только на оптимальность PVS.
 - Полная пересборка на обычном ПК (Windows + SDK 2013/GMod инструменты) даёт
   максимальный визуал: выполните команды из раздела «Локальная компиляция» —
-  VMF и материалы полностью к этому готовы.
+  VMF и материалы полностью к этому готовы. **Но:** стоковый vbsp отбрасывает
+  те же areaportal-кисти («doesn't touch two areas») и может вернуть ошибку
+  `portalnum > numareaportals` (синтетические порталы есть только в нашем
+  пропатченном vbsp, round-4 в `apply_se_patches.py`).
+- **Оконные рамы упрощены** (только стекло, без средников/подоконников) и
+  сосны — в 2 яруса: вершины и примитивные индексы BSP адресуются 16 битами,
+  движок жёстко держит ≤65536 (ранняя сборка превышала: 93k вершин — игра
+  вылетала при рендере). Сейчас: ~42,8k вершин, ~37k примитивных индексов.
+- Материалы в pakfile лежат **stored** (без сжатия): сжатые записи движок
+  не монтирует (`Incompatible pack file detected! File is compressed`).
 
 ## Состав архива
 
 | Путь | Что это |
 |---|---|
 | `fallsrp_diorama.bsp` | готовая карта (v21, материалы внутри pakfile) |
-| `fallsrp_diorama.vmf` | исходник карты (1467 world-кисть, 171 func_detail, 255 func_lod, 59 дверей, 59 areaportal, 119 light + light_environment, 24 спавна, 5 hint, 2 env_cubemap) |
+| `fallsrp_diorama.vmf` | исходник карты (1467 world-кистей, 1350 detail-кистей в 171 func_detail, 1137 lod-кистей в 255 func_lod, 59 дверей, 59 areaportal, 119 light + light_environment, 24 спавна, 5 hint, 2 env_cubemap) |
 | `materials/fallsrp/*.vmt, *.vtf` | 38 кастомных материалов (35 текстур, процедурные) |
 | `bspzip_list.txt` | список файлов для упаковки материалов в BSP |
 | `tools/*.py` | генераторы: geo, layout, props, parts_city, parts_rural, build_map, validate_map, gen_materials |
@@ -81,7 +90,8 @@ OnOpen/OnClose → `func_areaportal` проёма. Модель указана �
   мелкие и принимаются: кромка навеса лесопилки (`metal_rust/wood_plank`)
   и один стык террасы у моста (`wood_plank/concrete_slab`). Видны только в
   упор; крона хвои исключена из аудита (микроперекрытия листвы допустимы).
-- Нет компилятора Source в песочнице — `.bsp` не входит в архив.
+- Оконные проёмы без рамок-средников (см. ограничения выше) — сознательная
+  жертва ради лимитов вершин/примитивов.
 
 ## Пересборка генератора
 
@@ -107,9 +117,9 @@ bash tools/mkmaprun.sh   # соберёт /tmp/maprun с рантаймом
 ```
 
 Ключевые правки внутри: фикс `PlaneFromPoints` (nillerusr перевёрнутые нормали),
-поднятые лимиты BSP, кламп вместо фатала «Bad surface extents», pthread-порты,
+движковые лимиты BSP (НЕ поднятые — вершины/примитивы адресуются 16 битами, выше 65536 движок крашится), кламп вместо фатала «Bad surface extents», pthread-порты,
 VMPI-off стабы, фикс переполнения буфера сэмплов в vrad (фейсы 127×127),
 толерантность vrad к отсутствию vphysics DLL.
 
 Упаковка материалов в готовый BSP без bspzip: `python3 tools/pack_bsp.py maps/fallsrp_diorama.bsp bspzip_list.txt .`
-(создаёт ZIP и записывает его в LUMP_PAKFILE = 40).
+(создаёт stored-ZIP и записывает его в LUMP_PAKFILE = 40; сжатые записи движок отклоняет).

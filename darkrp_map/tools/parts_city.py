@@ -74,41 +74,22 @@ def wall(m, axis, a0, a1, f0, f1, z0, z1, mat, openings=(), hide_bottom=True,
 
 
 def window_fill(m, axis, center, f0, f1, z0, z1, details):
-    """Стекло + рама + подоконник (func_detail) для окна."""
+    """Стекло для окна (func_detail).
+
+    Рама, средник и подоконник убраны намеренно: каждый такой бокс
+    пересекался со стеной/стеклом и плодил вершины и примитивы сверх
+    жёстких лимитов формата BSP (65536 вершин / примитивных индексов,
+    индексы 16-битные). Глубина проёма в стене читается как рама.
+    """
     w = WIN_W
     a_lo, a_hi = center - w / 2, center + w / 2
-    thick = f1 - f0
     fc = (f0 + f1) / 2
     if axis == "x":
         details.append(m.box(a_lo + 1, a_hi - 1, fc - 2, fc + 2,
                              z0 + 1, z1 - 1, GLASS))
-        # рама: каждая грань на своём сдвиге — без копланарности
-        details.append(m.box(a_lo + 2, a_lo + 7, f0 + 4, f1 - 4,
-                             z0, z0 + 7, METAL))
-        details.append(m.box(a_hi - 7, a_hi - 2, f0 + 4, f1 - 4,
-                             z0, z0 + 7, METAL))
-        details.append(m.box(a_lo + 2, a_hi - 2, f0 + 4, f1 - 4,
-                             z1 - 7, z1, METAL))
-        details.append(m.box(center - 3, center + 3, f0 + 5, f1 - 5,
-                             z0 + 2, z1 - 2, METAL))  # средник
-        # подоконник снаружи (наружная грань стены)
-        out_f = f0 if f0 < (Z0 + 1000) and axis == "x" else f1
-        details.append(m.box(a_lo - 6, a_hi + 6,
-                             min(f0 - 8, f0), max(f1, f1 + 8),
-                             z0 - 6, z0 - 1, SLABM))
     else:
         details.append(m.box(fc - 2, fc + 2, a_lo + 1, a_hi - 1,
                              z0 + 1, z1 - 1, GLASS))
-        details.append(m.box(f0 + 4, f1 - 4, a_lo + 2, a_lo + 7,
-                             z0, z0 + 7, METAL))
-        details.append(m.box(f0 + 4, f1 - 4, a_hi - 7, a_hi - 2,
-                             z0, z0 + 7, METAL))
-        details.append(m.box(f0 + 4, f1 - 4, a_lo + 2, a_hi - 2,
-                             z1 - 7, z1, METAL))
-        details.append(m.box(f0 + 5, f1 - 5, center - 3, center + 3,
-                             z0 + 2, z1 - 2, METAL))
-        details.append(m.box(min(f0 - 8, f0), max(f1, f1 + 8),
-                             a_lo - 6, a_hi + 6, z0 - 6, z0 - 1, SLABM))
 
 
 def _win_centers(a0, a1, doors, floors_z):

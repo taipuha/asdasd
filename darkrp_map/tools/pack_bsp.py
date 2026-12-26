@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""Append a ZIP pakfile (BSP lump 7) to a compiled BSP.
+"""Append a ZIP pakfile (BSP lump 40) to a compiled BSP.
 
 Reads darkrp_map/bspzip_list.txt pairs:  "internal/path" "source/path"
 (source paths are relative to darkrp_map/), builds an in-memory ZIP and
-appends it to the BSP, pointing lump 7 (LUMP_PAKFILE) at it.
+appends it to the BSP, pointing lump 40 (LUMP_PAKFILE) at it.
+Entries MUST be stored (ZIP_STORED): the engine rejects compressed
+pakfile entries ("Incompatible pack file detected! File is compressed").
 
 Usage: python3 pack_bsp.py <map.bsp> [bspzip_list.txt] [base_dir]
 """
@@ -34,7 +36,7 @@ def build_zip(pairs, base_dir):
     import os
     buf = io.BytesIO()
     missing = []
-    with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
+    with zipfile.ZipFile(buf, "w", zipfile.ZIP_STORED) as zf:
         for internal, source in pairs:
             full = os.path.join(base_dir, source)
             if not os.path.isfile(full):
