@@ -1,10 +1,10 @@
 {
   "pack": "FALLS RP — FPS-рескин карты",
   "version": "1.0.0",
-  "generated": "2026-12-27 13:00 UTC",
-  "materials_total_bytes": 696668,
-  "texture_count": 17,
-  "override_count": 46,
+  "generated": "2026-12-27 13:03 UTC",
+  "materials_total_bytes": 564301,
+  "texture_count": 15,
+  "override_count": 39,
   "textures": [
     {
       "texture": "falls/road_asphalt",
@@ -249,16 +249,6 @@
       "vtf_bytes": 43928,
       "overrides": [
         {
-          "material": "glass/glasswindow001a",
-          "kind": "world",
-          "vmt": "glass/glasswindow001a.vmt"
-        },
-        {
-          "material": "glass/glass_polished_001a",
-          "kind": "world",
-          "vmt": "glass/glass_polished_001a.vmt"
-        },
-        {
           "material": "metal/metal_facade_001a",
           "kind": "world",
           "vmt": "metal/metal_facade_001a.vmt"
@@ -283,11 +273,6 @@
           "material": "metal/metal_plate_floor_001a",
           "kind": "world",
           "vmt": "metal/metal_plate_floor_001a.vmt"
-        },
-        {
-          "material": "metal/metal_grate_001a",
-          "kind": "world",
-          "vmt": "metal/metal_grate_001a.vmt"
         }
       ],
       "has_alpha": false
@@ -361,48 +346,6 @@
       "has_alpha": false
     },
     {
-      "texture": "falls/ground_grass",
-      "generator": "grass_ground",
-      "format": "DXT1",
-      "resolution": 256,
-      "seed": 21,
-      "vtf_bytes": 43928,
-      "overrides": [
-        {
-          "material": "grass/grass_lush_001a",
-          "kind": "world",
-          "vmt": "grass/grass_lush_001a.vmt"
-        },
-        {
-          "material": "grass/grass_001a",
-          "kind": "world",
-          "vmt": "grass/grass_001a.vmt"
-        }
-      ],
-      "has_alpha": false
-    },
-    {
-      "texture": "falls/fence_chainlink",
-      "generator": "chainlink",
-      "format": "DXT5",
-      "resolution": 256,
-      "seed": 2,
-      "vtf_bytes": 87760,
-      "overrides": [
-        {
-          "material": "metal/chainlink_001a",
-          "kind": "model",
-          "vmt": "metal/chainlink_001a.vmt"
-        },
-        {
-          "material": "metal/metal_fence_001a",
-          "kind": "model",
-          "vmt": "metal/metal_fence_001a.vmt"
-        }
-      ],
-      "has_alpha": true
-    },
-    {
       "texture": "falls/prop_tarps",
       "generator": "tarps",
       "format": "DXT1",
@@ -424,5 +367,7 @@
       "has_alpha": false
     }
   ],
-  "build_seconds": 1.18
+  "compliance_dropped": [],
+  "compliance_dropped_count": 0,
+  "build_seconds": 0.96
 }

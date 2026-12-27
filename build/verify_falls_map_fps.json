@@ -1,10 +1,10 @@
 {
   "root": "garrysmod/addons/falls_map_fps/materials",
-  "vtf_ok": 17,
-  "vmt_ok": 46,
+  "vtf_ok": 15,
+  "vmt_ok": 39,
   "problems": [],
   "cross": {
-    "vtflib_ok": 17,
+    "vtflib_ok": 15,
     "vtflib_mismatch": 0,
     "vtflib_unreadable": 0
   }

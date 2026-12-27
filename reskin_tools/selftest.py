@@ -204,6 +204,22 @@ light
                "metal/metalfloor001a"} <= mats, ", ".join(sorted(mats)))
 
 
+def test_compliance() -> None:
+    print("compliance (что нельзя перекрывать):")
+    from . import compliance
+    bad = ["glass/glasswindow001a", "metal/chainlink_001a", "grass/grass_lush_001a",
+           "tools/toolsnodraw", "skybox/sky_day01_01", "signs/shop_sign_01",
+           "models/weapons/w_pistol/police_badge"]
+    good = ["concrete/concrete_floor_wet_001a", "roads/road_001a", "brick/brick_wall_001a",
+            "metal/metalfloor001a", "wood/woodfloor001a", "tile/tile_floor_001a"]
+    block = [m for m in bad if compliance.violation(m) is None]
+    allow = [m for m in good if compliance.violation(m)]
+    check("прозрачные/служебные/вывески блокируются", not block, ", ".join(block))
+    check("обычные материалы покрытия не попадают под блок", not allow, ", ".join(allow))
+    check("$translucent/$alphatest в списке запрещённых ключей",
+          {"$translucent", "$alphatest"} <= compliance.FORBIDDEN_VMT_KEYS)
+
+
 def test_pack_and_verify() -> None:
     print("build_pack + verify (сборка и проверка):")
     manifest = {
@@ -239,6 +255,7 @@ def main() -> int:
     test_vtf()
     test_vmt()
     test_scan_bsp()
+    test_compliance()
     test_pack_and_verify()
     print()
     if FAILS:

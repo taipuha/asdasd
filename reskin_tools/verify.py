@@ -26,7 +26,9 @@ from . import vtf
 EXPENSIVE_KEYS = {"$bumpmap", "$normalmap", "$phong", "$phongtint", "$phongexponent",
                   "$phongboost", "$envmap", "$envmapmask", "$detail", "$parallaxmap",
                   "$refract", "$rimlight"}
-SEE_THROUGH_KEYS = {"$translucent", "$alphatest", "$alpha", "$selfillum"}
+from . import compliance
+
+SEE_THROUGH_KEYS = compliance.FORBIDDEN_VMT_KEYS
 
 try:                                     # pragma: no cover
     from . import vmt

@@ -1,7 +1,7 @@
 {
   "pack": "FALLS RP — FPS-рескин скинов (личная форма/одежда)",
   "version": "1.0.0",
-  "generated": "2026-12-27 13:00 UTC",
+  "generated": "2026-12-27 13:03 UTC",
   "materials_total_bytes": 320454,
   "texture_count": 8,
   "override_count": 16,
@@ -175,5 +175,7 @@
       "has_alpha": false
     }
   ],
-  "build_seconds": 0.6
+  "compliance_dropped": [],
+  "compliance_dropped_count": 0,
+  "build_seconds": 0.56
 }

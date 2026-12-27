@@ -86,7 +86,11 @@ Valve-тулзыисторически не находили ресурсы, л�
    (`resource_offset + Σ block_size(mip_i) == filesize`);
 2. каждый `.vmt`: `$basetexture` → существует, нет `EXPENSIVE_KEYS`, нет `Proxies`,
    нет просвечивающих ключей вне белого списка;
-3. если установлен `pyvtflib` (VTFLib 1.3.2 — та же библиотека, что в VTFEdit):
+3. `compliance.py`: имя материала перекрываемого пути не должно попадать под
+   прозрачные (`glass`, `chainlink`, `grass`, `grate`…), служебные (`tools`, `clip`,
+   `sky`…) и «знаковые» (`sign`, `logo`, `badge`, `livery`…) — такие переопределения
+   снимаются ещё на сборке и попадают в отчёт как `compliance_dropped`;
+4. если установлен `pyvtflib` (VTFLib 1.3.2 — та же библиотека, что в VTFEdit):
    файл читается эталонной библиотекой, **её** `compute_image_size()` и
    `compute_mipmap_size()` совпадают с нашими байтами, а `image_as_rgba8888()`
    декодируется без ошибок.
@@ -94,7 +98,7 @@ Valve-тулзыисторически не находили ресурсы, л�
 Итог на поставленных паках:
 
 ```
-falls_map_fps     .vtf 17/17  .vmt 46/46  VTFLib: ok=17 mismatch=0 unreadable=0
+falls_map_fps     .vtf 15/15  .vmt 39/39  VTFLib: ok=15 mismatch=0 unreadable=0
 falls_skins       .vtf  8/8   .vmt 16/16  VTFLib: ok=8  mismatch=0 unreadable=0
 falls_transport   .vtf  9/9   .vmt 18/18  VTFLib: ok=9  mismatch=0 unreadable=0
 lite_addon demo: 37.34 MiB → 0.42 MiB (−98.9%), 69.34 MiB → 1.67 MiB (−97.6%)

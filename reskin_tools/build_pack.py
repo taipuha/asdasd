@@ -15,7 +15,7 @@ import json
 import time
 from pathlib import Path
 
-from . import texgen, vmt, vtf
+from . import compliance, texgen, vmt, vtf
 
 SHADER_BY_KIND = {
     "world": "LightmappedGeneric",     # браши карты
@@ -28,6 +28,7 @@ SHADER_BY_KIND = {
 def build(manifest: dict, out_dir: Path, *, dry_run: bool = False, quiet: bool = False) -> dict:
     defaults = manifest.get("defaults", {})
     entries_report: list[dict] = []
+    dropped_all: list[dict] = []
     t0 = time.time()
     total_bytes = 0
 
@@ -50,8 +51,13 @@ def build(manifest: dict, out_dir: Path, *, dry_run: bool = False, quiet: bool =
         vtf_bytes = vtf_path.stat().st_size
         total_bytes += vtf_bytes
 
+        kept, dropped = compliance.filter_overrides(entry.get("overrides", []),
+                                                     allow_identity=bool(entry.get("allow_identity")))
+        for mat, why in dropped:
+            print(f"    ⚠ пропущено переопределение {mat}: {why}")
+            dropped_all.append({"material": mat, "reason": why, "texture": name})
         overrides = []
-        for ov in entry.get("overrides", []):
+        for ov in kept:
             material = ov["material"]
             kind = ov.get("kind", "world")
             shader = ov.get("shader") or SHADER_BY_KIND.get(kind, "LightmappedGeneric")
@@ -86,6 +92,8 @@ def build(manifest: dict, out_dir: Path, *, dry_run: bool = False, quiet: bool =
         "texture_count": len(entries_report),
         "override_count": sum(len(e["overrides"]) for e in entries_report),
         "textures": entries_report,
+        "compliance_dropped": dropped_all,
+        "compliance_dropped_count": len(dropped_all),
         "build_seconds": round(time.time() - t0, 2),
     }
 
@@ -113,6 +121,8 @@ def main(argv: list[str] | None = None) -> int:
     if not args.dry_run:
         print(f"\nИтого: текстур {report['texture_count']}, материалов перекрыто "
               f"{report['override_count']}, размер {report['materials_total_bytes'] / 1024:.1f} KiB")
+        if report["compliance_dropped_count"]:
+            print(f"заблокировано правилами: {report['compliance_dropped_count']}")
     return 0
 
 
