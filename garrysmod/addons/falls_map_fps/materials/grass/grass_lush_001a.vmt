@@ -1,0 +1,5 @@
+"LightmappedGeneric"
+{
+    "$basetexture" "falls/ground_grass"
+    "$surfaceprop" "grass"
+}

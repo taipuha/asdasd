@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "falls/fence_chainlink"
+    "$surfaceprop" "chain"
+    "$model" "1"
+}

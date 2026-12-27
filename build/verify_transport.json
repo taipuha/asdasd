@@ -1,0 +1,11 @@
+{
+  "root": "garrysmod/addons/falls_transport/materials",
+  "vtf_ok": 10,
+  "vmt_ok": 5,
+  "problems": [],
+  "cross": {
+    "vtflib_ok": 10,
+    "vtflib_mismatch": 0,
+    "vtflib_unreadable": 0
+  }
+}

@@ -1,0 +1,428 @@
+{
+  "pack": "FALLS RP — FPS-рескин карты",
+  "version": "1.0.0",
+  "generated": "2026-12-27 13:00 UTC",
+  "materials_total_bytes": 696668,
+  "texture_count": 17,
+  "override_count": 46,
+  "textures": [
+    {
+      "texture": "falls/road_asphalt",
+      "generator": "asphalt",
+      "format": "DXT1",
+      "resolution": 256,
+      "seed": 11,
+      "vtf_bytes": 43928,
+      "overrides": [
+        {
+          "material": "concrete/concrete_floor_wet_001a",
+          "kind": "world",
+          "vmt": "concrete/concrete_floor_wet_001a.vmt"
+        },
+        {
+          "material": "concrete/concrete_floor_dirty_004a",
+          "kind": "world",
+          "vmt": "concrete/concrete_floor_dirty_004a.vmt"
+        },
+        {
+          "material": "concrete/asphalt_001a",
+          "kind": "world",
+          "vmt": "concrete/asphalt_001a.vmt"
+        },
+        {
+          "material": "roads/road_001a",
+          "kind": "world",
+          "vmt": "roads/road_001a.vmt"
+        },
+        {
+          "material": "roads/asphalt_01",
+          "kind": "world",
+          "vmt": "roads/asphalt_01.vmt"
+        }
+      ],
+      "has_alpha": false
+    },
+    {
+      "texture": "falls/road_asphalt_patch",
+      "generator": "asphalt",
+      "format": "DXT1",
+      "resolution": 128,
+      "seed": 27,
+      "vtf_bytes": 11160,
+      "overrides": [
+        {
+          "material": "concrete/concrete_floor_dirty_002a",
+          "kind": "world",
+          "vmt": "concrete/concrete_floor_dirty_002a.vmt"
+        },
+        {
+          "material": "concrete/road_patch_01",
+          "kind": "world",
+          "vmt": "concrete/road_patch_01.vmt"
+        }
+      ],
+      "has_alpha": false
+    },
+    {
+      "texture": "falls/sidewalk_concrete",
+      "generator": "concrete_floor",
+      "format": "DXT1",
+      "resolution": 256,
+      "seed": 5,
+      "vtf_bytes": 43928,
+      "overrides": [
+        {
+          "material": "concrete/concrete_floor_001a",
+          "kind": "world",
+          "vmt": "concrete/concrete_floor_001a.vmt"
+        },
+        {
+          "material": "concrete/concrete_pavement_001a",
+          "kind": "world",
+          "vmt": "concrete/concrete_pavement_001a.vmt"
+        },
+        {
+          "material": "concrete/pavement_01",
+          "kind": "world",
+          "vmt": "concrete/pavement_01.vmt"
+        },
+        {
+          "material": "concrete/concrete_sidewalk_001a",
+          "kind": "world",
+          "vmt": "concrete/concrete_sidewalk_001a.vmt"
+        }
+      ],
+      "has_alpha": false
+    },
+    {
+      "texture": "falls/floor_hospital",
+      "generator": "tiles",
+      "format": "DXT1",
+      "resolution": 256,
+      "seed": 8,
+      "vtf_bytes": 43928,
+      "overrides": [
+        {
+          "material": "concrete/concrete_floor_hospital_001a",
+          "kind": "world",
+          "vmt": "concrete/concrete_floor_hospital_001a.vmt"
+        },
+        {
+          "material": "tile/tile_floor_001a",
+          "kind": "world",
+          "vmt": "tile/tile_floor_001a.vmt"
+        },
+        {
+          "material": "tile/floor_tile_01",
+          "kind": "world",
+          "vmt": "tile/floor_tile_01.vmt"
+        }
+      ],
+      "has_alpha": false
+    },
+    {
+      "texture": "falls/wall_concrete",
+      "generator": "concrete_wall",
+      "format": "DXT1",
+      "resolution": 256,
+      "seed": 19,
+      "vtf_bytes": 43928,
+      "overrides": [
+        {
+          "material": "concrete/concrete_wall_001a",
+          "kind": "world",
+          "vmt": "concrete/concrete_wall_001a.vmt"
+        },
+        {
+          "material": "concrete/concrete_wall_002a",
+          "kind": "world",
+          "vmt": "concrete/concrete_wall_002a.vmt"
+        },
+        {
+          "material": "concrete/concrete_wall_dirty_001a",
+          "kind": "world",
+          "vmt": "concrete/concrete_wall_dirty_001a.vmt"
+        }
+      ],
+      "has_alpha": false
+    },
+    {
+      "texture": "falls/wall_plaster",
+      "generator": "plaster",
+      "format": "DXT1",
+      "resolution": 256,
+      "seed": 31,
+      "vtf_bytes": 43928,
+      "overrides": [
+        {
+          "material": "plaster/plaster_wall_001a",
+          "kind": "world",
+          "vmt": "plaster/plaster_wall_001a.vmt"
+        },
+        {
+          "material": "plaster/plaster_001a",
+          "kind": "world",
+          "vmt": "plaster/plaster_001a.vmt"
+        },
+        {
+          "material": "textures/plaster01",
+          "kind": "world",
+          "vmt": "textures/plaster01.vmt"
+        }
+      ],
+      "has_alpha": false
+    },
+    {
+      "texture": "falls/wall_painted_a",
+      "generator": "painted_wall",
+      "format": "DXT1",
+      "resolution": 128,
+      "seed": 42,
+      "vtf_bytes": 11160,
+      "overrides": [
+        {
+          "material": "paint/wall_paint_001a",
+          "kind": "world",
+          "vmt": "paint/wall_paint_001a.vmt"
+        },
+        {
+          "material": "concrete/wall_paint_01",
+          "kind": "world",
+          "vmt": "concrete/wall_paint_01.vmt"
+        }
+      ],
+      "has_alpha": false
+    },
+    {
+      "texture": "falls/wall_brick",
+      "generator": "brick",
+      "format": "DXT1",
+      "resolution": 256,
+      "seed": 3,
+      "vtf_bytes": 43928,
+      "overrides": [
+        {
+          "material": "brick/brick_wall_001a",
+          "kind": "world",
+          "vmt": "brick/brick_wall_001a.vmt"
+        },
+        {
+          "material": "brick/brick_001a",
+          "kind": "world",
+          "vmt": "brick/brick_001a.vmt"
+        },
+        {
+          "material": "brick/bricks01f",
+          "kind": "world",
+          "vmt": "brick/bricks01f.vmt"
+        }
+      ],
+      "has_alpha": false
+    },
+    {
+      "texture": "falls/wall_stone",
+      "generator": "rock",
+      "format": "DXT1",
+      "resolution": 256,
+      "seed": 17,
+      "vtf_bytes": 43928,
+      "overrides": [
+        {
+          "material": "rocks/rock_wall_001a",
+          "kind": "world",
+          "vmt": "rocks/rock_wall_001a.vmt"
+        },
+        {
+          "material": "stone/stone_wall_01",
+          "kind": "world",
+          "vmt": "stone/stone_wall_01.vmt"
+        }
+      ],
+      "has_alpha": false
+    },
+    {
+      "texture": "falls/facade_glass",
+      "generator": "glass_facade",
+      "format": "DXT1",
+      "resolution": 256,
+      "seed": 6,
+      "vtf_bytes": 43928,
+      "overrides": [
+        {
+          "material": "glass/glasswindow001a",
+          "kind": "world",
+          "vmt": "glass/glasswindow001a.vmt"
+        },
+        {
+          "material": "glass/glass_polished_001a",
+          "kind": "world",
+          "vmt": "glass/glass_polished_001a.vmt"
+        },
+        {
+          "material": "metal/metal_facade_001a",
+          "kind": "world",
+          "vmt": "metal/metal_facade_001a.vmt"
+        }
+      ],
+      "has_alpha": false
+    },
+    {
+      "texture": "falls/metal_floor",
+      "generator": "metal_plate",
+      "format": "DXT1",
+      "resolution": 256,
+      "seed": 23,
+      "vtf_bytes": 43928,
+      "overrides": [
+        {
+          "material": "metal/metalfloor001a",
+          "kind": "world",
+          "vmt": "metal/metalfloor001a.vmt"
+        },
+        {
+          "material": "metal/metal_plate_floor_001a",
+          "kind": "world",
+          "vmt": "metal/metal_plate_floor_001a.vmt"
+        },
+        {
+          "material": "metal/metal_grate_001a",
+          "kind": "world",
+          "vmt": "metal/metal_grate_001a.vmt"
+        }
+      ],
+      "has_alpha": false
+    },
+    {
+      "texture": "falls/wood_floor",
+      "generator": "wood_planks",
+      "format": "DXT1",
+      "resolution": 256,
+      "seed": 12,
+      "vtf_bytes": 43928,
+      "overrides": [
+        {
+          "material": "wood/woodfloor001a",
+          "kind": "world",
+          "vmt": "wood/woodfloor001a.vmt"
+        },
+        {
+          "material": "wood/planks_001a",
+          "kind": "world",
+          "vmt": "wood/planks_001a.vmt"
+        }
+      ],
+      "has_alpha": false
+    },
+    {
+      "texture": "falls/roof_shingle",
+      "generator": "roof_shingles",
+      "format": "DXT1",
+      "resolution": 256,
+      "seed": 44,
+      "vtf_bytes": 43928,
+      "overrides": [
+        {
+          "material": "roof/roof_shingle_001a",
+          "kind": "world",
+          "vmt": "roof/roof_shingle_001a.vmt"
+        },
+        {
+          "material": "metal/roof_metal_001a",
+          "kind": "world",
+          "vmt": "metal/roof_metal_001a.vmt"
+        }
+      ],
+      "has_alpha": false
+    },
+    {
+      "texture": "falls/ground_gravel",
+      "generator": "gravel",
+      "format": "DXT1",
+      "resolution": 256,
+      "seed": 9,
+      "vtf_bytes": 43928,
+      "overrides": [
+        {
+          "material": "dirt/dirt_001a",
+          "kind": "world",
+          "vmt": "dirt/dirt_001a.vmt"
+        },
+        {
+          "material": "gravel/gravel_001a",
+          "kind": "world",
+          "vmt": "gravel/gravel_001a.vmt"
+        },
+        {
+          "material": "sand/sand_floor_001a",
+          "kind": "world",
+          "vmt": "sand/sand_floor_001a.vmt"
+        }
+      ],
+      "has_alpha": false
+    },
+    {
+      "texture": "falls/ground_grass",
+      "generator": "grass_ground",
+      "format": "DXT1",
+      "resolution": 256,
+      "seed": 21,
+      "vtf_bytes": 43928,
+      "overrides": [
+        {
+          "material": "grass/grass_lush_001a",
+          "kind": "world",
+          "vmt": "grass/grass_lush_001a.vmt"
+        },
+        {
+          "material": "grass/grass_001a",
+          "kind": "world",
+          "vmt": "grass/grass_001a.vmt"
+        }
+      ],
+      "has_alpha": false
+    },
+    {
+      "texture": "falls/fence_chainlink",
+      "generator": "chainlink",
+      "format": "DXT5",
+      "resolution": 256,
+      "seed": 2,
+      "vtf_bytes": 87760,
+      "overrides": [
+        {
+          "material": "metal/chainlink_001a",
+          "kind": "model",
+          "vmt": "metal/chainlink_001a.vmt"
+        },
+        {
+          "material": "metal/metal_fence_001a",
+          "kind": "model",
+          "vmt": "metal/metal_fence_001a.vmt"
+        }
+      ],
+      "has_alpha": true
+    },
+    {
+      "texture": "falls/prop_tarps",
+      "generator": "tarps",
+      "format": "DXT1",
+      "resolution": 128,
+      "seed": 33,
+      "vtf_bytes": 11160,
+      "overrides": [
+        {
+          "material": "fabric/tarp_001a",
+          "kind": "model",
+          "vmt": "fabric/tarp_001a.vmt"
+        },
+        {
+          "material": "metal/trash_dumpster_001a",
+          "kind": "model",
+          "vmt": "metal/trash_dumpster_001a.vmt"
+        }
+      ],
+      "has_alpha": false
+    }
+  ],
+  "build_seconds": 1.18
+}

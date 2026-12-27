@@ -1,0 +1,236 @@
+{
+  "pack": "FALLS RP — FPS-рескин транспорта",
+  "version": "1.0.0",
+  "reskin_dir": "falls_transport",
+  "defaults": {
+    "size": 256,
+    "format": "DXT1"
+  },
+  "textures": [
+    {
+      "name": "falls_transport/body_police_blue",
+      "gen": "car_paint",
+      "size": 512,
+      "format": "DXT1",
+      "seed": 201,
+      "params": {
+        "base": [
+          26,
+          44,
+          116
+        ]
+      },
+      "overrides": [
+        {
+          "material": "vehicles/police_body",
+          "kind": "model",
+          "surfaceprop": "metal"
+        },
+        {
+          "material": "models/vehicles/police_car_body",
+          "kind": "model",
+          "surfaceprop": "metal"
+        },
+        {
+          "material": "vehicles/sentinel_police_body",
+          "kind": "model",
+          "surfaceprop": "metal"
+        }
+      ]
+    },
+    {
+      "name": "falls_transport/body_police_white",
+      "gen": "car_paint",
+      "size": 512,
+      "format": "DXT1",
+      "seed": 202,
+      "params": {
+        "base": [
+          222,
+          222,
+          224
+        ],
+        "panel": false
+      },
+      "overrides": [
+        {
+          "material": "vehicles/police_body_white",
+          "kind": "model",
+          "surfaceprop": "metal"
+        },
+        {
+          "material": "vehicles/sentinel_police_top",
+          "kind": "model",
+          "surfaceprop": "metal"
+        }
+      ]
+    },
+    {
+      "name": "falls_transport/body_taxi_yellow",
+      "gen": "car_paint",
+      "size": 512,
+      "format": "DXT1",
+      "seed": 203,
+      "params": {
+        "base": [
+          222,
+          172,
+          26
+        ]
+      },
+      "overrides": [
+        {
+          "material": "vehicles/taxi_body",
+          "kind": "model",
+          "surfaceprop": "metal"
+        },
+        {
+          "material": "models/vehicles/taxi_body",
+          "kind": "model",
+          "surfaceprop": "metal"
+        }
+      ]
+    },
+    {
+      "name": "falls_transport/body_ambulance",
+      "gen": "car_paint",
+      "size": 512,
+      "format": "DXT1",
+      "seed": 204,
+      "params": {
+        "base": [
+          226,
+          228,
+          230
+        ],
+        "panel": true
+      },
+      "overrides": [
+        {
+          "material": "vehicles/ambulance_body",
+          "kind": "model",
+          "surfaceprop": "metal"
+        }
+      ]
+    },
+    {
+      "name": "falls_transport/trim_black",
+      "gen": "car_paint",
+      "size": 256,
+      "format": "DXT1",
+      "seed": 205,
+      "params": {
+        "base": [
+          28,
+          28,
+          30
+        ],
+        "flake": false,
+        "panel": false
+      },
+      "overrides": [
+        {
+          "material": "vehicles/trim_black",
+          "kind": "model",
+          "surfaceprop": "plastic"
+        },
+        {
+          "material": "vehicles/bumper",
+          "kind": "model",
+          "surfaceprop": "plastic"
+        }
+      ]
+    },
+    {
+      "name": "falls_transport/wheel_disc",
+      "gen": "brushed_metal",
+      "size": 256,
+      "format": "DXT1",
+      "seed": 206,
+      "params": {
+        "base": [
+          156,
+          158,
+          162
+        ]
+      },
+      "overrides": [
+        {
+          "material": "vehicles/wheel_chrome",
+          "kind": "model",
+          "surfaceprop": "metal"
+        },
+        {
+          "material": "vehicles/tire_chrome",
+          "kind": "model",
+          "surfaceprop": "metal"
+        }
+      ]
+    },
+    {
+      "name": "falls_transport/wheel_tread",
+      "gen": "tire_tread",
+      "size": 256,
+      "format": "DXT1",
+      "seed": 207,
+      "overrides": [
+        {
+          "material": "vehicles/tire",
+          "kind": "model",
+          "surfaceprop": "rubber"
+        },
+        {
+          "material": "vehicles/wheel_tire",
+          "kind": "model",
+          "surfaceprop": "rubber"
+        }
+      ]
+    },
+    {
+      "name": "falls_transport/interior",
+      "gen": "upholstery",
+      "size": 256,
+      "format": "DXT1",
+      "seed": 208,
+      "params": {
+        "base": [
+          56,
+          54,
+          54
+        ]
+      },
+      "overrides": [
+        {
+          "material": "vehicles/interior",
+          "kind": "model",
+          "surfaceprop": "plastic"
+        },
+        {
+          "material": "vehicles/seat",
+          "kind": "model",
+          "surfaceprop": "plastic"
+        }
+      ]
+    },
+    {
+      "name": "falls_transport/carbon",
+      "gen": "carbon_fibre",
+      "size": 256,
+      "format": "DXT1",
+      "seed": 209,
+      "overrides": [
+        {
+          "material": "vehicles/carbon",
+          "kind": "model",
+          "surfaceprop": "plastic"
+        },
+        {
+          "material": "vehicles/taxi_carbon",
+          "kind": "model",
+          "surfaceprop": "plastic"
+        }
+      ]
+    }
+  ],
+  "note": "Стёкла/фары intentionally НЕ перекрываются: прозрачные заменки текстур запрещены правилами сервера. Заодно это безопаснее для FPS — $translucent добавляет второй проход отрисовки."
+}

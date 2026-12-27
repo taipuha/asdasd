@@ -1,0 +1,5 @@
+"LightmappedGeneric"
+{
+    "$basetexture" "falls/road_asphalt_patch"
+    "$surfaceprop" "asphalt"
+}

@@ -1,0 +1,227 @@
+{
+  "pack": "FALLS RP — FPS-рескин карты",
+  "version": "1.0.0",
+  "note": "Имена материалов ниже — типовые имена HL2/CS:S-подобных городских карт. Они безопасны: .vmt на несуществующий текстурный путь просто не загружается. ТОЧНЫЙ список имён твоей карты даёт scan_bsp.py + autoname.py — прогони конвейер на своём .bsp и получаешь покрытие 1:1.",
+  "reskin_dir": "falls",
+  "defaults": {
+    "size": 256,
+    "format": "DXT1"
+  },
+  "textures": [
+    {
+      "name": "falls/road_asphalt",
+      "gen": "asphalt",
+      "size": 256,
+      "format": "DXT1",
+      "seed": 11,
+      "params": { "base": 92 },
+      "overrides": [
+        { "material": "concrete/concrete_floor_wet_001a", "surfaceprop": "asphalt" },
+        { "material": "concrete/concrete_floor_dirty_004a", "surfaceprop": "asphalt" },
+        { "material": "concrete/asphalt_001a", "surfaceprop": "asphalt" },
+        { "material": "roads/road_001a", "surfaceprop": "asphalt" },
+        { "material": "roads/asphalt_01", "surfaceprop": "asphalt" }
+      ]
+    },
+    {
+      "name": "falls/road_asphalt_patch",
+      "gen": "asphalt",
+      "size": 128,
+      "format": "DXT1",
+      "seed": 27,
+      "params": { "base": 84, "cracks": true },
+      "overrides": [
+        { "material": "concrete/concrete_floor_dirty_002a", "surfaceprop": "asphalt" },
+        { "material": "concrete/road_patch_01", "surfaceprop": "asphalt" }
+      ]
+    },
+    {
+      "name": "falls/sidewalk_concrete",
+      "gen": "concrete_floor",
+      "size": 256,
+      "format": "DXT1",
+      "seed": 5,
+      "params": { "base": 142 },
+      "overrides": [
+        { "material": "concrete/concrete_floor_001a", "surfaceprop": "concrete" },
+        { "material": "concrete/concrete_pavement_001a", "surfaceprop": "concrete" },
+        { "material": "concrete/pavement_01", "surfaceprop": "concrete" },
+        { "material": "concrete/concrete_sidewalk_001a", "surfaceprop": "concrete" }
+      ]
+    },
+    {
+      "name": "falls/floor_hospital",
+      "gen": "tiles",
+      "size": 256,
+      "format": "DXT1",
+      "seed": 8,
+      "params": { "count": 4, "base": [188, 190, 186] },
+      "overrides": [
+        { "material": "concrete/concrete_floor_hospital_001a", "surfaceprop": "tile" },
+        { "material": "tile/tile_floor_001a", "surfaceprop": "tile" },
+        { "material": "tile/floor_tile_01", "surfaceprop": "tile" }
+      ]
+    },
+    {
+      "name": "falls/wall_concrete",
+      "gen": "concrete_wall",
+      "size": 256,
+      "format": "DXT1",
+      "seed": 19,
+      "params": { "base": 148 },
+      "overrides": [
+        { "material": "concrete/concrete_wall_001a", "surfaceprop": "concrete" },
+        { "material": "concrete/concrete_wall_002a", "surfaceprop": "concrete" },
+        { "material": "concrete/concrete_wall_dirty_001a", "surfaceprop": "concrete" }
+      ]
+    },
+    {
+      "name": "falls/wall_plaster",
+      "gen": "plaster",
+      "size": 256,
+      "format": "DXT1",
+      "seed": 31,
+      "params": { "base": 192 },
+      "overrides": [
+        { "material": "plaster/plaster_wall_001a", "surfaceprop": "plaster" },
+        { "material": "plaster/plaster_001a", "surfaceprop": "plaster" },
+        { "material": "textures/plaster01", "surfaceprop": "plaster" }
+      ]
+    },
+    {
+      "name": "falls/wall_painted_a",
+      "gen": "painted_wall",
+      "size": 128,
+      "format": "DXT1",
+      "seed": 42,
+      "params": { "base": [172, 162, 142] },
+      "overrides": [
+        { "material": "paint/wall_paint_001a", "surfaceprop": "plaster" },
+        { "material": "concrete/wall_paint_01", "surfaceprop": "plaster" }
+      ]
+    },
+    {
+      "name": "falls/wall_brick",
+      "gen": "brick",
+      "size": 256,
+      "format": "DXT1",
+      "seed": 3,
+      "params": { "rows": 8, "color": [146, 80, 64] },
+      "overrides": [
+        { "material": "brick/brick_wall_001a", "surfaceprop": "brick" },
+        { "material": "brick/brick_001a", "surfaceprop": "brick" },
+        { "material": "brick/bricks01f", "surfaceprop": "brick" }
+      ]
+    },
+    {
+      "name": "falls/wall_stone",
+      "gen": "rock",
+      "size": 256,
+      "format": "DXT1",
+      "seed": 17,
+      "params": { "base": 116 },
+      "overrides": [
+        { "material": "rocks/rock_wall_001a", "surfaceprop": "stone" },
+        { "material": "stone/stone_wall_01", "surfaceprop": "stone" }
+      ]
+    },
+    {
+      "name": "falls/facade_glass",
+      "gen": "glass_facade",
+      "size": 256,
+      "format": "DXT1",
+      "seed": 6,
+      "params": { "cols": 4, "rows": 4, "dark": [30, 38, 48] },
+      "overrides": [
+        { "material": "glass/glasswindow001a", "surfaceprop": "glass" },
+        { "material": "glass/glass_polished_001a", "surfaceprop": "glass" },
+        { "material": "metal/metal_facade_001a", "surfaceprop": "metal" }
+      ]
+    },
+    {
+      "name": "falls/metal_floor",
+      "gen": "metal_plate",
+      "size": 256,
+      "format": "DXT1",
+      "seed": 23,
+      "params": { "base": 116 },
+      "overrides": [
+        { "material": "metal/metalfloor001a", "surfaceprop": "metal" },
+        { "material": "metal/metal_plate_floor_001a", "surfaceprop": "metal" },
+        { "material": "metal/metal_grate_001a", "surfaceprop": "metal" }
+      ]
+    },
+    {
+      "name": "falls/wood_floor",
+      "gen": "wood_planks",
+      "size": 256,
+      "format": "DXT1",
+      "seed": 12,
+      "params": { "base": [118, 84, 54], "planks": 5 },
+      "overrides": [
+        { "material": "wood/woodfloor001a", "surfaceprop": "wood" },
+        { "material": "wood/planks_001a", "surfaceprop": "wood" }
+      ]
+    },
+    {
+      "name": "falls/roof_shingle",
+      "gen": "roof_shingles",
+      "size": 256,
+      "format": "DXT1",
+      "seed": 44,
+      "params": { "base": [92, 88, 86] },
+      "overrides": [
+        { "material": "roof/roof_shingle_001a", "surfaceprop": "wood" },
+        { "material": "metal/roof_metal_001a", "surfaceprop": "metal" }
+      ]
+    },
+    {
+      "name": "falls/ground_gravel",
+      "gen": "gravel",
+      "size": 256,
+      "format": "DXT1",
+      "seed": 9,
+      "params": { "base": 126 },
+      "overrides": [
+        { "material": "dirt/dirt_001a", "surfaceprop": "gravel" },
+        { "material": "gravel/gravel_001a", "surfaceprop": "gravel" },
+        { "material": "sand/sand_floor_001a", "surfaceprop": "sand" }
+      ]
+    },
+    {
+      "name": "falls/ground_grass",
+      "gen": "grass_ground",
+      "size": 256,
+      "format": "DXT1",
+      "seed": 21,
+      "params": { "base": [76, 102, 54] },
+      "overrides": [
+        { "material": "grass/grass_lush_001a", "surfaceprop": "grass" },
+        { "material": "grass/grass_001a", "surfaceprop": "grass" }
+      ]
+    },
+    {
+      "name": "falls/fence_chainlink",
+      "gen": "chainlink",
+      "size": 256,
+      "format": "DXT5",
+      "seed": 2,
+      "overrides": [
+        { "material": "metal/chainlink_001a", "kind": "model", "surfaceprop": "chain" },
+        { "material": "metal/metal_fence_001a", "kind": "model", "surfaceprop": "chain" }
+      ]
+    },
+    {
+      "name": "falls/prop_tarps",
+      "gen": "tarps",
+      "size": 128,
+      "format": "DXT1",
+      "seed": 33,
+      "params": { "base": [92, 104, 84] },
+      "overrides": [
+        { "material": "fabric/tarp_001a", "kind": "model", "surfaceprop": "wood" },
+        { "material": "metal/trash_dumpster_001a", "kind": "model", "surfaceprop": "metal" }
+      ]
+    }
+  ]
+}

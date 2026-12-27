@@ -1,0 +1,13 @@
+{
+  "title": "FALLS RP — FPS-рескин скинов (личная форма/одежда)",
+  "type": "other",
+  "tags": [
+    "Roleplay",
+    "Build"
+  ],
+  "ignore": [
+    "*.psd",
+    "*.txt",
+    "README*"
+  ]
+}

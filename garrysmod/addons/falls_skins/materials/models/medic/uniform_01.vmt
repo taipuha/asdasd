@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "falls_skins/fabric_medic"
+    "$surfaceprop" "flesh"
+    "$model" "1"
+}

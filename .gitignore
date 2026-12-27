@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+dist/
+examples/heavy_skins/
+examples/heavy_transport/
+build/tmp/
+.DS_Store
+build/selftest_lite/

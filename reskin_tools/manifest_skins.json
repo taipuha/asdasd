@@ -1,0 +1,102 @@
+{
+  "pack": "FALLS RP — FPS-рескин скинов (личная форма/одежда)",
+  "version": "1.0.0",
+  "reskin_dir": "falls_skins",
+  "defaults": { "size": 256, "format": "DXT1" },
+  "textures": [
+    {
+      "name": "falls_skins/uniform_dark",
+      "gen": "uniform_cloth",
+      "size": 256,
+      "format": "DXT1",
+      "seed": 101,
+      "params": { "base": [56, 70, 94] },
+      "overrides": [
+        { "material": "models/falls_skins/uniform_dark", "kind": "model", "surfaceprop": "flesh" },
+        { "material": "models/security/uniform_01", "kind": "model", "surfaceprop": "flesh" },
+        { "material": "models/police/uniform_01", "kind": "model", "surfaceprop": "flesh" }
+      ]
+    },
+    {
+      "name": "falls_skins/uniform_tan",
+      "gen": "uniform_cloth",
+      "size": 256,
+      "format": "DXT1",
+      "seed": 102,
+      "params": { "base": [126, 112, 86] },
+      "overrides": [
+        { "material": "models/falls_skins/uniform_tan", "kind": "model", "surfaceprop": "flesh" },
+        { "material": "models/army/uniform_01", "kind": "model", "surfaceprop": "flesh" }
+      ]
+    },
+    {
+      "name": "falls_skins/vest_tactical",
+      "gen": "tarps",
+      "size": 256,
+      "format": "DXT1",
+      "seed": 103,
+      "params": { "base": [44, 48, 44] },
+      "overrides": [
+        { "material": "models/falls_skins/vest_tactical", "kind": "model", "surfaceprop": "plastic" },
+        { "material": "models/security/vest_01", "kind": "model", "surfaceprop": "plastic" }
+      ]
+    },
+    {
+      "name": "falls_skins/leather_jacket",
+      "gen": "leather",
+      "size": 256,
+      "format": "DXT1",
+      "seed": 104,
+      "params": { "base": [48, 40, 38] },
+      "overrides": [
+        { "material": "models/falls_skins/leather_jacket", "kind": "model", "surfaceprop": "flesh" },
+        { "material": "models/player/Group01/Freeman_02H_LeatherJacket", "kind": "model", "surfaceprop": "flesh" }
+      ]
+    },
+    {
+      "name": "falls_skins/denim",
+      "gen": "denim",
+      "size": 256,
+      "format": "DXT1",
+      "seed": 105,
+      "overrides": [
+        { "material": "models/falls_skins/denim", "kind": "model", "surfaceprop": "flesh" },
+        { "material": "models/player/Group01/male_02", "kind": "model", "surfaceprop": "flesh" }
+      ]
+    },
+    {
+      "name": "falls_skins/camo_forest",
+      "gen": "camo",
+      "size": 256,
+      "format": "DXT1",
+      "seed": 106,
+      "overrides": [
+        { "material": "models/falls_skins/camo_forest", "kind": "model", "surfaceprop": "flesh" },
+        { "material": "models/army/camo_01", "kind": "model", "surfaceprop": "flesh" }
+      ]
+    },
+    {
+      "name": "falls_skins/camo_urban",
+      "gen": "camo",
+      "size": 256,
+      "format": "DXT1",
+      "seed": 107,
+      "params": { "base": [104, 106, 110], "blotches": [[86, 88, 92], [62, 64, 68], [126, 128, 132]] },
+      "overrides": [
+        { "material": "models/falls_skins/camo_urban", "kind": "model", "surfaceprop": "flesh" }
+      ]
+    },
+    {
+      "name": "falls_skins/fabric_medic",
+      "gen": "uniform_cloth",
+      "size": 128,
+      "format": "DXT1",
+      "seed": 108,
+      "params": { "base": [182, 184, 188], "pitch": 10, "seam": false },
+      "overrides": [
+        { "material": "models/falls_skins/fabric_medic", "kind": "model", "surfaceprop": "flesh" },
+        { "material": "models/medic/uniform_01", "kind": "model", "surfaceprop": "flesh" }
+      ]
+    }
+  ]
+}

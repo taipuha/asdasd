@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "falls/prop_tarps"
+    "$surfaceprop" "wood"
+    "$model" "1"
+}

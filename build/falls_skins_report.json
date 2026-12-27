@@ -1,0 +1,179 @@
+{
+  "pack": "FALLS RP — FPS-рескин скинов (личная форма/одежда)",
+  "version": "1.0.0",
+  "generated": "2026-12-27 12:55 UTC",
+  "materials_total_bytes": 320454,
+  "texture_count": 8,
+  "override_count": 16,
+  "textures": [
+    {
+      "texture": "falls_skins/uniform_dark",
+      "generator": "uniform_cloth",
+      "format": "DXT1",
+      "resolution": 256,
+      "seed": 101,
+      "vtf_bytes": 43928,
+      "overrides": [
+        {
+          "material": "models/falls_skins/uniform_dark",
+          "kind": "model",
+          "vmt": "models/falls_skins/uniform_dark.vmt"
+        },
+        {
+          "material": "models/security/uniform_01",
+          "kind": "model",
+          "vmt": "models/security/uniform_01.vmt"
+        },
+        {
+          "material": "models/police/uniform_01",
+          "kind": "model",
+          "vmt": "models/police/uniform_01.vmt"
+        }
+      ],
+      "has_alpha": false
+    },
+    {
+      "texture": "falls_skins/uniform_tan",
+      "generator": "uniform_cloth",
+      "format": "DXT1",
+      "resolution": 256,
+      "seed": 102,
+      "vtf_bytes": 43928,
+      "overrides": [
+        {
+          "material": "models/falls_skins/uniform_tan",
+          "kind": "model",
+          "vmt": "models/falls_skins/uniform_tan.vmt"
+        },
+        {
+          "material": "models/army/uniform_01",
+          "kind": "model",
+          "vmt": "models/army/uniform_01.vmt"
+        }
+      ],
+      "has_alpha": false
+    },
+    {
+      "texture": "falls_skins/vest_tactical",
+      "generator": "tarps",
+      "format": "DXT1",
+      "resolution": 256,
+      "seed": 103,
+      "vtf_bytes": 43928,
+      "overrides": [
+        {
+          "material": "models/falls_skins/vest_tactical",
+          "kind": "model",
+          "vmt": "models/falls_skins/vest_tactical.vmt"
+        },
+        {
+          "material": "models/security/vest_01",
+          "kind": "model",
+          "vmt": "models/security/vest_01.vmt"
+        }
+      ],
+      "has_alpha": false
+    },
+    {
+      "texture": "falls_skins/leather_jacket",
+      "generator": "leather",
+      "format": "DXT1",
+      "resolution": 256,
+      "seed": 104,
+      "vtf_bytes": 43928,
+      "overrides": [
+        {
+          "material": "models/falls_skins/leather_jacket",
+          "kind": "model",
+          "vmt": "models/falls_skins/leather_jacket.vmt"
+        },
+        {
+          "material": "models/player/Group01/Freeman_02H_LeatherJacket",
+          "kind": "model",
+          "vmt": "models/player/Group01/Freeman_02H_LeatherJacket.vmt"
+        }
+      ],
+      "has_alpha": false
+    },
+    {
+      "texture": "falls_skins/denim",
+      "generator": "denim",
+      "format": "DXT1",
+      "resolution": 256,
+      "seed": 105,
+      "vtf_bytes": 43928,
+      "overrides": [
+        {
+          "material": "models/falls_skins/denim",
+          "kind": "model",
+          "vmt": "models/falls_skins/denim.vmt"
+        },
+        {
+          "material": "models/player/Group01/male_02",
+          "kind": "model",
+          "vmt": "models/player/Group01/male_02.vmt"
+        }
+      ],
+      "has_alpha": false
+    },
+    {
+      "texture": "falls_skins/camo_forest",
+      "generator": "camo",
+      "format": "DXT1",
+      "resolution": 256,
+      "seed": 106,
+      "vtf_bytes": 43928,
+      "overrides": [
+        {
+          "material": "models/falls_skins/camo_forest",
+          "kind": "model",
+          "vmt": "models/falls_skins/camo_forest.vmt"
+        },
+        {
+          "material": "models/army/camo_01",
+          "kind": "model",
+          "vmt": "models/army/camo_01.vmt"
+        }
+      ],
+      "has_alpha": false
+    },
+    {
+      "texture": "falls_skins/camo_urban",
+      "generator": "camo",
+      "format": "DXT1",
+      "resolution": 256,
+      "seed": 107,
+      "vtf_bytes": 43928,
+      "overrides": [
+        {
+          "material": "models/falls_skins/camo_urban",
+          "kind": "model",
+          "vmt": "models/falls_skins/camo_urban.vmt"
+        }
+      ],
+      "has_alpha": false
+    },
+    {
+      "texture": "falls_skins/fabric_medic",
+      "generator": "uniform_cloth",
+      "format": "DXT1",
+      "resolution": 128,
+      "seed": 108,
+      "vtf_bytes": 11160,
+      "overrides": [
+        {
+          "material": "models/falls_skins/fabric_medic",
+          "kind": "model",
+          "vmt": "models/falls_skins/fabric_medic.vmt"
+        },
+        {
+          "material": "models/medic/uniform_01",
+          "kind": "model",
+          "vmt": "models/medic/uniform_01.vmt"
+        }
+      ],
+      "has_alpha": false
+    }
+  ],
+  "build_seconds": 0.56
+}

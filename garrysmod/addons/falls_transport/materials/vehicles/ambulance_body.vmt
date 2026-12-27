@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "falls_transport/body_ambulance"
+    "$surfaceprop" "metal"
+    "$model" "1"
+}
