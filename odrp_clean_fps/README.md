@@ -24,7 +24,7 @@
 | `materials/odrp_clean/flat/` | 19 плоских цветов 64×64 (DXT1) + 4 hero-цвета 128×128 |
 | `materials/odrp_clean/glass/` | матовое непрозрачное стекло 64/128 |
 | `materials/odrp_clean/foliage/` | спрайт листвы DXT5 с бинарной альфой (`$alphatest`) |
-| `materials/<ориг. путь>.vmt` | override материалов контент-пака и карты |
+| `materials/<ориг. путь>.vmt` | override материалов контент-пака и карты — **в комплекте отсутствуют**, генерируются по дампу (`mat_dumpmaterials`) |
 | `cfg/autoexec_odrp_clean_fps.cfg` | клиентские квары рендера |
 | `lua/autorun/client/cl_odrp_clean_fps.lua` | автоприменение кваров, перечитывание материалов |
 | `tools/` | генераторы VTF/VMT (Python 3.11 + Pillow) |
