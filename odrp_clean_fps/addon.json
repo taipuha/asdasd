@@ -1,0 +1,13 @@
+{
+	"title": "ODRP Clean FPS",
+	"type": "effects",
+	"tags": [ "realism" ],
+	"ignore": [
+		"*.psd",
+		"*.tga",
+		"*.vmt.orig",
+		"tools/*",
+		"docs/*",
+		"*.md"
+	]
+}

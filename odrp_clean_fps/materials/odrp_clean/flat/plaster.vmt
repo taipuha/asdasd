@@ -1,0 +1,16 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "odrp_clean/flat/odrp_clean/flat/plaster"
+	"$surfaceprop" "Concrete"
+	"$color2" "[1 1 1]"
+	"$translucent" "0"
+	"$alpha" "1"
+	"$alphatest" "0"
+	"$selfillum" "0"
+	"$selfillumtint" "[0 0 0]"
+	"$envmap" ""
+	"$envmaptint" "[0 0 0]"
+	"$bumpmap" ""
+	"$phong" "0"
+	"$rimlight" "0"
+}
