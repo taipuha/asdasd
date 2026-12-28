@@ -1,0 +1,12 @@
+{
+    "title": "FALLS UI — HUD, F4, TAB, двери",
+    "type": "standalone",
+    "tags": [
+        "roleplay",
+        "interface"
+    ],
+    "ignore": [
+        "*.md",
+        "*.txt"
+    ]
+}

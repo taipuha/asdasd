@@ -7,172 +7,171 @@
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; user-select: none; }
 
+        :root {
+            --bg: #0c0d10;
+            --panel: rgba(21, 23, 28, 0.94);
+            --line: rgba(255, 255, 255, 0.08);
+            --text-hi: #e8eaf0;
+            --text-mid: #9aa0ad;
+            --text-low: #62676f;
+            --text-dim: #62676f;
+            --accent: #c9973f;
+            --track: #1b1d22;
+        }
+
         body {
             width: 100vw;
             height: 100vh;
             overflow: hidden;
-            font-family: 'Segoe UI', 'Poppins', system-ui, sans-serif;
-            background: radial-gradient(ellipse at 30% 40%, #0a0e1a, #020408);
+            font-family: 'Montserrat', 'Inter', 'Segoe UI', system-ui, sans-serif;
+            background: radial-gradient(ellipse at 50% 42%, #13151a 0%, var(--bg) 68%);
             display: flex;
             align-items: center;
             justify-content: center;
-            position: relative;
-        }
-
-        .ambient {
-            position: absolute;
-            width: 100%;
-            height: 100%;
-            background: radial-gradient(circle at 40% 50%, rgba(204,0,0,0.2), transparent 70%);
-            pointer-events: none;
-            z-index: 0;
         }
 
         .menu {
-            position: relative;
-            z-index: 10;
-            width: 720px;
-            max-width: 90vw;
-            background: rgba(10, 15, 28, 0.75);
-            backdrop-filter: blur(20px);
-            border-radius: 56px;
-            border: 1px solid rgba(204, 0, 0, 0.4);
-            box-shadow: 0 30px 50px rgba(0,0,0,0.6), 0 0 0 1px rgba(204,0,0,0.2) inset;
-            padding: 35px 30px 45px;
-            text-align: center;
+            width: 640px;
+            max-width: 92vw;
+            background: var(--panel);
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            padding: 30px 34px 26px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .brand-mark {
+            width: 11px;
+            height: 11px;
+            background: var(--accent);
+            flex: 0 0 auto;
         }
 
         .logo {
-            font-size: 4.8rem;
-            font-weight: 800;
-            letter-spacing: 6px;
-            background: linear-gradient(135deg, #ffffff 20%, #e68a8a 90%);
-            -webkit-background-clip: text;
-            background-clip: text;
-            color: transparent;
-            margin-bottom: 10px;
-        }
-
-        .sub {
-            font-size: 0.85rem;
-            color: #b0bbdd;
-            border-top: 1px dashed rgba(204,0,0,0.5);
-            display: inline-block;
-            padding-top: 12px;
-            margin-bottom: 25px;
+            font-size: 1.7rem;
+            font-weight: 600;
+            letter-spacing: 5px;
+            color: var(--text-hi);
         }
 
         .tagline {
-            background: rgba(0,0,0,0.5);
-            padding: 8px 18px;
-            border-radius: 60px;
-            font-size: 0.95rem;
-            color: #d4cfcf;
-            margin-bottom: 35px;
-            display: inline-block;
+            margin-top: 16px;
+            padding-top: 14px;
+            border-top: 1px solid var(--line);
+            font-size: 0.68rem;
+            font-weight: 500;
+            letter-spacing: 3px;
+            color: var(--text-dim);
+            text-transform: uppercase;
         }
 
-        .load-area {
-            margin: 25px 0 20px;
+        .load-area { margin-top: 26px; }
+
+        .load-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 8px;
         }
-        .load-bar {
-            width: 100%;
-            height: 8px;
-            background: #1a1f30;
-            border-radius: 20px;
-            overflow: hidden;
-            box-shadow: inset 0 1px 4px #00000066;
-        }
-        .load-fill {
-            width: 0%;
-            height: 100%;
-            background: linear-gradient(90deg, #cc0000, #ff6a6a, #cc0000);
-            border-radius: 20px;
-            animation: loadingAnim 2s infinite ease;
-            box-shadow: 0 0 6px #ff3333;
-        }
-        @keyframes loadingAnim {
-            0% { width: 5%; opacity: 0.7; }
-            50% { width: 70%; opacity: 1; }
-            100% { width: 95%; opacity: 0.7; }
+
+        .status {
+            font-size: 0.78rem;
+            color: var(--text-mid);
+            letter-spacing: 0.2px;
         }
 
         .percent {
-            font-family: monospace;
-            font-size: 1.6rem;
-            font-weight: 700;
-            color: #ff8a8a;
-            margin-top: 12px;
+            font-family: 'Consolas', 'Menlo', monospace;
+            font-size: 0.82rem;
+            color: var(--accent);
         }
-        .status {
-            font-size: 0.8rem;
-            color: #8f9bc2;
-            margin-top: 8px;
+
+        .load-bar {
+            width: 100%;
+            height: 6px;
+            background: var(--track);
+            border-radius: 3px;
+            overflow: hidden;
+        }
+
+        .load-fill {
+            width: 0%;
+            height: 100%;
+            background: var(--accent);
+            border-radius: 3px;
+            transition: width 0.35s ease;
         }
 
         .discord-block {
-            margin-top: 35px;
+            margin-top: 26px;
+            padding-top: 20px;
+            border-top: 1px solid var(--line);
             display: flex;
             align-items: center;
-            justify-content: center;
-            gap: 20px;
-            background: rgba(0,0,0,0.4);
-            border-radius: 48px;
-            padding: 12px 20px;
-            flex-wrap: wrap;
-        }
-        .qr {
-            width: 90px;
-            height: 90px;
-            background: white;
-            border-radius: 16px;
-            padding: 5px;
-            /* обводка убрана */
-        }
-        .qr img {
-            width: 100%;
-            height: 100%;
-            border-radius: 12px;
-        }
-        .discord-text {
-            text-align: left;
-            color: #e0e6ff;
-        }
-        .discord-text strong {
-            color: #cc0000;
+            gap: 16px;
         }
 
+        .qr {
+            width: 72px;
+            height: 72px;
+            background: #e8e9eb;
+            border-radius: 6px;
+            padding: 5px;
+            flex: 0 0 auto;
+        }
+
+        .qr img { width: 100%; height: 100%; display: block; }
+
+        .discord-text { color: var(--text-mid); font-size: 0.82rem; line-height: 1.45; }
+        .discord-text strong {
+            display: block;
+            color: var(--text-hi);
+            font-size: 0.88rem;
+            font-weight: 600;
+            letter-spacing: 0.4px;
+            margin-bottom: 2px;
+        }
+        .discord-text .link { color: var(--accent); }
+
         .version {
-            position: absolute;
-            bottom: 15px;
-            left: 0;
-            right: 0;
-            text-align: center;
-            font-size: 0.65rem;
-            color: #4b567f;
+            margin-top: 22px;
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.66rem;
+            letter-spacing: 1px;
+            color: var(--text-dim);
         }
 
         @media (max-width: 600px) {
-            .logo { font-size: 3rem; letter-spacing: 3px; }
-            .menu { padding: 25px 20px 35px; }
-            .discord-block { flex-direction: column; text-align: center; gap: 10px; }
-            .discord-text { text-align: center; }
+            .menu { padding: 24px 22px 20px; }
+            .logo { font-size: 1.35rem; letter-spacing: 4px; }
+            .discord-block { flex-direction: column; text-align: center; }
+            .version { flex-direction: column; gap: 4px; text-align: center; }
         }
     </style>
 </head>
 <body>
-<div class="ambient"></div>
-
 <div class="menu">
-    <div class="logo">FALLS RP</div>
-    <div class="tagline">⚔️ CRIMES · BUSINESS · POWER ⚔️</div>
+    <div class="brand">
+        <div class="brand-mark"></div>
+        <div class="logo">FALLS RP</div>
+    </div>
+
+    <div class="tagline">Crimes · Business · Power</div>
 
     <div class="load-area">
+        <div class="load-meta">
+            <div class="status" id="statusMsg">Ожидание подключения…</div>
+            <div class="percent" id="percentValue">0%</div>
+        </div>
         <div class="load-bar">
             <div class="load-fill" id="loadFill"></div>
         </div>
-        <div class="percent" id="percentValue">0%</div>
-        <div class="status" id="statusMsg">Ожидание подключения...</div>
     </div>
 
     <div class="discord-block">
@@ -180,44 +179,42 @@
             <img id="qrImage" alt="Discord QR">
         </div>
         <div class="discord-text">
-            <strong>⚡ НАШ DISCORD ⚡</strong><br>
-            Присоединяйся!<br>
-            <small>новости, ивенты, общение</small>
+            <strong>Discord сервера</strong>
+            Новости, ивенты и общение комьюнити<br>
+            <span class="link">discord.gg/P6QKzVJA</span>
         </div>
     </div>
+
+    <div class="version">
+        <span>FALLS RP ENGINE v2.6</span>
+        <span>DarkRP · rp_falls</span>
+    </div>
 </div>
-<div class="version">FALLS RP ENGINE v2.6</div>
 
 <script>
-    // Генерация QR-кода
-    const discordUrl = "https://discord.gg/P6QKzVJA";
-    const qrApi = `https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=${encodeURIComponent(discordUrl)}`;
-    document.getElementById('qrImage').src = qrApi;
+    // QR ведёт на Discord сервера
+    var discordUrl = "https://discord.gg/P6QKzVJA";
+    document.getElementById('qrImage').src =
+        "https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=" + encodeURIComponent(discordUrl);
 
-    // Функция для обновления прогресса (вызывается из Lua)
+    // Вызывается из Lua (loading screen hook): percent 0..100, text — статус загрузки
     window.UpdateProgress = function(percent, text) {
         var fill = document.getElementById('loadFill');
         var percentSpan = document.getElementById('percentValue');
         var statusSpan = document.getElementById('statusMsg');
-        if(fill) fill.style.width = percent + '%';
-        if(percentSpan) percentSpan.innerText = percent + '%';
-        if(statusSpan && text) statusSpan.innerText = text;
-        // Если дошли до 100%, можно остановить анимацию (но она и так перестанет быть видна)
-        if(percent >= 100 && fill) {
-            fill.style.animation = 'none';
-        }
+        if (fill) fill.style.width = percent + '%';
+        if (percentSpan) percentSpan.innerText = percent + '%';
+        if (statusSpan && text) statusSpan.innerText = text;
     };
 
-    // Эмуляция (на случай, если Lua не пришлёт данные)
-    let p = 0;
-    let interval = setInterval(() => {
-        if(p >= 100) clearInterval(interval);
-        else {
-            p += Math.random() * 8 + 2;
-            if(p > 100) p = 100;
-            if(typeof UpdateProgress === 'function') UpdateProgress(Math.floor(p), "Загрузка...");
-        }
-    }, 400);
+    // Эмуляция для просмотра файла вне игры (Lua в игре шлёт настоящие значения)
+    var p = 0;
+    var interval = setInterval(function() {
+        if (p >= 100) { clearInterval(interval); return; }
+        p += Math.random() * 7 + 2;
+        if (p > 100) p = 100;
+        UpdateProgress(Math.floor(p), "Загрузка...");
+    }, 450);
 </script>
 </body>
 </html>

@@ -1,0 +1,12 @@
+{
+    "title": "FALLS Weapons — лёгкая оружейная база",
+    "type": "standalone",
+    "tags": [
+        "roleplay",
+        "weapons"
+    ],
+    "ignore": [
+        "*.md",
+        "*.txt"
+    ]
+}

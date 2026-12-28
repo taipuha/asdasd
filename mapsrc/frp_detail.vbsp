@@ -1,0 +1,222 @@
+detail
+{
+	"frp_blend"
+	{
+		"density" "900"
+		"Group1"
+		{
+			"alpha" "0"
+		}
+		"Group2"
+		{
+			"alpha" "0.45"
+			"g1"
+			{
+				"sprite" "146 0 142 138 512"
+				"spritesize" "0.5 0.0 18 14"
+				"spriterandomscale" "0.25"
+				"amount" "0.05"
+				"detailOrientation" "2"
+				"sway" "0.4"
+			}
+			"g2"
+			{
+				"sprite" "146 284 142 138 512"
+				"spritesize" "0.5 0.0 16 12"
+				"spriterandomscale" "0.25"
+				"amount" "0.05"
+				"detailOrientation" "2"
+				"sway" "0.4"
+			}
+		}
+		"Group3"
+		{
+			"alpha" "1"
+			"g1"
+			{
+				"sprite" "146 0 142 138 512"
+				"spritesize" "0.5 0.0 26 20"
+				"spriterandomscale" "0.25"
+				"amount" "0.22"
+				"detailOrientation" "2"
+				"sway" "0.4"
+			}
+			"g2"
+			{
+				"sprite" "292 0 142 138 512"
+				"spritesize" "0.5 0.0 24 19"
+				"spriterandomscale" "0.25"
+				"amount" "0.2"
+				"detailOrientation" "2"
+				"sway" "0.4"
+			}
+			"g3"
+			{
+				"sprite" "146 142 142 138 512"
+				"spritesize" "0.5 0.0 30 24"
+				"spriterandomscale" "0.25"
+				"amount" "0.25"
+				"detailOrientation" "2"
+				"sway" "0.4"
+			}
+			"g4"
+			{
+				"sprite" "146 284 142 138 512"
+				"spritesize" "0.5 0.0 26 20"
+				"spriterandomscale" "0.25"
+				"amount" "0.2"
+				"detailOrientation" "2"
+				"sway" "0.4"
+			}
+			"g5"
+			{
+				"sprite" "0 142 142 138 512"
+				"spritesize" "0.5 0.0 22 17"
+				"spriterandomscale" "0.25"
+				"amount" "0.1"
+				"detailOrientation" "2"
+				"sway" "0.4"
+			}
+		}
+	}
+	"frp_bank"
+	{
+		"density" "1100"
+		"Group1"
+		{
+			"alpha" "0"
+		}
+		"Group2"
+		{
+			"alpha" "0.4"
+			"g1"
+			{
+				"sprite" "146 0 142 138 512"
+				"spritesize" "0.5 0.0 18 14"
+				"spriterandomscale" "0.25"
+				"amount" "0.05"
+				"detailOrientation" "2"
+				"sway" "0.4"
+			}
+			"g2"
+			{
+				"sprite" "146 284 142 138 512"
+				"spritesize" "0.5 0.0 16 12"
+				"spriterandomscale" "0.25"
+				"amount" "0.05"
+				"detailOrientation" "2"
+				"sway" "0.4"
+			}
+		}
+		"Group3"
+		{
+			"alpha" "1"
+			"g1"
+			{
+				"sprite" "146 0 142 138 512"
+				"spritesize" "0.5 0.0 26 20"
+				"spriterandomscale" "0.25"
+				"amount" "0.22"
+				"detailOrientation" "2"
+				"sway" "0.4"
+			}
+			"g2"
+			{
+				"sprite" "292 0 142 138 512"
+				"spritesize" "0.5 0.0 24 19"
+				"spriterandomscale" "0.25"
+				"amount" "0.2"
+				"detailOrientation" "2"
+				"sway" "0.4"
+			}
+			"g3"
+			{
+				"sprite" "146 142 142 138 512"
+				"spritesize" "0.5 0.0 30 24"
+				"spriterandomscale" "0.25"
+				"amount" "0.25"
+				"detailOrientation" "2"
+				"sway" "0.4"
+			}
+			"g4"
+			{
+				"sprite" "146 284 142 138 512"
+				"spritesize" "0.5 0.0 26 20"
+				"spriterandomscale" "0.25"
+				"amount" "0.2"
+				"detailOrientation" "2"
+				"sway" "0.4"
+			}
+			"g5"
+			{
+				"sprite" "0 142 142 138 512"
+				"spritesize" "0.5 0.0 22 17"
+				"spriterandomscale" "0.25"
+				"amount" "0.1"
+				"detailOrientation" "2"
+				"sway" "0.4"
+			}
+		}
+	}
+	"frp_lawn"
+	{
+		"density" "700"
+		"Group1"
+		{
+			"alpha" "1"
+			"l1"
+			{
+				"sprite" "146 0 142 138 512"
+				"spritesize" "0.5 0.0 13 10"
+				"spriterandomscale" "0.25"
+				"amount" "0.3"
+				"detailOrientation" "2"
+				"sway" "0.4"
+			}
+			"l2"
+			{
+				"sprite" "146 284 142 138 512"
+				"spritesize" "0.5 0.0 12 9"
+				"spriterandomscale" "0.25"
+				"amount" "0.3"
+				"detailOrientation" "2"
+				"sway" "0.4"
+			}
+			"l3"
+			{
+				"sprite" "292 0 142 138 512"
+				"spritesize" "0.5 0.0 13 10"
+				"spriterandomscale" "0.25"
+				"amount" "0.3"
+				"detailOrientation" "2"
+				"sway" "0.4"
+			}
+		}
+	}
+	"frp_flowers"
+	{
+		"density" "2600"
+		"Group1"
+		{
+			"alpha" "1"
+			"f1"
+			{
+				"sprite" "292 142 142 138 512"
+				"spritesize" "0.5 0.0 24 19"
+				"spriterandomscale" "0.25"
+				"amount" "0.6"
+				"detailOrientation" "2"
+				"sway" "0.4"
+			}
+			"f2"
+			{
+				"sprite" "146 284 142 138 512"
+				"spritesize" "0.5 0.0 16 12"
+				"spriterandomscale" "0.25"
+				"amount" "0.35"
+				"detailOrientation" "2"
+				"sway" "0.4"
+			}
+		}
+	}
+}
