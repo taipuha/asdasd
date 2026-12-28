@@ -28,6 +28,11 @@ Source Engine: vbsp → vvis -fast → vrad -bounce 0; кастомные мат
   вылетала при рендере). Сейчас: ~42,8k вершин, ~37k примитивных индексов.
 - Материалы в pakfile лежат **stored** (без сжатия): сжатые записи движок
   не монтирует (`Incompatible pack file detected! File is compressed`).
+- Linux-инструменты (nillerusr, ветка CS:GO) пишут **BSP v21**; движок GMod
+  ждёт **v20**, а `dworldlight_t` там на 12 байт короче (нет
+  `shadow_cast_offset`) — со второй записи поля worldlights читаются со
+  сдвигом. Готовый BSP конвертируется `tools/convert_bsp_v21_to_v20.py`
+  (перепаковка lump 15/54 + версия заголовка 20).
 
 ## Состав архива
 
@@ -123,3 +128,7 @@ VMPI-off стабы, фикс переполнения буфера сэмпло
 
 Упаковка материалов в готовый BSP без bspzip: `python3 tools/pack_bsp.py maps/fallsrp_diorama.bsp bspzip_list.txt .`
 (создаёт stored-ZIP и записывает его в LUMP_PAKFILE = 40; сжатые записи движок отклоняет).
+
+После vrad BSP от nillerusr-инструментов — версии 21 (CS:GO); перед отдачей
+конвертировать в «родной» для GMod формат v20:
+`python3 tools/convert_bsp_v21_to_v20.py maps/fallsrp_diorama.bsp`.
