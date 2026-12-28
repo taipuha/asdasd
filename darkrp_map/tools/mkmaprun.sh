@@ -34,9 +34,19 @@ mkvmt() { printf '"LightmappedGeneric"\n{\n\t"$basetexture" "tools/%s"\n\t"%s" "
 mkvmt toolsnodraw %compileNoDraw
 mkvmt toolshint %compileHint
 mkvmt toolsskip %compileSkip
-mkvmt toolsskybox %compileSky
+mkvmt toolsskybox %compilesky
 mkvmt toolsareaportal %compileNoDraw
 printf '"Sky"\n{\n}\n' > "$R/materials/skybox/sky_day01_01.vmt"
+mkdir -p "$R/materials/nature"
+cat > "$R/materials/nature/water_coast01.vmt" <<'EOF'
+"Water"
+{
+	"$abovewater" "1"
+	"%compilewater" "1"
+	"$bottommaterial" "nature/water_coast01_beneath"
+	"$surfaceprop" "water"
+}
+EOF
 cat > "$R/lights.rad" <<'EOF'
 default 300
 incandescent 200 255 190 0

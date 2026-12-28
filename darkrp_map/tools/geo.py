@@ -21,6 +21,44 @@ HINT_MAT = "tools/toolshint"
 SKIP_MAT = "tools/toolsskip"
 SKY_MAT = "tools/toolsskybox"
 
+# Кастомные fallsrp/* -> стоковые материалы HL2/GMod (есть в базовой игре,
+# паковать в BSP ничего не нужно). Имена проверены по HL2-контенту.
+STOCK_MATS = {
+    "fallsrp/asphalt": "concrete/concretefloor026a",
+    "fallsrp/awning_stripe": "plaster/plasterwall005c",
+    "fallsrp/brick_dark": "brick/brickwall02a",
+    "fallsrp/brick_red": "brick/brickwall01a",
+    "fallsrp/concrete_floor": "concrete/concretefloor011a",
+    "fallsrp/concrete_slab": "concrete/concretefloor005a",
+    "fallsrp/concrete_wall": "concrete/concretefloor005a",
+    "fallsrp/dirt": "nature/dirtfloor006a",
+    "fallsrp/fence_chain": "metal/metalwall021a",
+    "fallsrp/fence_wood": "wood/woodwall027c",
+    "fallsrp/foliage_leaf": "nature/blendgrassgravel001b",
+    "fallsrp/foliage_pine": "nature/blendgrassgravel001b",
+    "fallsrp/glass": "glass/glasswindow070c",
+    "fallsrp/grass": "nature/blendgrassgravel001b",
+    "fallsrp/gravel": "concrete/concretefloor005a",
+    "fallsrp/log_end": "wood/woodwall009a",
+    "fallsrp/mark_white": "plaster/plasterwall039a",
+    "fallsrp/metal_blue": "metal/metalwall021b",
+    "fallsrp/metal_grey": "metal/metalwall021a",
+    "fallsrp/metal_rust": "metal/metalwall021c",
+    "fallsrp/plaster_cream": "plaster/plasterwall005c",
+    "fallsrp/plaster_white": "plaster/plasterwall039a",
+    "fallsrp/roof_metal": "metal/metalwall021a",
+    "fallsrp/roof_slate": "tile/tileroof003a",
+    "fallsrp/sign_police": "metal/metalwall021b",
+    "fallsrp/sign_supermarket": "metal/metalwall021a",
+    "fallsrp/stone_tile": "tile/tilefloor013a",
+    "fallsrp/stone_wall": "brick/brickfloor001a",
+    "fallsrp/water_expensive": "nature/water_coast01",
+    "fallsrp/wood_floor": "wood/woodfloor006a",
+    "fallsrp/wood_log": "wood/woodwall009a",
+    "fallsrp/wood_plank": "wood/woodwall027c",
+    "fallsrp/wood_plank_dark": "wood/woodwall009a",
+}
+
 # Ориентация модельной двери: при yaw=0 панель вытянута вдоль -Y от петли.
 YAW_FOR_DIR = {
     (1, 0): 90.0,    # панель в +X
@@ -73,6 +111,8 @@ class Map:
 
     # ------------------------------------------------------------ низкий уровень
     def _mk_side(self, pts, mat, scale=0.25, vscale=None) -> Side:
+        is_glass = mat.endswith("glass")
+        mat = STOCK_MATS.get(mat, mat)
         n = _normal(pts)
         u, v = _uv_axes(n)
         sv = scale if vscale is None else vscale
@@ -89,7 +129,7 @@ class Map:
         ys = [p[1] for p in pts]
         zs = [p[2] for p in pts]
         ext = max(max(xs) - min(xs), max(ys) - min(ys), max(zs) - min(zs))
-        lm = 64 if mat.endswith("glass") else 16
+        lm = 64 if is_glass else 16
         while ext / lm > 126 and lm < 4096:
             lm *= 2
         return Side(

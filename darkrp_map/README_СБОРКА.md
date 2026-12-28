@@ -3,8 +3,9 @@
 Карта DarkRP для Garry's Mod, собранная процедурно из изометрического референса.
 
 **Готовый `fallsrp_diorama.bsp` уже в архиве** (VMF скомпилирован Linux-инструментами
-Source Engine: vbsp → vvis -fast → vrad -bounce 0; кастомные материалы упакованы
-внутрь BSP в pakfile). Достаточно скопировать `.bsp` в `garrysmod/maps/`.
+Source Engine: vbsp → vvis -fast → vrad -bounce 0). Материалы — стоковые
+HL2/GMod (см. STOCK_MATS в geo.py), в BSP ничего паковать не нужно.
+Достаточно скопировать `.bsp` в `garrysmod/maps/`.
 
 Ограничения этой сборки (важно знать):
 
@@ -26,8 +27,10 @@ Source Engine: vbsp → vvis -fast → vrad -bounce 0; кастомные мат
   сосны — в 2 яруса: вершины и примитивные индексы BSP адресуются 16 битами,
   движок жёстко держит ≤65536 (ранняя сборка превышала: 93k вершин — игра
   вылетала при рендере). Сейчас: ~42,8k вершин, ~37k примитивных индексов.
-- Материалы в pakfile лежат **stored** (без сжатия): сжатые записи движок
-  не монтирует (`Incompatible pack file detected! File is compressed`).
+- **Материалы стоковые** (HL2/GMod): процедурные `fallsrp/*` больше не
+  используются. Сопоставление — `STOCK_MATS` в `geo.py` (стены —
+  brick/brickwall01a и т.п., вода — nature/water_coast01, стекло —
+  glass/glasswindow070c).
 - Linux-инструменты (nillerusr, ветка CS:GO) пишут **BSP v21**; движок GMod
   ждёт **v20**, а `dworldlight_t` там на 12 байт короче (нет
   `shadow_cast_offset`) — со второй записи поля worldlights читаются со
@@ -38,9 +41,9 @@ Source Engine: vbsp → vvis -fast → vrad -bounce 0; кастомные мат
 
 | Путь | Что это |
 |---|---|
-| `fallsrp_diorama.bsp` | готовая карта (v21, материалы внутри pakfile) |
+| `fallsrp_diorama.bsp` | готовая карта (v20, стоковые материалы HL2) |
 | `fallsrp_diorama.vmf` | исходник карты (1467 world-кистей, 1350 detail-кистей в 171 func_detail, 1137 lod-кистей в 255 func_lod, 59 дверей, 59 areaportal, 119 light + light_environment, 24 спавна, 5 hint, 2 env_cubemap) |
-| `materials/fallsrp/*.vmt, *.vtf` | 38 кастомных материалов (35 текстур, процедурные) |
+| (нет) | кастомные материалы не нужны: все текстуры стоковые HL2/GMod |
 | `bspzip_list.txt` | список файлов для упаковки материалов в BSP |
 | `tools/*.py` | генераторы: geo, layout, props, parts_city, parts_rural, build_map, validate_map, gen_materials |
 | `validate_map.py` | аудит: структура, двери/порты, материалы, z-fight, границы, админ-зона |
@@ -53,14 +56,9 @@ vvis  -game "C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod" 
 vrad  -game "C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod" -both fallsrp_diorama
 ```
 
-Упаковка кастомных материалов в готовый BSP:
-
-```bat
-bspzip -game "...\garrysmod" -addlist bspzip_list.txt fallsrp_diorama.bsp
-```
-
-(в `bspzip_list.txt` пути к файлам абсолютные — поправьте под свой диск или
-запускайте из папки `darkrp_map/`.)
+Упаковка материалов не требуется: карта полностью на стоковых текстурах
+HL2/GMod (`bspzip_list.txt` и папка `output/materials/` — легаси от ранней
+процедурной версии, в поставку не входят).
 
 ## Модель двери
 
@@ -119,6 +117,7 @@ python3 tools/apply_se_patches.py /tmp/se
 ./waf configure -T release --disable-warns --use-sdl 0 --use-togl 0
 ./waf build --targets=vbsp,vvis,vrad,filesystem_stdio,materialsystem,shaderapiempty,stdshader_dx9 -j2
 bash tools/mkmaprun.sh   # соберёт /tmp/maprun с рантаймом
+/tmp/venv/bin/python tools/mk_stock_stubs.py /tmp/maprun output/materials/fallsrp/concrete_wall.vtf  # стабы стоковых VMT для vbsp/vrad
 ```
 
 Ключевые правки внутри: фикс `PlaneFromPoints` (nillerusr перевёрнутые нормали),
