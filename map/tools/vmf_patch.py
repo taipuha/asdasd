@@ -9,6 +9,7 @@ RP Falls — VMF patcher / analyzer.
        day      — нейтральный день, близкий к исходному
        golden   — поздний день / «золотой час» (по умолчанию)
        overcast — пасмурно, мягкие тени без контраста
+       keep     — авторские цвета солнца не трогать, только починить pitch/дубли
   3. Конвертирует уличные фонари (prop lamppost03a_off + ближайший point light)
      в light_spot, направленные вниз, если совпадение найдено однозначно.
   4. Добавляет env_fog_controller, если его нет (мягкая дымка, отсечение дальности).
@@ -38,6 +39,7 @@ PRESETS = {
 
 FOG = {
     "fogcolor": "168 180 196",
+    "fogcolor2": "168 180 196",
     "fogstart": "2500",
     "fogend": "11000",
     "fogblend": "0.08",
@@ -163,6 +165,27 @@ def parse_vec(s):
     except (ValueError, AttributeError):
         pass
     return None
+
+
+def normalize_pitch_yaw(pitch, yaw):
+    """
+    Каноническое направление солнца: pitch в [-90, 90], yaw в [0, 360).
+    pitch=-120, yaw=135 — те же лучи, что pitch=-60, yaw=315, но Hammer/VBSP
+    могут клампить pitch, поэтому декомпилированные карты надо нормализовать.
+    """
+    pitch = float(pitch)
+    yaw = float(yaw) % 360.0
+    while pitch < -90.0 or pitch > 90.0:
+        if pitch < -90.0:
+            pitch = -180.0 - pitch
+        else:
+            pitch = 180.0 - pitch
+        yaw = (yaw + 180.0) % 360.0
+    return pitch, yaw
+
+
+def fmt_num(v):
+    return "%g" % float(v)
 
 
 # ----------------------------------------------------------------------------
@@ -332,7 +355,7 @@ def find_lampposts(parsed):
 def main():
     ap = argparse.ArgumentParser(description="RP Falls VMF patcher/analyzer")
     ap.add_argument("vmf")
-    ap.add_argument("--preset", choices=sorted(PRESETS), default="golden")
+    ap.add_argument("--preset", choices=sorted(PRESETS) + ["keep"], default="golden")
     ap.add_argument("--report-only", action="store_true")
     ap.add_argument("--in-place", action="store_true")
     ap.add_argument("--no-lamp-spots", action="store_true")
@@ -342,7 +365,7 @@ def main():
     ap.add_argument("--out", default=None)
     args = ap.parse_args()
 
-    with open(args.vmf, "r", encoding="utf-8", errors="replace") as f:
+    with open(args.vmf, "r", encoding="utf-8", errors="replace", newline="") as f:
         text = f.read()
 
     entities = find_blocks(text, "entity")
@@ -354,41 +377,84 @@ def main():
         return 0
 
     patcher = Patcher(text)
-    preset = PRESETS[args.preset]
-    yaw, pitch = preset["yaw"], preset["pitch"]
 
-    # --- light_environment + shadow_control sync ---
+    # --- sun: dedupe light_environment, resolve final yaw/pitch ---
+    le_list = [(blk, k) for blk, cn, k in parsed if cn == "light_environment"]
+    dupes_removed = 0
+    for blk, k in le_list[1:]:
+        patcher.edit(blk["start"], blk["end"], "")
+        dupes_removed += 1
+        patcher.log.append(
+            f"duplicate light_environment removed (id={k.get('id', {}).get('value', '?')}, "
+            f"origin={k.get('origin', {}).get('value', '?')})")
+    keep_ids = {id(le_list[0][0])} if le_list else set()
+
+    if args.preset == "keep" and le_list:
+        _k0 = le_list[0][1]
+        _ang = _k0.get("angles", {}).get("value", "0 0 0").split()
+        _yaw0 = float(_ang[1]) if len(_ang) >= 2 else 0.0
+        try:
+            _pitch0 = float(_k0.get("pitch", {}).get("value", -45))
+        except ValueError:
+            _pitch0 = -45.0
+        sun_pitch, sun_yaw = normalize_pitch_yaw(_pitch0, _yaw0)
+        spread = "1.5"
+        preset = PRESETS["golden"]  # fallback colors only if sun had to be inserted
+    elif args.preset == "keep":
+        preset = PRESETS["golden"]
+        sun_yaw, sun_pitch, spread = preset["yaw"], preset["pitch"], preset["spread"]
+    else:
+        preset = PRESETS[args.preset]
+        sun_yaw, sun_pitch, spread = preset["yaw"], preset["pitch"], preset["spread"]
+
+    # --- light_environment + env_sun + shadow_control sync ---
     sun_done = False
     for blk, cn, k in parsed:
         if cn == "light_environment":
-            patcher.set_kv(blk, k, "angles", f"0 {yaw} 0")
-            patcher.set_kv(blk, k, "pitch", str(pitch))
-            patcher.set_kv(blk, k, "_light", preset["_light"])
-            patcher.set_kv(blk, k, "_ambient", preset["_ambient"])
-            patcher.set_kv(blk, k, "SunSpreadAngle", preset["spread"])
-            # HDR keys pinned to -1 inherit LDR values at compile time; leave them.
-            patcher.log.append(f"light_environment -> preset '{args.preset}' "
-                               f"(yaw={yaw}, pitch={pitch}, _light={preset['_light']}, _ambient={preset['_ambient']})")
+            if id(blk) not in keep_ids:
+                continue  # duplicate queued for deletion above
+            patcher.set_kv(blk, k, "angles", f"0 {fmt_num(sun_yaw)} 0")
+            patcher.set_kv(blk, k, "pitch", fmt_num(sun_pitch))
+            patcher.set_kv(blk, k, "SunSpreadAngle", spread)
+            if args.preset != "keep":
+                patcher.set_kv(blk, k, "_light", preset["_light"])
+                patcher.set_kv(blk, k, "_ambient", preset["_ambient"])
+                patcher.log.append(f"light_environment -> preset '{args.preset}' "
+                                   f"(yaw={fmt_num(sun_yaw)}, pitch={fmt_num(sun_pitch)}, _light={preset['_light']}, _ambient={preset['_ambient']})")
+            else:
+                patcher.log.append(f"light_environment pitch normalized -> yaw={fmt_num(sun_yaw)}, pitch={fmt_num(sun_pitch)} "
+                                   f"(authored colors kept, SunSpreadAngle={spread})")
             sun_done = True
+        elif cn == "env_sun":
+            patcher.set_kv(blk, k, "angles", f"0 {fmt_num(sun_yaw)} 0")
+            patcher.set_kv(blk, k, "pitch", fmt_num(sun_pitch))
+            patcher.log.append(f"env_sun synced -> yaw={fmt_num(sun_yaw)}, pitch={fmt_num(sun_pitch)}")
         elif cn == "shadow_control":
-            patcher.set_kv(blk, k, "angles", f"{-pitch} {yaw} 0")
-            patcher.log.append(f"shadow_control angles synced -> {-pitch} {yaw} 0")
+            patcher.set_kv(blk, k, "angles", f"{fmt_num(-sun_pitch)} {fmt_num(sun_yaw)} 0")
+            patcher.log.append(f"shadow_control angles synced -> {fmt_num(-sun_pitch)} {fmt_num(sun_yaw)} 0")
 
     worlds = find_blocks(text, "world")
     world_blk = worlds[0] if worlds else None
 
     if not sun_done and world_blk:
         insert_entity(patcher, text, world_blk, "light_environment", [
-            ("angles", f"0 {yaw} 0"), ("pitch", str(pitch)),
+            ("angles", f"0 {fmt_num(sun_yaw)} 0"), ("pitch", fmt_num(sun_pitch)),
             ("_light", preset["_light"]), ("_ambient", preset["_ambient"]),
-            ("SunSpreadAngle", preset["spread"]),
+            ("SunSpreadAngle", spread),
         ], origin="0 0 0")
         patcher.log.append("light_environment was missing -> inserted new one")
 
     # --- street lamps: insert light_spot at each lamppost head ---
     import math as _math
     lamps = find_lampposts(parsed)
+    existing_spots = []
+    for _blk, _cn, _k in parsed:
+        if _cn == "light_spot":
+            _org = parse_vec(_k.get("origin", {}).get("value", ""))
+            if _org:
+                existing_spots.append(_org)
     spots_added = 0
+    spots_skipped = 0
     if not args.no_lamp_spots:
         for blk, k, org, yaw in lamps:
             # Lamp head: arm reaches ~48 units out along prop yaw, bulb ~178 up.
@@ -397,7 +463,14 @@ def main():
             hx = org[0] + _math.cos(rad) * 48.0
             hy = org[1] + _math.sin(rad) * 48.0
             hz = org[2] + 178.0
-            insert_entity(patcher, text, world_blk, "light_spot", [
+            near_existing = any(
+                (hx - ex) ** 2 + (hy - ey) ** 2 <= 90.0 ** 2 and abs(hz - ez) < 80.0
+                for (ex, ey, ez) in existing_spots
+            )
+            if near_existing:
+                spots_skipped += 1
+            else:
+                insert_entity(patcher, text, world_blk, "light_spot", [
                 ("angles", "-90 0 0"),
                 ("_light", "255 190 120 300"),
                 ("_cone", "55"),
@@ -405,14 +478,19 @@ def main():
                 ("_quadratic_attn", "1"),
                 ("_linear_attn", "0"),
                 ("_constant_attn", "2"),
+                ("_falloff", "0"),
+                ("_fifty_percent_distance", "0"),
+                ("_zero_percent_distance", "0"),
                 ("style", "0"),
             ], origin=f"{hx:.0f} {hy:.0f} {hz:.0f}")
-            spots_added += 1
+                spots_added += 1
+                existing_spots.append((hx, hy, hz))
             if args.lamp_models_on:
                 mdl = k.get("model", {}).get("value", "")
                 if mdl.endswith("lamppost03a_off.mdl"):
                     patcher.set_kv(blk, k, "model", mdl[:-len("lamppost03a_off.mdl")] + "lamppost03a.mdl")
-        patcher.log.append(f"street light_spot inserted at lamppost heads: {spots_added}"
+        patcher.log.append(f"street light_spot inserted at lamppost heads: {spots_added} "
+                           f"(already present skipped: {spots_skipped})"
                            + (" (+ model swapped to lit lamppost03a.mdl)" if args.lamp_models_on else ""))
     else:
         patcher.log.append(f"--no-lamp-spots: {len(lamps)} lampposts found (spots skipped)")
@@ -423,7 +501,11 @@ def main():
         insert_entity(patcher, text, world_blk, "env_fog_controller", sorted(FOG.items()), origin="0 0 0")
         patcher.log.append("env_fog_controller inserted")
     elif has_fog:
-        patcher.log.append("env_fog_controller already present (kept)")
+        for _blk, _cn, _k in parsed:
+            if _cn == "env_fog_controller":
+                _fc = _k.get("fogcolor", {}).get("value", FOG["fogcolor"])
+                patcher.set_kv(_blk, _k, "fogcolor2", _fc)
+        patcher.log.append("env_fog_controller already present (fogcolor2 synced)")
 
     out_text = patcher.apply()
 
@@ -436,7 +518,7 @@ def main():
         print(f"ERROR: patched VMF failed validation: {e}", file=sys.stderr)
         return 1
     expected = (len(entities) + (0 if has_fog or args.no_fog else 1)
-                + (0 if sun_done else 1) + spots_added)
+                + (0 if sun_done else 1) + spots_added - dupes_removed)
     print("-- applied changes --")
     for line in patcher.log:
         print(f"  * {line}")

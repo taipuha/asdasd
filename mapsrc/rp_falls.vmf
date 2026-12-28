@@ -620979,6 +620979,7 @@ entity
 	"fogenable" "1"
 	"fogend" "11000"
 	"fogstart" "2500"
+	"fogcolor2" "168 180 196"
 }
 cameras
 {
