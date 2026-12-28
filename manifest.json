@@ -1,0 +1,15 @@
+{
+  "name": "Block Blast Duel",
+  "short_name": "BB Duel",
+  "description": "Блок-пазл 8×8 с дуэлью по сети и Bluetooth. Без рекламы.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a1024",
+  "theme_color": "#0a1024",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

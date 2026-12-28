@@ -1,223 +1,181 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-    <title>FALLS RP — загрузка</title>
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; user-select: none; }
-
-        body {
-            width: 100vw;
-            height: 100vh;
-            overflow: hidden;
-            font-family: 'Segoe UI', 'Poppins', system-ui, sans-serif;
-            background: radial-gradient(ellipse at 30% 40%, #0a0e1a, #020408);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            position: relative;
-        }
-
-        .ambient {
-            position: absolute;
-            width: 100%;
-            height: 100%;
-            background: radial-gradient(circle at 40% 50%, rgba(204,0,0,0.2), transparent 70%);
-            pointer-events: none;
-            z-index: 0;
-        }
-
-        .menu {
-            position: relative;
-            z-index: 10;
-            width: 720px;
-            max-width: 90vw;
-            background: rgba(10, 15, 28, 0.75);
-            backdrop-filter: blur(20px);
-            border-radius: 56px;
-            border: 1px solid rgba(204, 0, 0, 0.4);
-            box-shadow: 0 30px 50px rgba(0,0,0,0.6), 0 0 0 1px rgba(204,0,0,0.2) inset;
-            padding: 35px 30px 45px;
-            text-align: center;
-        }
-
-        .logo {
-            font-size: 4.8rem;
-            font-weight: 800;
-            letter-spacing: 6px;
-            background: linear-gradient(135deg, #ffffff 20%, #e68a8a 90%);
-            -webkit-background-clip: text;
-            background-clip: text;
-            color: transparent;
-            margin-bottom: 10px;
-        }
-
-        .sub {
-            font-size: 0.85rem;
-            color: #b0bbdd;
-            border-top: 1px dashed rgba(204,0,0,0.5);
-            display: inline-block;
-            padding-top: 12px;
-            margin-bottom: 25px;
-        }
-
-        .tagline {
-            background: rgba(0,0,0,0.5);
-            padding: 8px 18px;
-            border-radius: 60px;
-            font-size: 0.95rem;
-            color: #d4cfcf;
-            margin-bottom: 35px;
-            display: inline-block;
-        }
-
-        .load-area {
-            margin: 25px 0 20px;
-        }
-        .load-bar {
-            width: 100%;
-            height: 8px;
-            background: #1a1f30;
-            border-radius: 20px;
-            overflow: hidden;
-            box-shadow: inset 0 1px 4px #00000066;
-        }
-        .load-fill {
-            width: 0%;
-            height: 100%;
-            background: linear-gradient(90deg, #cc0000, #ff6a6a, #cc0000);
-            border-radius: 20px;
-            animation: loadingAnim 2s infinite ease;
-            box-shadow: 0 0 6px #ff3333;
-        }
-        @keyframes loadingAnim {
-            0% { width: 5%; opacity: 0.7; }
-            50% { width: 70%; opacity: 1; }
-            100% { width: 95%; opacity: 0.7; }
-        }
-
-        .percent {
-            font-family: monospace;
-            font-size: 1.6rem;
-            font-weight: 700;
-            color: #ff8a8a;
-            margin-top: 12px;
-        }
-        .status {
-            font-size: 0.8rem;
-            color: #8f9bc2;
-            margin-top: 8px;
-        }
-
-        .discord-block {
-            margin-top: 35px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 20px;
-            background: rgba(0,0,0,0.4);
-            border-radius: 48px;
-            padding: 12px 20px;
-            flex-wrap: wrap;
-        }
-        .qr {
-            width: 90px;
-            height: 90px;
-            background: white;
-            border-radius: 16px;
-            padding: 5px;
-            /* обводка убрана */
-        }
-        .qr img {
-            width: 100%;
-            height: 100%;
-            border-radius: 12px;
-        }
-        .discord-text {
-            text-align: left;
-            color: #e0e6ff;
-        }
-        .discord-text strong {
-            color: #cc0000;
-        }
-
-        .version {
-            position: absolute;
-            bottom: 15px;
-            left: 0;
-            right: 0;
-            text-align: center;
-            font-size: 0.65rem;
-            color: #4b567f;
-        }
-
-        @media (max-width: 600px) {
-            .logo { font-size: 3rem; letter-spacing: 3px; }
-            .menu { padding: 25px 20px 35px; }
-            .discord-block { flex-direction: column; text-align: center; gap: 10px; }
-            .discord-text { text-align: center; }
-        }
-    </style>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no, maximum-scale=1" />
+<meta name="theme-color" content="#0a1024" />
+<meta name="description" content="Block Blast Duel — блок-пазл с дуэлью по сети и Bluetooth. Без рекламы." />
+<title>Block Blast Duel</title>
+<link rel="manifest" href="manifest.json" />
+<link rel="icon" href="icons/icon-192.png" />
+<link rel="apple-touch-icon" href="icons/icon-192.png" />
+<link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-<div class="ambient"></div>
+<div id="app">
 
-<div class="menu">
-    <div class="logo">FALLS RP</div>
-    <div class="tagline">⚔️ CRIMES · BUSINESS · POWER ⚔️</div>
-
-    <div class="load-area">
-        <div class="load-bar">
-            <div class="load-fill" id="loadFill"></div>
-        </div>
-        <div class="percent" id="percentValue">0%</div>
-        <div class="status" id="statusMsg">Ожидание подключения...</div>
+  <div class="hud">
+    <div class="card">
+      <span class="lbl">СЧЁТ</span>
+      <span class="val" id="score">0</span>
     </div>
-
-    <div class="discord-block">
-        <div class="qr">
-            <img id="qrImage" alt="Discord QR">
-        </div>
-        <div class="discord-text">
-            <strong>⚡ НАШ DISCORD ⚡</strong><br>
-            Присоединяйся!<br>
-            <small>новости, ивенты, общение</small>
-        </div>
+    <div class="spacer"></div>
+    <div class="mid">
+      <button class="icon-btn" id="btnSound" title="Звук">🔊</button>
+      <button class="icon-btn" id="btnMenu" title="Меню">☰</button>
     </div>
+    <div class="spacer"></div>
+    <div class="card" style="text-align:right">
+      <span class="lbl">РЕКОРД</span>
+      <span class="val" id="best">0</span>
+    </div>
+  </div>
+
+  <div class="duelbar" id="duelbar">
+    <div class="card">
+      <span class="lbl">ВРЕМЯ</span>
+      <span class="timer" id="timer">2:30</span>
+    </div>
+    <div class="spacer"></div>
+    <div class="vs">
+      <div class="opp-score">
+        <span class="lbl" style="font-size:9px;letter-spacing:.14em;color:var(--muted);font-weight:700">СОПЕРНИК</span>
+        <b id="oppScore">0</b>
+      </div>
+      <div class="mini" id="oppMini"></div>
+    </div>
+  </div>
+
+  <div class="stage">
+    <div class="board-wrap">
+      <div class="board" id="board"></div>
+    </div>
+    <div class="tray" id="tray">
+      <div class="slot" data-slot="0"></div>
+      <div class="slot" data-slot="1"></div>
+      <div class="slot" data-slot="2"></div>
+    </div>
+  </div>
 </div>
-<div class="version">FALLS RP ENGINE v2.6</div>
 
-<script>
-    // Генерация QR-кода
-    const discordUrl = "https://discord.gg/P6QKzVJA";
-    const qrApi = `https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=${encodeURIComponent(discordUrl)}`;
-    document.getElementById('qrImage').src = qrApi;
+<!-- ---------- меню ---------- -->
+<div class="screen on" id="screenMenu">
+  <div class="title">BLOCK<br />BLAST</div>
+  <div class="subtitle">дуэль · без рекламы</div>
+  <div style="height:6px"></div>
+  <button class="btn" id="btnSolo">▶ Играть</button>
+  <button class="btn alt" id="btnNet">🌐 Дуэль по сети</button>
+  <button class="btn alt" id="btnBt">🔵 Дуэль по Bluetooth</button>
+  <div class="row">
+    <button class="btn alt small" id="btnHow">Как играть</button>
+    <button class="btn alt small" id="btnApk">📦 Скачать APK</button>
+  </div>
+  <div class="dim" id="menuBest"></div>
+</div>
 
-    // Функция для обновления прогресса (вызывается из Lua)
-    window.UpdateProgress = function(percent, text) {
-        var fill = document.getElementById('loadFill');
-        var percentSpan = document.getElementById('percentValue');
-        var statusSpan = document.getElementById('statusMsg');
-        if(fill) fill.style.width = percent + '%';
-        if(percentSpan) percentSpan.innerText = percent + '%';
-        if(statusSpan && text) statusSpan.innerText = text;
-        // Если дошли до 100%, можно остановить анимацию (но она и так перестанет быть видна)
-        if(percent >= 100 && fill) {
-            fill.style.animation = 'none';
-        }
-    };
+<!-- ---------- как играть ---------- -->
+<div class="screen" id="screenHow">
+  <div class="title" style="font-size:26px">КАК ИГРАТЬ</div>
+  <div class="panel" style="text-align:left;gap:10px">
+    <div class="dim" style="max-width:none;text-align:left">
+      • Перетаскивай фигуры из лотка на поле 8×8.<br />
+      • Заполненная строка или столбец сгорает и приносит очки.<br />
+      • Несколько линий сразу и серии подряд дают множитель.<br />
+      • Когда ни одна из трёх фигур не влезает — игра окончена.<br /><br />
+      <b>Дуэль:</b> у вас с другом одинаковые фигуры и 2:30 на счёт.
+      Побеждает тот, кто наберёт больше очков.
+    </div>
+  </div>
+  <button class="btn alt" data-back="screenMenu">Назад</button>
+</div>
 
-    // Эмуляция (на случай, если Lua не пришлёт данные)
-    let p = 0;
-    let interval = setInterval(() => {
-        if(p >= 100) clearInterval(interval);
-        else {
-            p += Math.random() * 8 + 2;
-            if(p > 100) p = 100;
-            if(typeof UpdateProgress === 'function') UpdateProgress(Math.floor(p), "Загрузка...");
-        }
-    }, 400);
-</script>
+<!-- ---------- дуэль по сети ---------- -->
+<div class="screen" id="screenNet">
+  <div class="title" style="font-size:26px">ДУЭЛЬ ПО СЕТИ</div>
+  <div class="panel" id="netPanel">
+    <div id="netChoice" class="row" style="flex-direction:column;width:100%;gap:10px">
+      <button class="btn" id="btnCreateRoom" style="width:100%">Создать комнату</button>
+      <button class="btn alt" id="btnJoinRoom" style="width:100%">Войти по коду</button>
+    </div>
+    <div id="netHost" style="display:none;width:100%;text-align:center">
+      <div class="lbl" style="font-size:10px;letter-spacing:.16em;color:var(--muted);font-weight:700">КОД КОМНАТЫ</div>
+      <div class="code" id="roomCode">····</div>
+      <div class="status" id="hostStatus">Создаю комнату…</div>
+      <button class="btn alt small" id="btnCopyCode" style="margin-top:8px">Скопировать код</button>
+    </div>
+    <div id="netJoin" style="display:none;width:100%">
+      <input class="code-input" id="joinCode" maxlength="4" placeholder="КОД" autocomplete="off" autocapitalize="characters" />
+      <div class="status" id="joinStatus">Введите код комнаты друга</div>
+      <button class="btn" id="btnJoinGo" style="width:100%;margin-top:8px">Подключиться</button>
+    </div>
+  </div>
+  <button class="btn alt" id="btnNetCancel">Отмена</button>
+  <div class="dim">Прямое P2P-соединение (WebRTC). Нужен интернет у обоих игроков. Игровые данные не хранятся на серверах.</div>
+</div>
+
+<!-- ---------- дуэль по bluetooth ---------- -->
+<div class="screen" id="screenBt">
+  <div class="title" style="font-size:26px">ДУЭЛЬ<br />ПО BLUETOOTH</div>
+  <div class="panel" id="btPanel">
+    <div id="btChoice" class="row" style="flex-direction:column;width:100%;gap:10px">
+      <button class="btn" id="btnBtHost" style="width:100%">Создать игру</button>
+      <button class="btn alt" id="btnBtJoin" style="width:100%">Подключиться к другу</button>
+    </div>
+    <div id="btHostBox" style="display:none;width:100%;text-align:center">
+      <div class="status" id="btHostStatus">Ждём подключения друга…</div>
+    </div>
+    <div id="btJoinBox" style="display:none;width:100%">
+      <div class="status" id="btJoinStatus">Выберите сопряжённое устройство</div>
+      <div class="dev-list" id="btDevices"></div>
+      <button class="btn alt small" id="btnBtRefresh" style="margin-top:8px">Обновить список</button>
+    </div>
+  </div>
+  <button class="btn alt" id="btnBtCancel">Отмена</button>
+  <div class="dim">Устройства должны быть сопряжены в настройках Bluetooth. Интернет не нужен.</div>
+</div>
+
+<!-- ---------- конец игры ---------- -->
+<div class="screen" id="screenOver">
+  <div class="title" style="font-size:24px">ИГРА ОКОНЧЕНА</div>
+  <div class="result-score" id="overScore">0</div>
+  <div class="result-sub" id="overSub">Рекорд: 0</div>
+  <div class="row">
+    <button class="btn green" id="btnAgain">Ещё раз</button>
+    <button class="btn alt" id="btnOverMenu">В меню</button>
+  </div>
+</div>
+
+<!-- ---------- итог дуэли ---------- -->
+<div class="screen" id="screenDuelEnd">
+  <div class="title" style="font-size:26px" id="duelTitle">ПОБЕДА</div>
+  <div class="vs-row">
+    <span id="duelYou">0</span>
+    <span class="dim" style="font-size:12px">вы</span>
+    <span class="dim">:</span>
+    <span class="dim" style="font-size:12px">соперник</span>
+    <span id="duelOpp">0</span>
+  </div>
+  <div class="result-sub" id="duelSub"></div>
+  <div class="row">
+    <button class="btn green" id="btnRematch">Реванш</button>
+    <button class="btn alt" id="btnDuelMenu">В меню</button>
+  </div>
+</div>
+
+<!-- ---------- пауза ---------- -->
+<div class="screen" id="screenPause">
+  <div class="title" style="font-size:26px">ПАУЗА</div>
+  <div class="result-sub" id="pauseSub"></div>
+  <div class="row" style="flex-direction:column">
+    <button class="btn green" id="btnResume">Продолжить</button>
+    <button class="btn alt" id="btnNewSolo">Новая игра</button>
+    <button class="btn alt" id="btnPauseMenu">В меню</button>
+  </div>
+</div>
+
+<div id="drag" style="display:none"></div>
+
+<script src="vendor/peerjs.min.js"></script>
+<script type="module" src="js/app.js"></script>
 </body>
 </html>

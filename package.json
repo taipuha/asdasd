@@ -1,0 +1,17 @@
+{
+  "name": "block-blast-duel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Block Blast Duel — блок-пазл с дуэлью по сети и Bluetooth (без рекламы)",
+  "scripts": {
+    "test": "node tests/logic.test.mjs && node tests/ui.test.mjs && node tools/bundle_web.mjs && node tests/bundle.test.mjs && node tests/duel.test.mjs",
+    "test:logic": "node tests/logic.test.mjs",
+    "test:ui": "node tests/ui.test.mjs",
+    "serve": "python3 -m http.server 8080",
+    "build:apk": "sh tools/build_apk.sh",
+    "icons": "python3 tools/make_icons.py android/icon-source.png android/res"
+  },
+  "devDependencies": {
+    "jsdom": "^31.3.0"
+  }
+}
